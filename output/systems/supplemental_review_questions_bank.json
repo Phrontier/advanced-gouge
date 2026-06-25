@@ -1,0 +1,1680 @@
+[
+  {
+    "id": "sys-rev-001",
+    "deckId": "systems-review-questions",
+    "question": "WING SPAN..",
+    "answer": "50 FT 2.9 IN",
+    "type": "multiple_choice",
+    "choices": [
+      "50 FT 2.9 IN",
+      "14 FT 2.6 IN",
+      "50",
+      "3-9"
+    ],
+    "explanation": "Correct answer: 50 FT 2.9 IN. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 1,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-002",
+    "deckId": "systems-review-questions",
+    "question": "MAX RAMP WEIGHT..",
+    "answer": "9710 LBS",
+    "type": "multiple_choice",
+    "choices": [
+      "9710 LBS",
+      "9168 LBS",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: 9710 LBS. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 2,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-003",
+    "deckId": "systems-review-questions",
+    "question": "MAX LAND WEIGHT..",
+    "answer": "9168 LBS",
+    "type": "multiple_choice",
+    "choices": [
+      "9168 LBS",
+      "9710 LBS",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: 9168 LBS. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 3,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-004",
+    "deckId": "systems-review-questions",
+    "question": "VMO and (changes ___KIAS per ___ ft above ___MSL",
+    "answer": "227 KIAS, 4 KIAS/1000’ ABOVE 15,500 ft MSL",
+    "type": "multiple_choice",
+    "choices": [
+      "227 KIAS, 4 KIAS/1000’ ABOVE 15,500 ft MSL",
+      "4.7",
+      "4.9",
+      "110 KIAS"
+    ],
+    "explanation": "Correct answer: 227 KIAS, 4 KIAS/1000’ ABOVE 15,500 ft MSL. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 4,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-005",
+    "deckId": "systems-review-questions",
+    "question": "Landing Limitations? (3)..",
+    "answer": "flared landings only; max sink rate = 600 fpm; max xwind = 20 kts",
+    "type": "multiple_choice",
+    "choices": [
+      "flared landings only; max sink rate = 600 fpm; max xwind = 20 kts",
+      "15 kts",
+      "25 kts",
+      "30 kts"
+    ],
+    "explanation": "Correct answer: flared landings only; max sink rate = 600 fpm; max xwind = 20 kts. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 5,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-006",
+    "deckId": "systems-review-questions",
+    "question": "Min crew with passengers?",
+    "answer": "AC COMMANDER +; 2nd o pilot, IUT, PIU, SNA",
+    "type": "multiple_choice",
+    "choices": [
+      "AC COMMANDER +; 2nd o pilot, IUT, PIU, SNA",
+      "1st = disconnect auto pilot and YD; 2nd = disconnect ELECTRIC TRIM",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: AC COMMANDER +; 2nd o pilot, IUT, PIU, SNA. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 6,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-007",
+    "deckId": "systems-review-questions",
+    "question": "ELT has _____ battery. Transmit for ___ hours",
+    "answer": "Self-contained battery; 48 hrs",
+    "type": "multiple_choice",
+    "choices": [
+      "Self-contained battery; 48 hrs",
+      "48 either side",
+      "BATTERY POWER; 42 amp hours for 10 minutes",
+      "Yes as long as gens good; 24 V, battery no longer charging"
+    ],
+    "explanation": "Correct answer: Self-contained battery; 48 hrs. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 7,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-008",
+    "deckId": "systems-review-questions",
+    "question": "Rubber door seal pressure provided by____",
+    "answer": "Pneumatic air (bleed air? Pg 1-10 workbook)",
+    "type": "multiple_choice",
+    "choices": [
+      "Pneumatic air (bleed air? Pg 1-10 workbook)",
+      "49",
+      "70",
+      "No"
+    ],
+    "explanation": "Correct answer: Pneumatic air (bleed air? Pg 1-10 workbook). Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 8,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-009",
+    "deckId": "systems-review-questions",
+    "question": "DO NOT OPEN _____ WHILE AIRCRAFT PRESSURIZED",
+    "answer": "Emergency Exit Hatch",
+    "type": "multiple_choice",
+    "choices": [
+      "Emergency Exit Hatch",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: Emergency Exit Hatch. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 9,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-010",
+    "deckId": "systems-review-questions",
+    "question": "4 sources of DC POWER..",
+    "answer": "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp",
+    "type": "multiple_choice",
+    "choices": [
+      "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp",
+      "250 amps",
+      "325 amps",
+      "100 amps"
+    ],
+    "explanation": "Correct answer: Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp. Sources: Systems Review Questions.docx.pdf p.1.",
+    "orderIndex": 10,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-011",
+    "deckId": "systems-review-questions",
+    "question": "HOT BAT BUS single powered?",
+    "answer": "L/R fire exting; Threshold lights",
+    "type": "multiple_choice",
+    "choices": [
+      "L/R fire exting; Threshold lights",
+      "L/R GEN OUT light and; Flashing FAULT WARN",
+      "XFEED VALVE; L/R BOOST PUMP; L/R FIREWALL SHUTOFF",
+      "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp"
+    ],
+    "explanation": "Correct answer: L/R fire exting; Threshold lights. Sources: Systems Review Questions.docx.pdf p.2.",
+    "orderIndex": 11,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-012",
+    "deckId": "systems-review-questions",
+    "question": "HOT BAT BUS Dual powered?",
+    "answer": "XFEED VALVE; L/R BOOST PUMP; L/R FIREWALL SHUTOFF",
+    "type": "multiple_choice",
+    "choices": [
+      "XFEED VALVE; L/R BOOST PUMP; L/R FIREWALL SHUTOFF",
+      "L/R fire exting; Threshold lights",
+      "L/R GEN OUT light and; Flashing FAULT WARN",
+      "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp"
+    ],
+    "explanation": "Correct answer: XFEED VALVE; L/R BOOST PUMP; L/R FIREWALL SHUTOFF. Sources: Systems Review Questions.docx.pdf p.2.",
+    "orderIndex": 12,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-013",
+    "deckId": "systems-review-questions",
+    "question": "GEN malfunction: first indications?",
+    "answer": "L/R GEN OUT light and; Flashing FAULT WARN",
+    "type": "multiple_choice",
+    "choices": [
+      "L/R GEN OUT light and; Flashing FAULT WARN",
+      "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp",
+      "L/R fire exting; Threshold lights",
+      "XFEED VALVE; L/R BOOST PUMP; L/R FIREWALL SHUTOFF"
+    ],
+    "explanation": "Correct answer: L/R GEN OUT light and; Flashing FAULT WARN. Sources: Systems Review Questions.docx.pdf p.2.",
+    "orderIndex": 13,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-014",
+    "deckId": "systems-review-questions",
+    "question": "Single Gen failure: steps?",
+    "answer": "Turn gen off, attempt reset; Unsuccessful? Turn gen off and perform current; limiter check –see page 2-12",
+    "type": "multiple_choice",
+    "choices": [
+      "Turn gen off, attempt reset; Unsuccessful? Turn gen off and perform current; limiter check –see page 2-12",
+      "Not initially; Discharging –see page 2-13",
+      "14 FT 2.6 IN",
+      "50 FT 2.9 IN"
+    ],
+    "explanation": "Correct answer: Turn gen off, attempt reset; Unsuccessful? Turn gen off and perform current; limiter check –see page 2-12. Sources: Systems Review Questions.docx.pdf p.2.",
+    "orderIndex": 14,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-015",
+    "deckId": "systems-review-questions",
+    "question": "Dual Gen failure: If both lights on and gen do not reset you are running on ____ power exclusively. o Last for ____ amp hours, as few as ____ minutes",
+    "answer": "BATTERY POWER; 42 amp hours for 10 minutes",
+    "type": "multiple_choice",
+    "choices": [
+      "BATTERY POWER; 42 amp hours for 10 minutes",
+      "250 amps",
+      "325 amps",
+      "100 amps"
+    ],
+    "explanation": "Correct answer: BATTERY POWER; 42 amp hours for 10 minutes. Sources: Systems Review Questions.docx.pdf p.2.",
+    "orderIndex": 15,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-016",
+    "deckId": "systems-review-questions",
+    "question": "Dual Current Limiter Fail: All equipment still powered?",
+    "answer": "Yes as long as gens good; 24 V, battery no longer charging",
+    "type": "multiple_choice",
+    "choices": [
+      "Yes as long as gens good; 24 V, battery no longer charging",
+      "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp",
+      "No",
+      "Yes"
+    ],
+    "explanation": "Correct answer: Yes as long as gens good; 24 V, battery no longer charging. Sources: Systems Review Questions.docx.pdf p.2.",
+    "orderIndex": 16,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-017",
+    "deckId": "systems-review-questions",
+    "question": "Gen fail with OPPOSITE side current limiter: equipment lost?",
+    "answer": "Not initially; Discharging –see page 2-13",
+    "type": "multiple_choice",
+    "choices": [
+      "Not initially; Discharging –see page 2-13",
+      "DOES NOT",
+      "14 FT 2.6 IN",
+      "50 FT 2.9 IN"
+    ],
+    "explanation": "Correct answer: Not initially; Discharging –see page 2-13. Sources: Systems Review Questions.docx.pdf p.2.",
+    "orderIndex": 17,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-018",
+    "deckId": "systems-review-questions",
+    "question": "Compression ratio =..",
+    "answer": "7:1",
+    "type": "multiple_choice",
+    "choices": [
+      "7:1",
+      "4.7",
+      "NAV 1",
+      "C-OM 1; R-TU; A-UDIO (PILOT); N-AV 1; E-SIS"
+    ],
+    "explanation": "Correct answer: 7:1. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 18,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-019",
+    "deckId": "systems-review-questions",
+    "question": "When N1 reads 100%, Gas gen/comp speed=..",
+    "answer": "37,500 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "37,500 rpm",
+      "2200 rpm",
+      "1900 rpm",
+      "2332 rpm"
+    ],
+    "explanation": "Correct answer: 37,500 rpm. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 19,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-020",
+    "deckId": "systems-review-questions",
+    "question": "When N1 reads 101.5%, Gas gen/comp speed=..",
+    "answer": "38,000 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "38,000 rpm",
+      "2200 rpm",
+      "1900 rpm",
+      "2332 rpm"
+    ],
+    "explanation": "Correct answer: 38,000 rpm. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 20,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-021",
+    "deckId": "systems-review-questions",
+    "question": "Approx. ____% intake air mixed with fuel",
+    "answer": "25%",
+    "type": "multiple_choice",
+    "choices": [
+      "25%",
+      "87; 15; -5; -11; 25-35",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: 25%. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 21,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-022",
+    "deckId": "systems-review-questions",
+    "question": "_____ fuel nozzles (___primary and ____ secondary)",
+    "answer": "14, 10 primary, 4 secondary; 2 igniter plugs",
+    "type": "multiple_choice",
+    "choices": [
+      "14, 10 primary, 4 secondary; 2 igniter plugs",
+      "14 FT 2.6 IN",
+      "14",
+      "4.7"
+    ],
+    "explanation": "Correct answer: 14, 10 primary, 4 secondary; 2 igniter plugs. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 22,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-023",
+    "deckId": "systems-review-questions",
+    "question": "RGB directly connected to _____",
+    "answer": "Power turbine",
+    "type": "multiple_choice",
+    "choices": [
+      "Power turbine",
+      "BATTERY POWER; 42 amp hours for 10 minutes",
+      "System armed; BOTH power leverS above 90% N1",
+      "Both power levers retarded below 79% N1 rpm; FLAPS beyond apprch"
+    ],
+    "explanation": "Correct answer: Power turbine. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 23,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-024",
+    "deckId": "systems-review-questions",
+    "question": "Power turbine at 33,000 rpm, prop spd:..",
+    "answer": "2200 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "2200 rpm",
+      "1900 rpm",
+      "2332 rpm",
+      "1800-2200"
+    ],
+    "explanation": "Correct answer: 2200 rpm. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 24,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-025",
+    "deckId": "systems-review-questions",
+    "question": "Power turbine at 28,500 rpm, prop spd:..",
+    "answer": "1900 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "1900 rpm",
+      "2200 rpm",
+      "2332 rpm",
+      "37,500 rpm"
+    ],
+    "explanation": "Correct answer: 1900 rpm. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 25,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-026",
+    "deckId": "systems-review-questions",
+    "question": "OIL fuel heater: begins to bypass at _____, full bypass at ____.",
+    "answer": "F; 70 DEGREES; 90 DEGREES F",
+    "type": "multiple_choice",
+    "choices": [
+      "F; 70 DEGREES; 90 DEGREES F",
+      "70",
+      "System armed; BOTH power leverS above 90% N1",
+      "49"
+    ],
+    "explanation": "Correct answer: F; 70 DEGREES; 90 DEGREES F. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 26,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-027",
+    "deckId": "systems-review-questions",
+    "question": "STUDY diagram power quadrant fig 3-3 controls pg..",
+    "answer": "3-9",
+    "type": "multiple_choice",
+    "choices": [
+      "3-9",
+      "4.9",
+      "50 FT 2.9 IN",
+      "Chart on 3-12; Takeoff = max allowable"
+    ],
+    "explanation": "Correct answer: 3-9. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 27,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-028",
+    "deckId": "systems-review-questions",
+    "question": "Power Lever connected to..",
+    "answer": "Cam box -> FCU and beta linkages",
+    "type": "multiple_choice",
+    "choices": [
+      "Cam box -> FCU and beta linkages",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: Cam box -> FCU and beta linkages. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 28,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-029",
+    "deckId": "systems-review-questions",
+    "question": "Condition Lever connected to..",
+    "answer": "SCU (starter control unit)",
+    "type": "multiple_choice",
+    "choices": [
+      "SCU (starter control unit)",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: SCU (starter control unit). Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 29,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-030",
+    "deckId": "systems-review-questions",
+    "question": "Power Lever ranges: What power lever cntrls o A = o B = o REVERSE =..",
+    "answer": "A = N1 ONLY; B = BLADE ANGLE; REVERSE = BOTH",
+    "type": "multiple_choice",
+    "choices": [
+      "A = N1 ONLY; B = BLADE ANGLE; REVERSE = BOTH",
+      "System armed; BOTH power leverS above 90% N1",
+      "Both power levers retarded below 79% N1 rpm; FLAPS beyond apprch",
+      "flared landings only; max sink rate = 600 fpm; max xwind = 20 kts"
+    ],
+    "explanation": "Correct answer: A = N1 ONLY; B = BLADE ANGLE; REVERSE = BOTH. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 30,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-031",
+    "deckId": "systems-review-questions",
+    "question": "Study chart on 3-12 o Max allowable: AKA _____",
+    "answer": "Chart on 3-12; Takeoff = max allowable",
+    "type": "multiple_choice",
+    "choices": [
+      "Chart on 3-12; Takeoff = max allowable",
+      "3-9",
+      "42 on; 51 off or 59",
+      "Pressure switch detect <3 psi; PUMP TOLD TO RUN"
+    ],
+    "explanation": "Correct answer: Chart on 3-12; Takeoff = max allowable. Sources: Systems Review Questions.docx.pdf p.3.",
+    "orderIndex": 31,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-032",
+    "deckId": "systems-review-questions",
+    "question": "ITT LIMITS (normal range, max continuous, max starting?)..",
+    "answer": "400-790, 790, 1090 Celsius",
+    "type": "multiple_choice",
+    "choices": [
+      "400-790, 790, 1090 Celsius",
+      "400 AGL dep; 1000 AGL cruise; 180 AGL aprch",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: 400-790, 790, 1090 Celsius. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 32,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-033",
+    "deckId": "systems-review-questions",
+    "question": "Blade angles: o Feather o Low pitch o Zero thrust o Reverse o Approx. cruise..",
+    "answer": "87; 15; -5; -11; 25-35",
+    "type": "multiple_choice",
+    "choices": [
+      "87; 15; -5; -11; 25-35",
+      "25%",
+      "35 FT 6.0 IN",
+      "227 KIAS, 4 KIAS/1000’ ABOVE 15,500 ft MSL"
+    ],
+    "explanation": "Correct answer: 87; 15; -5; -11; 25-35. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 33,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-034",
+    "deckId": "systems-review-questions",
+    "question": "Normal prop op range..",
+    "answer": "1800-2200",
+    "type": "multiple_choice",
+    "choices": [
+      "1800-2200",
+      "2200 rpm",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: 1800-2200. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 34,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-035",
+    "deckId": "systems-review-questions",
+    "question": "Primary gov fail? If overspeed N2 ____",
+    "answer": "2288 +/- 40",
+    "type": "multiple_choice",
+    "choices": [
+      "2288 +/- 40",
+      "49",
+      "70",
+      "No"
+    ],
+    "explanation": "Correct answer: 2288 +/- 40. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 35,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-036",
+    "deckId": "systems-review-questions",
+    "question": "Prop Gov test switch tests ______, resets to maintain b/w ____ to ____ rpm",
+    "answer": "OVERSPEED GOV; 1900-2100",
+    "type": "multiple_choice",
+    "choices": [
+      "OVERSPEED GOV; 1900-2100",
+      "1900 rpm",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: OVERSPEED GOV; 1900-2100. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 36,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-037",
+    "deckId": "systems-review-questions",
+    "question": "Fuel topping gov prevents rpm exceeding ____",
+    "answer": "2332 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "2332 rpm",
+      "2200 rpm",
+      "1900 rpm",
+      "37,500 rpm"
+    ],
+    "explanation": "Correct answer: 2332 rpm. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 37,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-038",
+    "deckId": "systems-review-questions",
+    "question": "Auto feather occurs if engine dies if (2)..",
+    "answer": "System armed; BOTH power leverS above 90% N1",
+    "type": "multiple_choice",
+    "choices": [
+      "System armed; BOTH power leverS above 90% N1",
+      "Both power levers retarded below 79% N1 rpm; FLAPS beyond apprch",
+      "A = N1 ONLY; B = BLADE ANGLE; REVERSE = BOTH",
+      "Power turbine"
+    ],
+    "explanation": "Correct answer: System armed; BOTH power leverS above 90% N1. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 38,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-039",
+    "deckId": "systems-review-questions",
+    "question": "With auto feather in armed, retarding 1 or both power levers will disengage auto feather system. T or F..",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 39,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-rev-040",
+    "deckId": "systems-review-questions",
+    "question": "Below 410 +/- 50 ft lbs=..",
+    "answer": "Turns off auto feather sys for opposite engine,",
+    "type": "multiple_choice",
+    "choices": [
+      "Turns off auto feather sys for opposite engine,",
+      "denergizes opposite auto feather light; Auto feather system ACTIVATE",
+      "42 on; 51 off or 59",
+      "BATTERY POWER; 42 amp hours for 10 minutes"
+    ],
+    "explanation": "Correct answer: Turns off auto feather sys for opposite engine,. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 40,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-041",
+    "deckId": "systems-review-questions",
+    "question": "Below 200 +/- 40 ft-lbs=..",
+    "answer": "denergizes opposite auto feather light; Auto feather system ACTIVATE",
+    "type": "multiple_choice",
+    "choices": [
+      "denergizes opposite auto feather light; Auto feather system ACTIVATE",
+      "Turns off auto feather sys for opposite engine,",
+      "FUEL P Light FLICKER",
+      "L/R GEN OUT light and; Flashing FAULT WARN"
+    ],
+    "explanation": "Correct answer: denergizes opposite auto feather light; Auto feather system ACTIVATE. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 41,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-042",
+    "deckId": "systems-review-questions",
+    "question": "LEFT prop _____, right prop = _____",
+    "answer": "MASTER – slave",
+    "type": "multiple_choice",
+    "choices": [
+      "MASTER – slave",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: MASTER – slave. Sources: Systems Review Questions.docx.pdf p.4.",
+    "orderIndex": 42,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-043",
+    "deckId": "systems-review-questions",
+    "question": "TRANSFER SWITCHES o Pump on at ____ gal o Pump off at ___ gal or ___ if other fails",
+    "answer": "42 on; 51 off or 59",
+    "type": "multiple_choice",
+    "choices": [
+      "42 on; 51 off or 59",
+      "Chart on 3-12; Takeoff = max allowable",
+      "BATTERY POWER; 42 amp hours for 10 minutes",
+      "Turns off auto feather sys for opposite engine,"
+    ],
+    "explanation": "Correct answer: 42 on; 51 off or 59. Sources: Systems Review Questions.docx.pdf p.5.",
+    "orderIndex": 43,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-044",
+    "deckId": "systems-review-questions",
+    "question": "If fuel transfer fails with fuel in wing tanks, up to ___ gal can be trapped",
+    "answer": "28 gallon; Bypass float switches",
+    "type": "multiple_choice",
+    "choices": [
+      "28 gallon; Bypass float switches",
+      "Jackscrew and dynamic braking (pg 7-3); Dynamic braking and limit switches",
+      "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp",
+      "49"
+    ],
+    "explanation": "Correct answer: 28 gallon; Bypass float switches. Sources: Systems Review Questions.docx.pdf p.5.",
+    "orderIndex": 44,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-045",
+    "deckId": "systems-review-questions",
+    "question": "OVERRIDE mode bypasses _____ switches and it runs Continuously/Set amount of time?",
+    "answer": "Runs CONTINUOUSLY",
+    "type": "multiple_choice",
+    "choices": [
+      "Runs CONTINUOUSLY",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: Runs CONTINUOUSLY. Sources: Systems Review Questions.docx.pdf p.5.",
+    "orderIndex": 45,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-046",
+    "deckId": "systems-review-questions",
+    "question": "R/L NO FUEL TRANSFER LIGHT can mean 3 things..",
+    "answer": "1) Total fuel = Nacelle? – no fuel in wing tanks; 2) Total fuel > Nacelle? –depends, you need; those 28 lbs?; Yes? Try switch to OVERIDE; ▪ NFT light off = pump good; ▪ NFT light still on = pump fail, plan; for 28 lbs unusable; No? don’t use override, turn pump off,; gravity flow starts once nacelle drop to; 3/8 full; 3) Fuel in wings but Nacelle = YELLOW ARC, with; no light?; Transfer switch off?; Transfer pump CB out?; 42 gal float switch inop- override it",
+    "type": "multiple_choice",
+    "choices": [
+      "1) Total fuel = Nacelle? – no fuel in wing tanks; 2) Total fuel > Nacelle? –depends, you need; those 28 lbs?; Yes? Try switch to OVERIDE; ▪ NFT light off = pump good; ▪ NFT light still on = pump fail, plan; for 28 lbs unusable; No? don’t use override, turn pump off,; gravity flow starts once nacelle drop to; 3/8 full; 3) Fuel in wings but Nacelle = YELLOW ARC, with; no light?; Transfer switch off?; Transfer pump CB out?; 42 gal float switch inop- override it",
+      "42 on; 51 off or 59",
+      "Pressure switch detect <3 psi; PUMP TOLD TO RUN",
+      "Yes as long as gens good; 24 V, battery no longer charging"
+    ],
+    "explanation": "Correct answer: 1) Total fuel = Nacelle? – no fuel in wing tanks; 2) Total fuel > Nacelle? –depends, you need; those 28 lbs?; Yes? Try switch to OVERIDE; ▪ NFT light off = pump good; ▪ NFT light still on = pump fail, plan; for 28 lbs unusable; No? don’t use override, turn pump off,; gravity flow starts once nacelle drop to; 3/8 full; 3) Fuel in wings but Nacelle = YELLOW ARC, with; no light?; Transfer switch off?; Transfer pump CB out?; 42 gal float switch inop- override it. Sources: Systems Review Questions.docx.pdf p.5.",
+    "orderIndex": 46,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-047",
+    "deckId": "systems-review-questions",
+    "question": "Transfer light warning IF (2)..",
+    "answer": "Pressure switch detect <3 psi; PUMP TOLD TO RUN",
+    "type": "multiple_choice",
+    "choices": [
+      "Pressure switch detect <3 psi; PUMP TOLD TO RUN",
+      "3-9",
+      "1850 psi +/- 50",
+      "Chart on 3-12; Takeoff = max allowable"
+    ],
+    "explanation": "Correct answer: Pressure switch detect <3 psi; PUMP TOLD TO RUN. Sources: Systems Review Questions.docx.pdf p.5.",
+    "orderIndex": 47,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-048",
+    "deckId": "systems-review-questions",
+    "question": "Boost pump fail, indications?",
+    "answer": "FUEL P Light FLICKER",
+    "type": "multiple_choice",
+    "choices": [
+      "FUEL P Light FLICKER",
+      "L/R GEN OUT light and; Flashing FAULT WARN",
+      "Warning Horn, WHEELS UP light, 2 red handle",
+      "denergizes opposite auto feather light; Auto feather system ACTIVATE"
+    ],
+    "explanation": "Correct answer: FUEL P Light FLICKER. Sources: Systems Review Questions.docx.pdf p.5.",
+    "orderIndex": 48,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-049",
+    "deckId": "systems-review-questions",
+    "question": "Steering range with NWS and brakes?",
+    "answer": "48 either side",
+    "type": "multiple_choice",
+    "choices": [
+      "48 either side",
+      "Self-contained battery; 48 hrs",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: 48 either side. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 49,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-050",
+    "deckId": "systems-review-questions",
+    "question": "DO NOT tow with ____ control lock",
+    "answer": "RUDDER",
+    "type": "multiple_choice",
+    "choices": [
+      "RUDDER",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: RUDDER. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 50,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-051",
+    "deckId": "systems-review-questions",
+    "question": "Elevator trim tab = ______ action",
+    "answer": "Anti servo",
+    "type": "multiple_choice",
+    "choices": [
+      "Anti servo",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: Anti servo. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 51,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-052",
+    "deckId": "systems-review-questions",
+    "question": "Trim disconnect switch, 2 levels..",
+    "answer": "1st = disconnect auto pilot and YD; 2nd = disconnect ELECTRIC TRIM",
+    "type": "multiple_choice",
+    "choices": [
+      "1st = disconnect auto pilot and YD; 2nd = disconnect ELECTRIC TRIM",
+      "AC COMMANDER +; 2nd o pilot, IUT, PIU, SNA",
+      "Turns off auto feather sys for opposite engine,",
+      "denergizes opposite auto feather light; Auto feather system ACTIVATE"
+    ],
+    "explanation": "Correct answer: 1st = disconnect auto pilot and YD; 2nd = disconnect ELECTRIC TRIM. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 52,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-053",
+    "deckId": "systems-review-questions",
+    "question": "Landing gear, what holds gear in the UP position?",
+    "answer": "Jackscrew and dynamic braking (pg 7-3); Dynamic braking and limit switches",
+    "type": "multiple_choice",
+    "choices": [
+      "Jackscrew and dynamic braking (pg 7-3); Dynamic braking and limit switches",
+      "28 gallon; Bypass float switches",
+      "49",
+      "70"
+    ],
+    "explanation": "Correct answer: Jackscrew and dynamic braking (pg 7-3); Dynamic braking and limit switches. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 53,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-054",
+    "deckId": "systems-review-questions",
+    "question": "WHEELS UP WARNING = 3 signals..",
+    "answer": "Warning Horn, WHEELS UP light, 2 red handle",
+    "type": "multiple_choice",
+    "choices": [
+      "Warning Horn, WHEELS UP light, 2 red handle",
+      "14 FT 2.6 IN",
+      "50 FT 2.9 IN",
+      "FUEL P Light FLICKER"
+    ],
+    "explanation": "Correct answer: Warning Horn, WHEELS UP light, 2 red handle. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 54,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-055",
+    "deckId": "systems-review-questions",
+    "question": "Get the warnings if gears not down and locked and: (2)..",
+    "answer": "Both power levers retarded below 79% N1 rpm; FLAPS beyond apprch",
+    "type": "multiple_choice",
+    "choices": [
+      "Both power levers retarded below 79% N1 rpm; FLAPS beyond apprch",
+      "System armed; BOTH power leverS above 90% N1",
+      "A = N1 ONLY; B = BLADE ANGLE; REVERSE = BOTH",
+      "2200 rpm"
+    ],
+    "explanation": "Correct answer: Both power levers retarded below 79% N1 rpm; FLAPS beyond apprch. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 55,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-056",
+    "deckId": "systems-review-questions",
+    "question": "R SQUAT SWITCHES centers nose wheel and disengages OR can you move it in flight?",
+    "answer": "“FLRSTOTS” GROUPS; FLR = INOP F-light hour meter; L-anding gear circuit; STO =; R- ight eng inlet lip; DEACTIVATE/INHIBIT; boot heat; S- tall warn T = STDBY; T- ransponder; S = GOES TO 14 V O- peration of some; stuff in; (AHRS/DCU/GPS); T- AS/RADAR; S- tall warn heat",
+    "type": "multiple_choice",
+    "choices": [
+      "“FLRSTOTS” GROUPS; FLR = INOP F-light hour meter; L-anding gear circuit; STO =; R- ight eng inlet lip; DEACTIVATE/INHIBIT; boot heat; S- tall warn T = STDBY; T- ransponder; S = GOES TO 14 V O- peration of some; stuff in; (AHRS/DCU/GPS); T- AS/RADAR; S- tall warn heat",
+      "L/R GEN OUT light and; Flashing FAULT WARN",
+      "Windshield Heat; Prop De-ice; Engine Lip boot heat",
+      "Battery – 24 V / 42 amp-hr; Aux Bat – 24 V / 5 amp-hr; L/R Starter Gen – 28 V/ 250 amp"
+    ],
+    "explanation": "Correct answer: “FLRSTOTS” GROUPS; FLR = INOP F-light hour meter; L-anding gear circuit; STO =; R- ight eng inlet lip; DEACTIVATE/INHIBIT; boot heat; S- tall warn T = STDBY; T- ransponder; S = GOES TO 14 V O- peration of some; stuff in; (AHRS/DCU/GPS); T- AS/RADAR; S- tall warn heat. Sources: Systems Review Questions.docx.pdf p.6.",
+    "orderIndex": 56,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-057",
+    "deckId": "systems-review-questions",
+    "question": "OUTFLOW VALVE: diff p not exceed ___ PSID",
+    "answer": "4.7",
+    "type": "multiple_choice",
+    "choices": [
+      "4.7",
+      "7:1",
+      "4.9",
+      "227 KIAS, 4 KIAS/1000’ ABOVE 15,500 ft MSL"
+    ],
+    "explanation": "Correct answer: 4.7. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 57,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-058",
+    "deckId": "systems-review-questions",
+    "question": "Does it have negative P relief?",
+    "answer": "Yes",
+    "type": "multiple_choice",
+    "choices": [
+      "Yes",
+      "Yes as long as gens good; 24 V, battery no longer charging",
+      "7:1",
+      "3-9"
+    ],
+    "explanation": "Correct answer: Yes. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 58,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-059",
+    "deckId": "systems-review-questions",
+    "question": "SAFETY VALVE: diff p not exceed ___ PSID",
+    "answer": "4.9",
+    "type": "multiple_choice",
+    "choices": [
+      "4.9",
+      "3-9",
+      "4.7",
+      "50 FT 2.9 IN"
+    ],
+    "explanation": "Correct answer: 4.9. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 59,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-060",
+    "deckId": "systems-review-questions",
+    "question": "“Our friend MANUAL” COOL controlled through INCR/DECR or knob thingy..",
+    "answer": "INCR/DECR, manual = no knob",
+    "type": "multiple_choice",
+    "choices": [
+      "INCR/DECR, manual = no knob",
+      "Yes as long as gens good; 24 V, battery no longer charging",
+      "7:1",
+      "3-9"
+    ],
+    "explanation": "Correct answer: INCR/DECR, manual = no knob. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 60,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-061",
+    "deckId": "systems-review-questions",
+    "question": "ELECTRIC HEATER LOCKOUT, if these ON (3)..",
+    "answer": "Windshield Heat; Prop De-ice; Engine Lip boot heat",
+    "type": "multiple_choice",
+    "choices": [
+      "Windshield Heat; Prop De-ice; Engine Lip boot heat",
+      "Turns off auto feather sys for opposite engine,",
+      "7:1",
+      "3-9"
+    ],
+    "explanation": "Correct answer: Windshield Heat; Prop De-ice; Engine Lip boot heat. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 61,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-062",
+    "deckId": "systems-review-questions",
+    "question": "Oxygen Supply gives _____ cubic ft",
+    "answer": "49",
+    "type": "multiple_choice",
+    "choices": [
+      "49",
+      "70",
+      "No",
+      "14"
+    ],
+    "explanation": "Correct answer: 49. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 62,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-063",
+    "deckId": "systems-review-questions",
+    "question": "Pressure = ____ psi",
+    "answer": "1850 psi +/- 50",
+    "type": "multiple_choice",
+    "choices": [
+      "1850 psi +/- 50",
+      "50",
+      "50 FT 2.9 IN",
+      "Pressure switch detect <3 psi; PUMP TOLD TO RUN"
+    ],
+    "explanation": "Correct answer: 1850 psi +/- 50. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 63,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-064",
+    "deckId": "systems-review-questions",
+    "question": "Temperature..",
+    "answer": "70",
+    "type": "multiple_choice",
+    "choices": [
+      "70",
+      "F; 70 DEGREES; 90 DEGREES F",
+      "49",
+      "No"
+    ],
+    "explanation": "Correct answer: 70. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 64,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-065",
+    "deckId": "systems-review-questions",
+    "question": "Operate windshield on dry glass?",
+    "answer": "No",
+    "type": "multiple_choice",
+    "choices": [
+      "No",
+      "INCR/DECR, manual = no knob",
+      "Yes as long as gens good; 24 V, battery no longer charging",
+      "7:1"
+    ],
+    "explanation": "Correct answer: No. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 65,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-066",
+    "deckId": "systems-review-questions",
+    "question": "ICE VANES EXTENDED, what results? (3)..",
+    "answer": "Engine torque DECREASE – around 40-60 ft lbs; ITT may INCREASE; Range REDUCED – around 10-12%",
+    "type": "multiple_choice",
+    "choices": [
+      "Engine torque DECREASE – around 40-60 ft lbs; ITT may INCREASE; Range REDUCED – around 10-12%",
+      "9710 LBS",
+      "9168 LBS",
+      "2288 +/- 40"
+    ],
+    "explanation": "Correct answer: Engine torque DECREASE – around 40-60 ft lbs; ITT may INCREASE; Range REDUCED – around 10-12%. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 66,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-067",
+    "deckId": "systems-review-questions",
+    "question": "On deck electrical power to heating elements goes from 28 Vdc to ____ Vdc",
+    "answer": "14",
+    "type": "multiple_choice",
+    "choices": [
+      "14",
+      "14 FT 2.6 IN",
+      "14, 10 primary, 4 secondary; 2 igniter plugs",
+      "49"
+    ],
+    "explanation": "Correct answer: 14. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 67,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-068",
+    "deckId": "systems-review-questions",
+    "question": "Except during TO roll, pitot heat SHOULD/SHOULD NOT be used while aircraft on ground..",
+    "answer": "SHOULD NOT; Overheat possible, lack of cooling airflow",
+    "type": "multiple_choice",
+    "choices": [
+      "SHOULD NOT; Overheat possible, lack of cooling airflow",
+      "DOES NOT",
+      "Not initially; Discharging –see page 2-13",
+      "7:1"
+    ],
+    "explanation": "Correct answer: SHOULD NOT; Overheat possible, lack of cooling airflow. Sources: Systems Review Questions.docx.pdf p.7.",
+    "orderIndex": 68,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-069",
+    "deckId": "systems-review-questions",
+    "question": "Gets info from AHRS 1 OR 2?",
+    "answer": "YES",
+    "type": "multiple_choice",
+    "choices": [
+      "YES",
+      "Yes as long as gens good; 24 V, battery no longer charging",
+      "7:1",
+      "3-9"
+    ],
+    "explanation": "Correct answer: YES. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 69,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-070",
+    "deckId": "systems-review-questions",
+    "question": "Has its own ADC?",
+    "answer": "NAV 1",
+    "type": "multiple_choice",
+    "choices": [
+      "NAV 1",
+      "7:1",
+      "C-OM 1; R-TU; A-UDIO (PILOT); N-AV 1; E-SIS",
+      "49"
+    ],
+    "explanation": "Correct answer: NAV 1. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 70,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-071",
+    "deckId": "systems-review-questions",
+    "question": "AV ESSENTIAL BUS POWERS: CRANE..",
+    "answer": "C-OM 1; R-TU; A-UDIO (PILOT); N-AV 1; E-SIS",
+    "type": "multiple_choice",
+    "choices": [
+      "C-OM 1; R-TU; A-UDIO (PILOT); N-AV 1; E-SIS",
+      "7:1",
+      "NAV 1",
+      "L/R fire exting; Threshold lights"
+    ],
+    "explanation": "Correct answer: C-OM 1; R-TU; A-UDIO (PILOT); N-AV 1; E-SIS. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 71,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-072",
+    "deckId": "systems-review-questions",
+    "question": "FMS consisted of ____ and _____ computer.",
+    "answer": "CDU and FMS",
+    "type": "multiple_choice",
+    "choices": [
+      "CDU and FMS",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: CDU and FMS. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 72,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-073",
+    "deckId": "systems-review-questions",
+    "question": "System blends input from ____, _____, and____ to compute present position",
+    "answer": "VOR, DME, GPS",
+    "type": "multiple_choice",
+    "choices": [
+      "VOR, DME, GPS",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: VOR, DME, GPS. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 73,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-074",
+    "deckId": "systems-review-questions",
+    "question": "CDU- TUN button allows tune and select for:..",
+    "answer": "COM1; NAV1 AND NAV2 (receive VOR/LOC freqs only); DMEHOLD; ATC; ADF",
+    "type": "multiple_choice",
+    "choices": [
+      "COM1; NAV1 AND NAV2 (receive VOR/LOC freqs only); DMEHOLD; ATC; ADF",
+      "49",
+      "70",
+      "No"
+    ],
+    "explanation": "Correct answer: COM1; NAV1 AND NAV2 (receive VOR/LOC freqs only); DMEHOLD; ATC; ADF. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 74,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-075",
+    "deckId": "systems-review-questions",
+    "question": "FLIGH DIRECTOR (FD) provides ___ and ____ guidance based on crew inputs on the ____",
+    "answer": "Pitch and roll; FGP (Flight Guidance System)",
+    "type": "multiple_choice",
+    "choices": [
+      "Pitch and roll; FGP (Flight Guidance System)",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: Pitch and roll; FGP (Flight Guidance System). Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 75,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-076",
+    "deckId": "systems-review-questions",
+    "question": "Autopilot may be engaged at ____ on dep, ____ at cruise, disengaged by ____ on aprch",
+    "answer": "400 AGL dep; 1000 AGL cruise; 180 AGL aprch",
+    "type": "multiple_choice",
+    "choices": [
+      "400 AGL dep; 1000 AGL cruise; 180 AGL aprch",
+      "400-790, 790, 1090 Celsius",
+      "227 KIAS, 4 KIAS/1000’ ABOVE 15,500 ft MSL",
+      "49"
+    ],
+    "explanation": "Correct answer: 400 AGL dep; 1000 AGL cruise; 180 AGL aprch. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 76,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-077",
+    "deckId": "systems-review-questions",
+    "question": "TAS provides/does not provide resolution..",
+    "answer": "DOES NOT",
+    "type": "multiple_choice",
+    "choices": [
+      "DOES NOT",
+      "Not initially; Discharging –see page 2-13",
+      "SHOULD NOT; Overheat possible, lack of cooling airflow",
+      "7:1"
+    ],
+    "explanation": "Correct answer: DOES NOT. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 77,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-078",
+    "deckId": "systems-review-questions",
+    "question": "Weather radar antenna located on _____",
+    "answer": "Nose of aircraft",
+    "type": "multiple_choice",
+    "choices": [
+      "Nose of aircraft",
+      "7:1",
+      "3-9",
+      "NAV 1"
+    ],
+    "explanation": "Correct answer: Nose of aircraft. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 78,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-079",
+    "deckId": "systems-review-questions",
+    "question": "Detect Precip (WX mode) up to ____ NM",
+    "answer": "300",
+    "type": "multiple_choice",
+    "choices": [
+      "300",
+      "49",
+      "70",
+      "No"
+    ],
+    "explanation": "Correct answer: 300. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 79,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-rev-080",
+    "deckId": "systems-review-questions",
+    "question": "Detect Turb (WX + T) up to ____ NM",
+    "answer": "50",
+    "type": "multiple_choice",
+    "choices": [
+      "50",
+      "50 FT 2.9 IN",
+      "1850 psi +/- 50",
+      "49"
+    ],
+    "explanation": "Correct answer: 50. Sources: Systems Review Questions.docx.pdf p.8.",
+    "orderIndex": 80,
+    "sources": [
+      "Systems Review Questions.docx.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental review source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  }
+]

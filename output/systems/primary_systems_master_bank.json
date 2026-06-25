@@ -1,0 +1,3794 @@
+[
+  {
+    "id": "sys-pri-001",
+    "deckId": "systems-review",
+    "question": "What is the maximum crosswind component for the T-44C?",
+    "answer": "20 kts",
+    "type": "multiple_choice",
+    "choices": [
+      "20 kts",
+      "15 kts",
+      "25 kts",
+      "30 kts"
+    ],
+    "explanation": "Correct answer: 20 kts. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 1,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-002",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The pilot's and copilot's shoulder harnesses [blank]?",
+    "answer": "will lock with a 2-3G deceleration",
+    "type": "multiple_choice",
+    "choices": [
+      "will lock with a 2-3G deceleration",
+      "will lock if 2-3 G's are pulled",
+      "will lock with a 2-3G acceleration",
+      "Can be manually locked by using the manual lock handle"
+    ],
+    "explanation": "Correct answer: will lock with a 2-3G deceleration. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 2,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-003",
+    "deckId": "systems-review",
+    "question": "After an engine failure after takeoff, what Vyse speed should you maintain?",
+    "answer": "110 KIAS",
+    "type": "multiple_choice",
+    "choices": [
+      "110 KIAS",
+      "91 KIAS",
+      "102 KIAS",
+      "120 KIAS"
+    ],
+    "explanation": "Correct answer: 110 KIAS. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 3,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-004",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: To carry passengers, the minimum crew is a(n)[blank] and a(n)[blank]?",
+    "answer": "Aircraft Commander, Student Naval Aviator",
+    "type": "multiple_choice",
+    "choices": [
+      "Aircraft Commander, Student Naval Aviator",
+      "control reverse propeller pitch and engine power when the aircraft is on deck",
+      "31V",
+      "18V"
+    ],
+    "explanation": "Correct answer: Aircraft Commander, Student Naval Aviator. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 4,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-005",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: In the T-44C, [blank]?",
+    "answer": "a relief tube and non-flushing lavatory (toilet) are located aft of the main entrance",
+    "type": "multiple_choice",
+    "choices": [
+      "a relief tube and non-flushing lavatory (toilet) are located aft of the main entrance",
+      "an audio control panel allows the observer to handle all communications",
+      "the alternate static air inlet is located within the pressurized cabin",
+      "non-flared landings are allowed but not to exceed 600fpm rate of descent"
+    ],
+    "explanation": "Correct answer: a relief tube and non-flushing lavatory (toilet) are located aft of the main entrance. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 5,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-006",
+    "deckId": "systems-review",
+    "question": "True or false: It is an acceptable practice to tow the aircraft with the control lock installed in the rudder?",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 6,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-007",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The engine operating condition labeled MAX CONTINUOUS is used for [blank]?",
+    "answer": "emergency use at the discretion of the pilot",
+    "type": "multiple_choice",
+    "choices": [
+      "emergency use at the discretion of the pilot",
+      "1315 ft-lbs at 2200RPM",
+      "1520 ft-lbs at 1900RPM",
+      "If the flaps are up or at the approach position"
+    ],
+    "explanation": "Correct answer: emergency use at the discretion of the pilot. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 7,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-008",
+    "deckId": "systems-review",
+    "question": "In Albuquerque, NM (field elevation is 5355ft MSL) on an August afternoon (40C) your takeoff?",
+    "answer": "be ITT limited at 790C for 5 minutes on takeoff and 765C in the climb",
+    "type": "multiple_choice",
+    "choices": [
+      "be ITT limited at 790C for 5 minutes on takeoff and 765C in the climb",
+      "be torque limited at 1315ft-lb on takeoff and ITT limited at 790F in the climb",
+      "allow you to keep ITT at 790C for the normal takeoff and climb to cruising altitude, due to",
+      "790 C"
+    ],
+    "explanation": "Correct answer: be ITT limited at 790C for 5 minutes on takeoff and 765C in the climb. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 8,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-009",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The power levers adjust the N1 speed governor in the fuel control unit and [blank]?",
+    "answer": "control reverse propeller pitch and engine power when the aircraft is on deck",
+    "type": "multiple_choice",
+    "choices": [
+      "control reverse propeller pitch and engine power when the aircraft is on deck",
+      "are used to start or stop the flow of fuel to the engine",
+      "adjust the flight idle speed of the engine between approximately 51-73% N1",
+      "are connected to the start control unit"
+    ],
+    "explanation": "Correct answer: control reverse propeller pitch and engine power when the aircraft is on deck. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 9,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-010",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: According to the NATOPS engine starting procedures, a start should be aborted if the ITT is likely to exceed [blank] or if there is no light off within [blank] seconds of placing the condition?",
+    "answer": "925C, 10 seconds",
+    "type": "multiple_choice",
+    "choices": [
+      "925C, 10 seconds",
+      "10 to 99 C",
+      "Left; 6 seconds",
+      "10 Hours before overhaul"
+    ],
+    "explanation": "Correct answer: 925C, 10 seconds. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 10,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-011",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The oil cooler uses a thermal bypass valve to keep the oil at a normal temperature of [blank]?",
+    "answer": "10 to 99 C",
+    "type": "multiple_choice",
+    "choices": [
+      "10 to 99 C",
+      "790 C",
+      "925 C",
+      "1090 C"
+    ],
+    "explanation": "Correct answer: 10 to 99 C. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 11,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-012",
+    "deckId": "systems-review",
+    "question": "Choose the INCORRECT statement.",
+    "answer": "Fuel control heat warms the fuel just prior to the fuel control unit",
+    "type": "multiple_choice",
+    "choices": [
+      "Fuel control heat warms the fuel just prior to the fuel control unit",
+      "Windshield wipers should only be operated on wet glass",
+      "The pilot, copilot, and observer all have demand type oxygen masks",
+      "The mechanically-activated ice vanes decrease aircraft range when used"
+    ],
+    "explanation": "Correct answer: Fuel control heat warms the fuel just prior to the fuel control unit. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 12,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-013",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: Engine oil [blank] and the oil TANK contains [blank] of oil?",
+    "answer": "operates the prop pitch change mechanisms and torquemeter system, 9 quarts",
+    "type": "multiple_choice",
+    "choices": [
+      "operates the prop pitch change mechanisms and torquemeter system, 9 quarts",
+      "cools and lubricates the engine, 9 gallons",
+      "cools and lubricates the engine, 14 quarts",
+      "Operates the prop pitch change mechanism and torquemeter system, 14 quarts"
+    ],
+    "explanation": "Correct answer: operates the prop pitch change mechanisms and torquemeter system, 9 quarts. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 13,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-014",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: In the Seagull operating area, you are initiating the recovery from a power-off clean stall. While setting the maximum power you notice that the left engine is only producing 300 ft-lbs of torque, but shows normally increasing N1, ITT, and fuel flow. This is probably due to [blank]?",
+    "answer": "a left compressor progressive bleed valve stuck open",
+    "type": "multiple_choice",
+    "choices": [
+      "a left compressor progressive bleed valve stuck open",
+      "a right compressor progressive bleed valve stuck closed",
+      "a left compressor progressive bleed valve stuck closed",
+      "a right compressor progressive bleed valve stuck open"
+    ],
+    "explanation": "Correct answer: a left compressor progressive bleed valve stuck open. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 14,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-015",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: Extending the engine ice protection vanes in flight will [blank]?",
+    "answer": "Cause a slight decrease in torque and slight increase in ITT",
+    "type": "multiple_choice",
+    "choices": [
+      "Cause a slight decrease in torque and slight increase in ITT",
+      "not affect fuel range A.",
+      "be automatic if the engine lip boot heat is turned on",
+      "bypass the dual oil interface"
+    ],
+    "explanation": "Correct answer: Cause a slight decrease in torque and slight increase in ITT. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 15,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-016",
+    "deckId": "systems-review",
+    "question": "True or false: The power lever is directly connected to the Starter Control Unit?",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 16,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-017",
+    "deckId": "systems-review",
+    "question": "True or false: The power turbine is directly connected to the reduction gear box, which turns the propeller?",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 17,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-018",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The propeller blades are driven to higher pitch angles by the action of [blank], such as when you [blank]?",
+    "answer": "Feather springs and blade shank counter weights, set 1900RPM after takeoff",
+    "type": "multiple_choice",
+    "choices": [
+      "Feather springs and blade shank counter weights, set 1900RPM after takeoff",
+      "oil pressure, set 2200RPM just prior to landing",
+      "Feather",
+      "oil pressure, set 1900RPM after takeoff"
+    ],
+    "explanation": "Correct answer: Feather springs and blade shank counter weights, set 1900RPM after takeoff. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 18,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-019",
+    "deckId": "systems-review",
+    "question": "Power lever movement from the beginning of the reverse range to full reverse will control the?",
+    "answer": "5 to -11 degrees",
+    "type": "multiple_choice",
+    "choices": [
+      "5 to -11 degrees",
+      "5 to -11 deg",
+      "5",
+      "5 Quarts"
+    ],
+    "explanation": "Correct answer: 5 to -11 degrees. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 19,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-020",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The Yellow PROP REV NOT READY light will illuminate if [blank]?",
+    "answer": "the gear handle is down and the prop levers are not full forward",
+    "type": "multiple_choice",
+    "choices": [
+      "the gear handle is down and the prop levers are not full forward",
+      "the gear handle is down and condition levers are not high idle",
+      "the gear handle is down and the power levers are aft of the idle position",
+      "the gear handle is up and the prop levers are not full forward"
+    ],
+    "explanation": "Correct answer: the gear handle is down and the prop levers are not full forward. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 20,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-021",
+    "deckId": "systems-review",
+    "question": "True or false: After securing the right engine due to a physically jammed power lever (jammed mid-range, 650ft-lbs) you notice that the right prop failed to feather. The alternate prop feathering?",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 21,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-022",
+    "deckId": "systems-review",
+    "question": "During flight, the prop RPM increases to 2288 and cannot be reduced. This indicates a failure?",
+    "answer": "Primary governor",
+    "type": "multiple_choice",
+    "choices": [
+      "Primary governor",
+      "Primary prop governor",
+      "Overspeed Governor",
+      "31V"
+    ],
+    "explanation": "Correct answer: Primary governor. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 22,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-023",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: While cruising at 5000ft, the right engine flames out due to a failure of the engine driven high pressure fuel pump. The autofeather system is not armed. The right propeller [blank]?",
+    "answer": "will only feather if the prop lever is brought to the feather position",
+    "type": "multiple_choice",
+    "choices": [
+      "will only feather if the prop lever is brought to the feather position",
+      "will feather as soon as N1 drops below 25%",
+      "will",
+      "will eventually feather with no action taken by the aircrew"
+    ],
+    "explanation": "Correct answer: will only feather if the prop lever is brought to the feather position. Sources: T-44C systems.pdf p.4.",
+    "orderIndex": 23,
+    "sources": [
+      "T-44C systems.pdf p.4"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-024",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: If the right boost pump circuit breaker pops in flight, you will notice [blank]?",
+    "answer": "Perhaps an audible pop, but no annunciator light because it is dual powered",
+    "type": "multiple_choice",
+    "choices": [
+      "Perhaps an audible pop, but no annunciator light because it is dual powered",
+      "RH FUEL PRESSURE light illuminating momentarily",
+      "Perhaps",
+      "a FUEL CROSSFEED light"
+    ],
+    "explanation": "Correct answer: Perhaps an audible pop, but no annunciator light because it is dual powered. Sources: T-44C systems.pdf p.4.",
+    "orderIndex": 24,
+    "sources": [
+      "T-44C systems.pdf p.4"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-025",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: In flight, the left transfer pump circuit breaker has popped and will not reset. This means [blank]?",
+    "answer": "the left transfer pump is inoperative and up to 28 gallons of fuel on that side is unusable",
+    "type": "multiple_choice",
+    "choices": [
+      "the left transfer pump is inoperative and up to 28 gallons of fuel on that side is unusable",
+      "the crossfeed system will have to be used to make use of all the fuel",
+      "the left transfer",
+      "the left transfer pump will have to be used in override mode"
+    ],
+    "explanation": "Correct answer: the left transfer pump is inoperative and up to 28 gallons of fuel on that side is unusable. Sources: T-44C systems.pdf p.4.",
+    "orderIndex": 25,
+    "sources": [
+      "T-44C systems.pdf p.4"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-026",
+    "deckId": "systems-review",
+    "question": "A red \"RH NO FUEL TRANSFER\" light has been illuminated. The total fuel quantity on the right side is 300lbs and the right nacelle quantity is 300lbs. Select the correct statement?",
+    "answer": "All of the right wing fuel has been transferred to the right nacelle tank",
+    "type": "multiple_choice",
+    "choices": [
+      "All of the right wing fuel has been transferred to the right nacelle tank",
+      "All of",
+      "The right 42 Gal float switch has failed",
+      "the right transfer pump has failed"
+    ],
+    "explanation": "Correct answer: All of the right wing fuel has been transferred to the right nacelle tank. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 26,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-027",
+    "deckId": "systems-review",
+    "question": "Engine operation with the RH FUEL PRESSURE light illuminated (suction lift) is time-limited?",
+    "answer": "10 Hours before overhaul",
+    "type": "multiple_choice",
+    "choices": [
+      "10 Hours before overhaul",
+      "10 to 99 C",
+      "925C, 10 seconds",
+      "CRANE for 5 amp hours"
+    ],
+    "explanation": "Correct answer: 10 Hours before overhaul. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 27,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-028",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: When operating in suction lift, a rapid climb out will result in [blank] on the affected engine beginning at approximately 13,000 ft?",
+    "answer": "a gradual power loss, followed by a complete power loss if the climb is continued",
+    "type": "multiple_choice",
+    "choices": [
+      "a gradual power loss, followed by a complete power loss if the climb is continued",
+      "Immediate flame out",
+      "a gradual",
+      "up to 28 gallons of fuel being trapped in the wing"
+    ],
+    "explanation": "Correct answer: a gradual power loss, followed by a complete power loss if the climb is continued. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 28,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-029",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: Loss of the Number 2 fuel bus (such as a popped right fuel panel/bus circuit breaker) would cause [blank]?",
+    "answer": "B and C are correct",
+    "type": "multiple_choice",
+    "choices": [
+      "B and C are correct",
+      "The RH NO FUEL TRANSFER light to illuminate",
+      "the right fuel gauge to read zero and result in the loss of the right transfer pump",
+      "up to 28 gallons of fuel being trapped in the wing"
+    ],
+    "explanation": "Correct answer: B and C are correct. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 29,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-030",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: In flight you shut down the left engine due to a chip light. You then decide to use single-engine crossfeed from the left engine to maximize your range. The [blank]?",
+    "answer": "Right engine's boost pump is off and the crossfeed is open",
+    "type": "multiple_choice",
+    "choices": [
+      "Right engine's boost pump is off and the crossfeed is open",
+      "Right engine's boost pump is on and the crossfeed is open A.",
+      "left engine's boost pump is on and the crossfeed is closed",
+      "left engine's bost pump is off and the crossfeed is open"
+    ],
+    "explanation": "Correct answer: Right engine's boost pump is off and the crossfeed is open. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 30,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-031",
+    "deckId": "systems-review",
+    "question": "True or false: The elevator trim tab is an anti-servo tab that moves in the same direction as the elevator?",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 31,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-032",
+    "deckId": "systems-review",
+    "question": "Which system is not affected by a landing gear squat switch?",
+    "answer": "Pitot Heat",
+    "type": "multiple_choice",
+    "choices": [
+      "Pitot Heat",
+      "Pressurization",
+      "Landing Gear Circuits",
+      "Engine Inlet Lip Boot"
+    ],
+    "explanation": "Correct answer: Pitot Heat. Sources: T-44C systems.pdf p.12, T-44C systems.pdf p.6.",
+    "orderIndex": 32,
+    "sources": [
+      "T-44C systems.pdf p.12",
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; Primary source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-033",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: When actuating the landing gear, coasting and over-travel are prevented by [blank] and?",
+    "answer": "Limit switches",
+    "type": "multiple_choice",
+    "choices": [
+      "Limit switches",
+      "Dynamic braking and limit switches",
+      "the ITT limit of 790 C before the torque limit",
+      "reach the ITT limit of 790 C before the torque limit"
+    ],
+    "explanation": "Correct answer: Limit switches. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 33,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-034",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The flight hour meter is automatically activated when airborne via the [blank]?",
+    "answer": "right squat switch",
+    "type": "multiple_choice",
+    "choices": [
+      "right squat switch",
+      "PROP SYNC switch; right main uplock switch",
+      "right wing",
+      "90% N1 switch"
+    ],
+    "explanation": "Correct answer: right squat switch. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 34,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-035",
+    "deckId": "systems-review",
+    "question": "When required to make a gear-up landing?",
+    "answer": "normal braking is possible from the pilot and copilot's side, and the tires will be in contact with the runway",
+    "type": "multiple_choice",
+    "choices": [
+      "normal braking is possible from the pilot and copilot's side, and the tires will be in contact with the runway",
+      "normal braking is not possible due to the squat switches being inoperative",
+      "normal braking is possible, but the tires will not be in contact with the runway",
+      "from the wing tank on one side to the engine on the other side"
+    ],
+    "explanation": "Correct answer: normal braking is possible from the pilot and copilot's side, and the tires will be in contact with the runway. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 35,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-036",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: With the CABIN TEMP MODE switch in MAN COOL position, rorating the CABIN TEMP control knob to the full decrease position will [blank]?",
+    "answer": "have no effect on the heat exchanger bypass valve position",
+    "type": "multiple_choice",
+    "choices": [
+      "have no effect on the heat exchanger bypass valve position",
+      "ensure maximum cooling of the cabin",
+      "reset the MANUAL TEMP control to full decrease",
+      "disable the electric windshield heat"
+    ],
+    "explanation": "Correct answer: have no effect on the heat exchanger bypass valve position. Sources: T-44C systems.pdf p.7.",
+    "orderIndex": 36,
+    "sources": [
+      "T-44C systems.pdf p.7"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-037",
+    "deckId": "systems-review",
+    "question": "The pressurization system outflow and safety valves share whic function in common?",
+    "answer": "Negative pressure relief so that atmospheric pressure does not exceed cabin pressure",
+    "type": "multiple_choice",
+    "choices": [
+      "Negative pressure relief so that atmospheric pressure does not exceed cabin pressure",
+      "Negative pressure relief so that cabin pressure does not exceed atmospheric pressure",
+      "Cabin climb and descent rate control",
+      "Cabin altitude control"
+    ],
+    "explanation": "Correct answer: Negative pressure relief so that atmospheric pressure does not exceed cabin pressure. Sources: T-44C systems.pdf p.7.",
+    "orderIndex": 37,
+    "sources": [
+      "T-44C systems.pdf p.7"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-038",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The pneumatic system provides suction (vacuum) which can be used to [blank]?",
+    "answer": "operate the rate gyro for the turn needle",
+    "type": "multiple_choice",
+    "choices": [
+      "operate the rate gyro for the turn needle",
+      "provide air data computer information",
+      "deflate the cabin door seal",
+      "provide vacuum to close the safety valve"
+    ],
+    "explanation": "Correct answer: operate the rate gyro for the turn needle. Sources: T-44C systems.pdf p.7.",
+    "orderIndex": 38,
+    "sources": [
+      "T-44C systems.pdf p.7"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-039",
+    "deckId": "systems-review",
+    "question": "After securing the gang bar, following execution of the Smoke/Fire of Unknown Origin?",
+    "answer": "None",
+    "type": "multiple_choice",
+    "choices": [
+      "None",
+      "31V",
+      "18V",
+      "7:1"
+    ],
+    "explanation": "Correct answer: None. Sources: T-44C systems.pdf p.7.",
+    "orderIndex": 39,
+    "sources": [
+      "T-44C systems.pdf p.7"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-040",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The auxiliary battery is located in the avionics bay and provides [blank] power to the Avionics?",
+    "answer": "24 VDC",
+    "type": "multiple_choice",
+    "choices": [
+      "24 VDC",
+      "28VDC",
+      "31V",
+      "18V"
+    ],
+    "explanation": "Correct answer: 24 VDC. Sources: T-44C systems.pdf p.7.",
+    "orderIndex": 40,
+    "sources": [
+      "T-44C systems.pdf p.7"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-041",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The engine fire extinguishers are activated by power from the [blank] Bus?",
+    "answer": "Hot Battery Bus",
+    "type": "multiple_choice",
+    "choices": [
+      "Hot Battery Bus",
+      "Right main Bus, generator control box",
+      "Call for an APU to charge the battery",
+      "No initial equipment loss, battery discharging"
+    ],
+    "explanation": "Correct answer: Hot Battery Bus. Sources: T-44C systems.pdf p.8.",
+    "orderIndex": 41,
+    "sources": [
+      "T-44C systems.pdf p.8"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-042",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: After shutting down the left engine you observe the battery ammeter indicating a 50 amp discharge (no other failures observed). This would indicate [blank]?",
+    "answer": "A Failure of the right current limiter",
+    "type": "multiple_choice",
+    "choices": [
+      "A Failure of the right current limiter",
+      "normal operation because the left generator control box failed when the engine shut",
+      "right wing",
+      "right main uplock"
+    ],
+    "explanation": "Correct answer: A Failure of the right current limiter. Sources: T-44C systems.pdf p.8.",
+    "orderIndex": 42,
+    "sources": [
+      "T-44C systems.pdf p.8"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-043",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: After levelling off at 20,000ft, you do the cruise checklist and notice the right fuel quantity gauge reading zero in the total and nacelle positions. There are no annunciator lights illuminated. A possible cause is [blank]?",
+    "answer": "the No.2 fuel (panel) bus circuit breaker has popped",
+    "type": "multiple_choice",
+    "choices": [
+      "the No.2 fuel (panel) bus circuit breaker has popped",
+      "a current limiter failure",
+      "a generator failure",
+      "a transfer pump failure"
+    ],
+    "explanation": "Correct answer: the No.2 fuel (panel) bus circuit breaker has popped. Sources: T-44C systems.pdf p.8.",
+    "orderIndex": 43,
+    "sources": [
+      "T-44C systems.pdf p.8"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-044",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: During the preflight inspection, you notice the main battery voltage is reading 21 volts. You should [blank]?",
+    "answer": "Call for an APU to start the left engine",
+    "type": "multiple_choice",
+    "choices": [
+      "Call for an APU to start the left engine",
+      "Call for an APU to start the right engine",
+      "perform a battery start of the right and left engines",
+      "performa a battery start of the left engine then an APU start of the right engine"
+    ],
+    "explanation": "Correct answer: Call for an APU to start the left engine. Sources: T-44C systems.pdf p.8.",
+    "orderIndex": 44,
+    "sources": [
+      "T-44C systems.pdf p.8"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-045",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: The right generator is failing internally and the output voltage is dropping. The unit that senses this under-voltage and disconnects the generator from the [blank] bus is called the [blank]?",
+    "answer": "Right main Bus, generator control box",
+    "type": "multiple_choice",
+    "choices": [
+      "Right main Bus, generator control box",
+      "Right Main, generator control box",
+      "battery, generator control box",
+      "Right main, DC-to-DC converter"
+    ],
+    "explanation": "Correct answer: Right main Bus, generator control box. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 45,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-046",
+    "deckId": "systems-review",
+    "question": "You and the copilot have acted quickly to reduce electrical loads following a dual generator failure. The battery is assumed to be fully charged and the battery ammeter is showing a 40?",
+    "answer": "60 minutes",
+    "type": "multiple_choice",
+    "choices": [
+      "60 minutes",
+      "be ITT limited at 790C for 5 minutes on takeoff and 765C in the climb",
+      "5",
+      "4"
+    ],
+    "explanation": "Correct answer: 60 minutes. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 46,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-047",
+    "deckId": "systems-review",
+    "question": "In the unlikely event of a dual generator failure and a depleted main battery, the auxiliary?",
+    "answer": "Com-1",
+    "type": "multiple_choice",
+    "choices": [
+      "Com-1",
+      "7:1",
+      "15:1",
+      "1 1/4 gpm, 500 pph"
+    ],
+    "explanation": "Correct answer: Com-1. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 47,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-048",
+    "deckId": "systems-review",
+    "question": "In a dual-generator failure with a depleted main battery, what can the auxiliary battery power?",
+    "answer": "RTU",
+    "type": "multiple_choice",
+    "choices": [
+      "RTU",
+      "31V",
+      "18V",
+      "7:1"
+    ],
+    "explanation": "Correct answer: RTU. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 48,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-049",
+    "deckId": "systems-review",
+    "question": "The RH GEN OUT light has illuminated. You notice that the copilots PFD has gone dark. The?",
+    "answer": "ESIS",
+    "type": "multiple_choice",
+    "choices": [
+      "ESIS",
+      "31V",
+      "18V",
+      "7:1"
+    ],
+    "explanation": "Correct answer: ESIS. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 49,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-050",
+    "deckId": "systems-review",
+    "question": "What are the four sources of DC power on the T-44C?",
+    "answer": "2. 28 V, 250 amp starter gen left",
+    "type": "multiple_choice",
+    "choices": [
+      "2. 28 V, 250 amp starter gen left",
+      "The left No.2 subpanel (feeder) circuit breaker may be reset once in flight",
+      "left seat",
+      "14ft 2.6in"
+    ],
+    "explanation": "Correct answer: 2. 28 V, 250 amp starter gen left. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 50,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-051",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Gen control box overvoltage protection at?",
+    "answer": "31V",
+    "type": "multiple_choice",
+    "choices": [
+      "31V",
+      "24 VDC",
+      "28VDC",
+      "18V"
+    ],
+    "explanation": "Correct answer: 31V. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 51,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-052",
+    "deckId": "systems-review",
+    "question": "What are the main purposes of the T-44C main battery?",
+    "answer": "2. power for start",
+    "type": "multiple_choice",
+    "choices": [
+      "2. power for start",
+      "Call for an APU to start the left engine",
+      "14ft 2.6in",
+      "power lever"
+    ],
+    "explanation": "Correct answer: 2. power for start. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 52,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-053",
+    "deckId": "systems-review",
+    "question": "Items dual powered by hot batt and fuel bus?",
+    "answer": "Boost pumps, firewall valves, crossfeed valve",
+    "type": "multiple_choice",
+    "choices": [
+      "Boost pumps, firewall valves, crossfeed valve",
+      "Crossfeed valve, boost pump, firewall valve",
+      "pump and the crossfeed valve can be closed to identify the failed boost",
+      "A boost pump failure; the crossfeed valve can be closed to identify the failed pump"
+    ],
+    "explanation": "Correct answer: Boost pumps, firewall valves, crossfeed valve. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 53,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-054",
+    "deckId": "systems-review",
+    "question": "How many amps is the current limiter slow-blow fuse?",
+    "answer": "325",
+    "type": "multiple_choice",
+    "choices": [
+      "325",
+      "5",
+      "4",
+      "30"
+    ],
+    "explanation": "Correct answer: 325. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 54,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-055",
+    "deckId": "systems-review",
+    "question": "Gen fail + opposite side current limiter?",
+    "answer": "No initial equipment loss, battery discharging",
+    "type": "multiple_choice",
+    "choices": [
+      "No initial equipment loss, battery discharging",
+      "Failed side equipment loss, no battery discharge",
+      "No equipment is lost, but the generators cannot operate in parallel",
+      "Hot Battery Bus"
+    ],
+    "explanation": "Correct answer: No initial equipment loss, battery discharging. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 55,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-056",
+    "deckId": "systems-review",
+    "question": "Gen fail + same side current limiter?",
+    "answer": "Failed side equipment loss, no battery discharge",
+    "type": "multiple_choice",
+    "choices": [
+      "Failed side equipment loss, no battery discharge",
+      "No initial equipment loss, battery discharging",
+      "No equipment is lost, but the generators cannot operate in parallel",
+      "Hot Battery Bus"
+    ],
+    "explanation": "Correct answer: Failed side equipment loss, no battery discharge. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 56,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-057",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Avionics master switch fail?",
+    "answer": "pull master power CB",
+    "type": "multiple_choice",
+    "choices": [
+      "pull master power CB",
+      "power lever",
+      "Armed, both power levers above 90%",
+      "Inability to achieve high power settings"
+    ],
+    "explanation": "Correct answer: pull master power CB. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 57,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-058",
+    "deckId": "systems-review",
+    "question": "What type of engine is installed on the T-44C?",
+    "answer": "PT6A- 37B",
+    "type": "multiple_choice",
+    "choices": [
+      "PT6A- 37B",
+      "5",
+      "4",
+      "30"
+    ],
+    "explanation": "Correct answer: PT6A- 37B. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 58,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-059",
+    "deckId": "systems-review",
+    "question": "What is the T-44C engine compression ratio?",
+    "answer": "7:1",
+    "type": "multiple_choice",
+    "choices": [
+      "7:1",
+      "15:1",
+      "Com-1",
+      "4.7 PSID relief"
+    ],
+    "explanation": "Correct answer: 7:1. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 59,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-060",
+    "deckId": "systems-review",
+    "question": "What percent of engine air is used for combustion, and what is the remaining air used for?",
+    "answer": "25, 75, cooling",
+    "type": "multiple_choice",
+    "choices": [
+      "25, 75, cooling",
+      "62-75% N1",
+      "5",
+      "4"
+    ],
+    "explanation": "Correct answer: 25, 75, cooling. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 60,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-061",
+    "deckId": "systems-review",
+    "question": "What is the reduction gearbox ratio?",
+    "answer": "15:1",
+    "type": "multiple_choice",
+    "choices": [
+      "15:1",
+      "15",
+      "7:1",
+      "Com-1"
+    ],
+    "explanation": "Correct answer: 15:1. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 61,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-062",
+    "deckId": "systems-review",
+    "question": "33,000 and 28,500 rpm turbine reduces to?",
+    "answer": "2200, 1900 rpm prop",
+    "type": "multiple_choice",
+    "choices": [
+      "2200, 1900 rpm prop",
+      "1900-2100 rpm",
+      "2420 RPM",
+      "<800 rpm"
+    ],
+    "explanation": "Correct answer: 2200, 1900 rpm prop. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 62,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-063",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: Oil to fuel heater valves begin to close at [blank] and fully close at [blank]?",
+    "answer": "70, 90 F",
+    "type": "multiple_choice",
+    "choices": [
+      "70, 90 F",
+      "95 deg F",
+      "90% N1 switch",
+      "Armed, both power levers above 90%"
+    ],
+    "explanation": "Correct answer: 70, 90 F. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 63,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-064",
+    "deckId": "systems-review",
+    "question": "What blade angle corresponds to flight idle?",
+    "answer": "15 deg",
+    "type": "multiple_choice",
+    "choices": [
+      "15 deg",
+      "blade angle 15 to -5 deg",
+      "15",
+      "15:1"
+    ],
+    "explanation": "Correct answer: 15 deg. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 64,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-065",
+    "deckId": "systems-review",
+    "question": "What blade-angle range defines reverse?",
+    "answer": "5 to -11 deg",
+    "type": "multiple_choice",
+    "choices": [
+      "5 to -11 deg",
+      "5 to -11 degrees",
+      "blade angle 15 to -5 deg",
+      "dead prop windmilling, live engine takeoff power, 5 deg bank angle into"
+    ],
+    "explanation": "Correct answer: 5 to -11 deg. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 65,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-066",
+    "deckId": "systems-review",
+    "question": "What does each fire extinguisher contain?",
+    "answer": "2.5 lbs of Halon 1211",
+    "type": "multiple_choice",
+    "choices": [
+      "2.5 lbs of Halon 1211",
+      "5",
+      "5 Quarts",
+      "14ft 2.6in"
+    ],
+    "explanation": "Correct answer: 2.5 lbs of Halon 1211. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 66,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-067",
+    "deckId": "systems-review",
+    "question": "If you lose all electrical what will remain?",
+    "answer": "Wet compass and turn indicator",
+    "type": "multiple_choice",
+    "choices": [
+      "Wet compass and turn indicator",
+      "operate the rate gyro for the turn needle",
+      "turn electric heat to GRND MAX and observe a generator load increase",
+      "drops below 410 +/- 50 it will turn off autofeather for opposite engine"
+    ],
+    "explanation": "Correct answer: Wet compass and turn indicator. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 67,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-068",
+    "deckId": "systems-review",
+    "question": "At what N1 range does the compressor bleed valve operate?",
+    "answer": "62-75% N1",
+    "type": "multiple_choice",
+    "choices": [
+      "62-75% N1",
+      "N1",
+      "79% N1",
+      "90% N1 switch"
+    ],
+    "explanation": "Correct answer: 62-75% N1. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 68,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-069",
+    "deckId": "systems-review",
+    "question": "A compressive bleed valve stuck open will cause?",
+    "answer": "Inability to achieve high power settings",
+    "type": "multiple_choice",
+    "choices": [
+      "Inability to achieve high power settings",
+      "power lever",
+      "pull master power CB",
+      "Armed, both power levers above 90%"
+    ],
+    "explanation": "Correct answer: Inability to achieve high power settings. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 69,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-070",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for The power lever is connected to?",
+    "answer": "Cam box- 11inch rod +beta linkage- FCU",
+    "type": "multiple_choice",
+    "choices": [
+      "Cam box- 11inch rod +beta linkage- FCU",
+      "Propeller Linkage Failure",
+      "Right main Bus, generator control box",
+      "5"
+    ],
+    "explanation": "Correct answer: Cam box- 11inch rod +beta linkage- FCU. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 70,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-071",
+    "deckId": "systems-review",
+    "question": "What is the prop lever connected to?",
+    "answer": "Primary prop governor",
+    "type": "multiple_choice",
+    "choices": [
+      "Primary prop governor",
+      "Primary governor",
+      "Overspeed Governor",
+      "2200, 1900 rpm prop"
+    ],
+    "explanation": "Correct answer: Primary prop governor. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 71,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-072",
+    "deckId": "systems-review",
+    "question": "What is the condition lever connected to?",
+    "answer": "starter control unit",
+    "type": "multiple_choice",
+    "choices": [
+      "starter control unit",
+      "engine start control unit",
+      "Fuel control heat warms the fuel just prior to the fuel control unit",
+      "Right main Bus, generator control box"
+    ],
+    "explanation": "Correct answer: starter control unit. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 72,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-073",
+    "deckId": "systems-review",
+    "question": "What does the condition lever do?",
+    "answer": "Cutoff fuel supply and control idle speeds",
+    "type": "multiple_choice",
+    "choices": [
+      "Cutoff fuel supply and control idle speeds",
+      "Fuel control heat warms the fuel just prior to the fuel control unit",
+      "starter control unit",
+      "engine start control unit"
+    ],
+    "explanation": "Correct answer: Cutoff fuel supply and control idle speeds. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 73,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-074",
+    "deckId": "systems-review",
+    "question": "What is considered a feathered prop?",
+    "answer": "<800 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "<800 rpm",
+      "2420 RPM",
+      "2332 rpm",
+      "1900-2100 rpm"
+    ],
+    "explanation": "Correct answer: <800 rpm. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 74,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-075",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Crossfeed set up Feeding boost?",
+    "answer": "pump and transfer on + crossfeed on. Receiving tank boost pump off",
+    "type": "multiple_choice",
+    "choices": [
+      "pump and transfer on + crossfeed on. Receiving tank boost pump off",
+      "feeding side boost pump on, receiving side boost pump off",
+      "Right engine's boost pump is off and the crossfeed is open",
+      "Crossfeed valve, boost pump, firewall valve"
+    ],
+    "explanation": "Correct answer: pump and transfer on + crossfeed on. Receiving tank boost pump off. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 75,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-076",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Gear up, flaps up,?",
+    "answer": "dead prop windmilling, live engine takeoff power, 5 deg bank angle into",
+    "type": "multiple_choice",
+    "choices": [
+      "dead prop windmilling, live engine takeoff power, 5 deg bank angle into",
+      "blade angle 15 to -5 deg",
+      "5 to -11 deg",
+      "You may not be able to obtain takeoff power"
+    ],
+    "explanation": "Correct answer: dead prop windmilling, live engine takeoff power, 5 deg bank angle into. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 76,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-077",
+    "deckId": "systems-review",
+    "question": "Vmca conditions live engine NWS deg of turn?",
+    "answer": "12 L, 14 R, with brakes 48 deg",
+    "type": "multiple_choice",
+    "choices": [
+      "12 L, 14 R, with brakes 48 deg",
+      "15 deg",
+      "14 qtz",
+      "43 deg"
+    ],
+    "explanation": "Correct answer: 12 L, 14 R, with brakes 48 deg. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 77,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-078",
+    "deckId": "systems-review",
+    "question": "What switch position does the landing gear warning system use?",
+    "answer": "79% N1",
+    "type": "multiple_choice",
+    "choices": [
+      "79% N1",
+      "if both power levers are retarded below 79% N1",
+      "will activate if both power levers are retarded below the 79% N1 position",
+      "N1"
+    ],
+    "explanation": "Correct answer: 79% N1. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 78,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-079",
+    "deckId": "systems-review",
+    "question": "What prevents the landing gear from trying to extend when pulling 3 Gs in flight?",
+    "answer": "the jackscrews in each actuator",
+    "type": "multiple_choice",
+    "choices": [
+      "the jackscrews in each actuator",
+      "31V",
+      "18V",
+      "7:1"
+    ],
+    "explanation": "Correct answer: the jackscrews in each actuator. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 79,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-080",
+    "deckId": "systems-review",
+    "question": "What has priority over the cockpit electric heater to prevent high generator loading?",
+    "answer": "propeller de-ice",
+    "type": "multiple_choice",
+    "choices": [
+      "propeller de-ice",
+      "Propeller Linkage Failure",
+      "control reverse propeller pitch and engine power when the aircraft is on deck",
+      "31V"
+    ],
+    "explanation": "Correct answer: propeller de-ice. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 80,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-081",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Autoignition solenoid when the failed engine?",
+    "answer": "drops below 410 +/- 50 it will turn off autofeather for opposite engine",
+    "type": "multiple_choice",
+    "choices": [
+      "drops below 410 +/- 50 it will turn off autofeather for opposite engine",
+      "drops below 200 +/- 40 it will cause autofeather system to activate",
+      "Call for an APU to start the left engine",
+      "operate the rate gyro for the turn needle"
+    ],
+    "explanation": "Correct answer: drops below 410 +/- 50 it will turn off autofeather for opposite engine. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 81,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-082",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Autofeather solenoid When failed engine?",
+    "answer": "drops below 200 +/- 40 it will cause autofeather system to activate",
+    "type": "multiple_choice",
+    "choices": [
+      "drops below 200 +/- 40 it will cause autofeather system to activate",
+      "drops below 410 +/- 50 it will turn off autofeather for opposite engine",
+      "will activate if both power levers are retarded below the 79% N1 position",
+      "Deactivation of the autofeather system"
+    ],
+    "explanation": "Correct answer: drops below 200 +/- 40 it will cause autofeather system to activate. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 82,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-083",
+    "deckId": "systems-review",
+    "question": "Can you operate weather radar on deck?",
+    "answer": "yes",
+    "type": "multiple_choice",
+    "choices": [
+      "yes",
+      "31V",
+      "18V",
+      "7:1"
+    ],
+    "explanation": "Correct answer: yes. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 83,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-084",
+    "deckId": "systems-review",
+    "question": "A loadmeter reading of 0.4 would indicate an output current of?",
+    "answer": "100 amps",
+    "type": "multiple_choice",
+    "choices": [
+      "100 amps",
+      "250 amps",
+      "325 amps",
+      "42 amps"
+    ],
+    "explanation": "Correct answer: 100 amps. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 84,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-085",
+    "deckId": "systems-review",
+    "question": "What is the compressor speed at 100%?",
+    "answer": "37,500",
+    "type": "multiple_choice",
+    "choices": [
+      "37,500",
+      "1 1/4 gpm, 500 pph",
+      "5",
+      "4"
+    ],
+    "explanation": "Correct answer: 37,500. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 85,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-086",
+    "deckId": "systems-review",
+    "question": "When does the fuel collector pump return fuel to the nacelle tank when?",
+    "answer": "fuel drain collector is full and when electrical power is on",
+    "type": "multiple_choice",
+    "choices": [
+      "fuel drain collector is full and when electrical power is on",
+      "having to worry about power problems but you will get a fuel imbalance",
+      "control reverse propeller pitch and engine power when the aircraft is on deck",
+      "power lever"
+    ],
+    "explanation": "Correct answer: fuel drain collector is full and when electrical power is on. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 86,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-087",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: On takeoff out of Navy corpus you are normally [blank] limited. As you climb you become [blank]?",
+    "answer": "torque, ITT",
+    "type": "multiple_choice",
+    "choices": [
+      "torque, ITT",
+      "the ITT limit of 790 C before the torque limit",
+      "decrease in torque, increase in ITT. Range 10-12%",
+      "reach the ITT limit of 790 C before the torque limit"
+    ],
+    "explanation": "Correct answer: torque, ITT. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 87,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-088",
+    "deckId": "systems-review",
+    "question": "What propeller components drive the prop toward feather?",
+    "answer": "feathering spring and bladeshank counterweights",
+    "type": "multiple_choice",
+    "choices": [
+      "feathering spring and bladeshank counterweights",
+      "of both AUTOFEATHER ARMED lights but no prop feathering",
+      "31V",
+      "18V"
+    ],
+    "explanation": "Correct answer: feathering spring and bladeshank counterweights. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 88,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-089",
+    "deckId": "systems-review",
+    "question": "What RPM range does the prop governor test reset to?",
+    "answer": "1900-2100 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "1900-2100 rpm",
+      "2200, 1900 rpm prop",
+      "2420 RPM",
+      "<800 rpm"
+    ],
+    "explanation": "Correct answer: 1900-2100 rpm. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 89,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-090",
+    "deckId": "systems-review",
+    "question": "At what RPM does the fuel topping governor activate?",
+    "answer": "2332 rpm",
+    "type": "multiple_choice",
+    "choices": [
+      "2332 rpm",
+      "2420 RPM",
+      "<800 rpm",
+      "1900-2100 rpm"
+    ],
+    "explanation": "Correct answer: 2332 rpm. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 90,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-091",
+    "deckId": "systems-review",
+    "question": "What RPM limit does the overspeed governor maintain?",
+    "answer": "2288 +/- 40",
+    "type": "multiple_choice",
+    "choices": [
+      "2288 +/- 40",
+      "drops below 200 +/- 40 it will cause autofeather system to activate",
+      "5",
+      "4"
+    ],
+    "explanation": "Correct answer: 2288 +/- 40. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 91,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-092",
+    "deckId": "systems-review",
+    "question": "Autofeather test allows what switch to be bypassed?",
+    "answer": "90% N1 switch",
+    "type": "multiple_choice",
+    "choices": [
+      "90% N1 switch",
+      "N1",
+      "79% N1",
+      "70, 90 F"
+    ],
+    "explanation": "Correct answer: 90% N1 switch. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 92,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-093",
+    "deckId": "systems-review",
+    "question": "The prop synchrophaser will recenter when?",
+    "answer": "When prop sync switch is moved to off",
+    "type": "multiple_choice",
+    "choices": [
+      "When prop sync switch is moved to off",
+      "PROP SYNC switch; right main uplock switch",
+      "Prop Sync, Right Main Uplock",
+      "90% N1 switch"
+    ],
+    "explanation": "Correct answer: When prop sync switch is moved to off. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 93,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-094",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for 3 unique items on overspeed governor?",
+    "answer": "test solenoid, auto feather solenoid, synchrophaser",
+    "type": "multiple_choice",
+    "choices": [
+      "test solenoid, auto feather solenoid, synchrophaser",
+      "will only feather if the prop lever is brought to the feather position",
+      "Feather springs and blade shank counter weights, set 1900RPM after takeoff",
+      "31V"
+    ],
+    "explanation": "Correct answer: test solenoid, auto feather solenoid, synchrophaser. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 94,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-095",
+    "deckId": "systems-review",
+    "question": "What is the T-44C oil system capacity?",
+    "answer": "14 qtz",
+    "type": "multiple_choice",
+    "choices": [
+      "14 qtz",
+      "14 Quarts",
+      "9 qtz, 5 measurable",
+      "14 Quarts, 5 Quarts measurable"
+    ],
+    "explanation": "Correct answer: 14 qtz. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 95,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-096",
+    "deckId": "systems-review",
+    "question": "What is the T-44C oil tank capacity?",
+    "answer": "9 qtz, 5 measurable",
+    "type": "multiple_choice",
+    "choices": [
+      "9 qtz, 5 measurable",
+      "14 Quarts, 5 Quarts measurable",
+      "5",
+      "14 qtz"
+    ],
+    "explanation": "Correct answer: 9 qtz, 5 measurable. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 96,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-097",
+    "deckId": "systems-review",
+    "question": "Which float switches will de-energize the transfer pump?",
+    "answer": "51 and 59 gallon",
+    "type": "multiple_choice",
+    "choices": [
+      "51 and 59 gallon",
+      "5",
+      "4",
+      "30"
+    ],
+    "explanation": "Correct answer: 51 and 59 gallon. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 97,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-098",
+    "deckId": "systems-review",
+    "question": "What does the transfer pump do?",
+    "answer": "Transfer fuel from the center tank to the nacelle tank",
+    "type": "multiple_choice",
+    "choices": [
+      "Transfer fuel from the center tank to the nacelle tank",
+      "All of the right wing fuel has been transferred to the right nacelle tank",
+      "NO FUEL TRANSFER annunciator light",
+      "from the wing tank on one side to the engine on the other side"
+    ],
+    "explanation": "Correct answer: Transfer fuel from the center tank to the nacelle tank. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 98,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-099",
+    "deckId": "systems-review",
+    "question": "What does Crossfeed function do? Feed fuel?",
+    "answer": "from the wing tank on one side to the engine on the other side",
+    "type": "multiple_choice",
+    "choices": [
+      "from the wing tank on one side to the engine on the other side",
+      "Transfer fuel from the center tank to the nacelle tank",
+      "feeding side boost pump on, receiving side boost pump off",
+      "pump and transfer on + crossfeed on. Receiving tank boost pump off"
+    ],
+    "explanation": "Correct answer: from the wing tank on one side to the engine on the other side. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 99,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-100",
+    "deckId": "systems-review",
+    "question": "What is the transfer pump rate?",
+    "answer": "1 1/4 gpm, 500 pph",
+    "type": "multiple_choice",
+    "choices": [
+      "1 1/4 gpm, 500 pph",
+      "4",
+      "7:1",
+      "15:1"
+    ],
+    "explanation": "Correct answer: 1 1/4 gpm, 500 pph. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 100,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-101",
+    "deckId": "systems-review",
+    "question": "How many fuel drains each wing?",
+    "answer": "5",
+    "type": "multiple_choice",
+    "choices": [
+      "5",
+      "5 Quarts",
+      "5 to -11 deg",
+      "5 to -11 degrees"
+    ],
+    "explanation": "Correct answer: 5. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 101,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-102",
+    "deckId": "systems-review",
+    "question": "What pressure does the boost pump provide?",
+    "answer": "30",
+    "type": "multiple_choice",
+    "choices": [
+      "30",
+      "5",
+      "4",
+      "15"
+    ],
+    "explanation": "Correct answer: 30. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 102,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-103",
+    "deckId": "systems-review",
+    "question": "If transfer pump circuit breaker pops what light will illuminate?",
+    "answer": "none",
+    "type": "multiple_choice",
+    "choices": [
+      "none",
+      "31V",
+      "18V",
+      "7:1"
+    ],
+    "explanation": "Correct answer: none. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 103,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-104",
+    "deckId": "systems-review",
+    "question": "What items on left fuel bus are available if fuel panel CB pops?",
+    "answer": "Crossfeed valve, boost pump, firewall valve",
+    "type": "multiple_choice",
+    "choices": [
+      "Crossfeed valve, boost pump, firewall valve",
+      "Boost pumps, firewall valves, crossfeed valve",
+      "pump and the crossfeed valve can be closed to identify the failed boost",
+      "A boost pump failure; the crossfeed valve can be closed to identify the failed pump"
+    ],
+    "explanation": "Correct answer: Crossfeed valve, boost pump, firewall valve. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 104,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-105",
+    "deckId": "systems-review",
+    "question": "What switch is only on copilot yoke?",
+    "answer": "Go around switch",
+    "type": "multiple_choice",
+    "choices": [
+      "Go around switch",
+      "90% N1 switch",
+      "right squat switch",
+      "When prop sync switch is moved to off"
+    ],
+    "explanation": "Correct answer: Go around switch. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 105,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-106",
+    "deckId": "systems-review",
+    "question": "Where is pilots go-around around switch?",
+    "answer": "power lever",
+    "type": "multiple_choice",
+    "choices": [
+      "power lever",
+      "Advance the power lever farther forward than normal",
+      "pull master power CB",
+      "Armed, both power levers above 90%"
+    ],
+    "explanation": "Correct answer: power lever. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 106,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-107",
+    "deckId": "systems-review",
+    "question": "How many degrees of aileron trim-tab travel are available?",
+    "answer": "15",
+    "type": "multiple_choice",
+    "choices": [
+      "15",
+      "15:1",
+      "15 deg",
+      "15,500ft"
+    ],
+    "explanation": "Correct answer: 15. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 107,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-108",
+    "deckId": "systems-review",
+    "question": "In the event both electric trim switches are activated which takes priority?",
+    "answer": "left seat",
+    "type": "multiple_choice",
+    "choices": [
+      "left seat",
+      "left seat brake pedals",
+      "can only be set with the left seat brake pedals",
+      "Left; 6 seconds"
+    ],
+    "explanation": "Correct answer: left seat. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 108,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-109",
+    "deckId": "systems-review",
+    "question": "What flap setting is used for approach flaps?",
+    "answer": "35%",
+    "type": "multiple_choice",
+    "choices": [
+      "35%",
+      "5",
+      "4",
+      "30"
+    ],
+    "explanation": "Correct answer: 35%. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 109,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-110",
+    "deckId": "systems-review",
+    "question": "What prevents overtravel of the flaps?",
+    "answer": "Dynamic braking and limit switches",
+    "type": "multiple_choice",
+    "choices": [
+      "Dynamic braking and limit switches",
+      "Limit switches",
+      "the ITT limit of 790 C before the torque limit",
+      "reach the ITT limit of 790 C before the torque limit"
+    ],
+    "explanation": "Correct answer: Dynamic braking and limit switches. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 110,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-111",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Right squat switch (FORTLESS)?",
+    "answer": "T- Transponder mode c standby",
+    "type": "multiple_choice",
+    "choices": [
+      "T- Transponder mode c standby",
+      "925 C",
+      "1090 C",
+      "10 to 99 C"
+    ],
+    "explanation": "Correct answer: T- Transponder mode c standby. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 111,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-112",
+    "deckId": "systems-review",
+    "question": "What is the T-44C Systems value for Left squat switch (LEAP)?",
+    "answer": "E- electric heater in grnd max",
+    "type": "multiple_choice",
+    "choices": [
+      "E- electric heater in grnd max",
+      "turn electric heat to GRND MAX and observe a generator load increase",
+      "turn on the electric heat to \"GRND MAX\" and observe a generator load increase",
+      "GRD MAX- gen voltage"
+    ],
+    "explanation": "Correct answer: E- electric heater in grnd max. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 112,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-113",
+    "deckId": "systems-review",
+    "question": "What is the recommended manual landing gear extension speed?",
+    "answer": "120 kias",
+    "type": "multiple_choice",
+    "choices": [
+      "120 kias",
+      "91 KIAS",
+      "102 KIAS",
+      "145 KIAS"
+    ],
+    "explanation": "Correct answer: 120 kias. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 113,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-114",
+    "deckId": "systems-review",
+    "question": "Which switch prevents landing gear retraction on the ground?",
+    "answer": "Right squat switch",
+    "type": "multiple_choice",
+    "choices": [
+      "Right squat switch",
+      "PROP SYNC switch; right main uplock switch",
+      "right wing",
+      "90% N1 switch"
+    ],
+    "explanation": "Correct answer: Right squat switch. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 114,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-115",
+    "deckId": "systems-review",
+    "question": "If the PROP SYNC light illuminates when prop sync switch is placed to ON which landing gear?",
+    "answer": "right main uplock",
+    "type": "multiple_choice",
+    "choices": [
+      "right main uplock",
+      "Prop Sync, Right Main Uplock",
+      "PROP SYNC switch; right main uplock switch",
+      "Right main Bus, generator control box"
+    ],
+    "explanation": "Correct answer: right main uplock. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 115,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-116",
+    "deckId": "systems-review",
+    "question": "How many heating elements operate with electric heat in NORM?",
+    "answer": "4",
+    "type": "multiple_choice",
+    "choices": [
+      "4",
+      "4.7 PSID relief",
+      "1 1/4 gpm, 500 pph",
+      "5"
+    ],
+    "explanation": "Correct answer: 4. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 116,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-117",
+    "deckId": "systems-review",
+    "question": "What automatically turns off the electric heater?",
+    "answer": "windshield heat",
+    "type": "multiple_choice",
+    "choices": [
+      "windshield heat",
+      "deice, windshield wipers, air conditioner, electric heat, vent blower",
+      "windshield deice, windshield wipers, air conditioner, electric heat, vent blower",
+      "Pitot Heat"
+    ],
+    "explanation": "Correct answer: windshield heat. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 117,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-118",
+    "deckId": "systems-review",
+    "question": "Which valve keeps cabin pressure from exceeding 4.9 PSID?",
+    "answer": "safety valve",
+    "type": "multiple_choice",
+    "choices": [
+      "safety valve",
+      "fume elimination; opens the safety valve and ram air door",
+      "fume elimination, open the safety valve and the ram air door to allow airflow",
+      "outflow valve"
+    ],
+    "explanation": "Correct answer: safety valve. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 118,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-119",
+    "deckId": "systems-review",
+    "question": "What cabin climb/descent rate range is controlled by the rate knob?",
+    "answer": "50 to 2000fpm",
+    "type": "multiple_choice",
+    "choices": [
+      "50 to 2000fpm",
+      "500 fpm",
+      "700 fpm",
+      "800 fpm"
+    ],
+    "explanation": "Correct answer: 50 to 2000fpm. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 119,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-120",
+    "deckId": "systems-review",
+    "question": "True or false: With the cabin temp mode in auto moving the manual cabin temp Inr/dec switch will have?",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 120,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-121",
+    "deckId": "systems-review",
+    "question": "Where is the air used to pressurize the main cabin taken from?",
+    "answer": "the compressor section and ambient air from the engine compartment",
+    "type": "multiple_choice",
+    "choices": [
+      "the compressor section and ambient air from the engine compartment",
+      "from the wing tank on one side to the engine on the other side",
+      "engine start control unit",
+      "compressor progressive bleed valve"
+    ],
+    "explanation": "Correct answer: the compressor section and ambient air from the engine compartment. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 121,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-122",
+    "deckId": "systems-review",
+    "question": "What type of valve are the safety and outflow?",
+    "answer": "negative relief",
+    "type": "multiple_choice",
+    "choices": [
+      "negative relief",
+      "Negative pressure relief so that atmospheric pressure does not exceed cabin pressure",
+      "4.7 PSID relief",
+      "a relief tube and non-flushing lavatory (toilet) are located aft of the main entrance"
+    ],
+    "explanation": "Correct answer: negative relief. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 122,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-123",
+    "deckId": "systems-review",
+    "question": "What completes this T-44C Systems statement: To avoid excessive pressure burp after takeoff, the [blank] landing gear squat switch opens to remove electrical power from the preset and safety valve solenoid and actuates a time delay?",
+    "answer": "Left; 6 seconds",
+    "type": "multiple_choice",
+    "choices": [
+      "Left; 6 seconds",
+      "left seat",
+      "925C, 10 seconds",
+      "387.6 US Gallons"
+    ],
+    "explanation": "Correct answer: Left; 6 seconds. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 123,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-124",
+    "deckId": "systems-review",
+    "question": "What engine indications will you notice when the ice vanes are extended in flight?",
+    "answer": "decrease in torque, increase in ITT. Range 10-12%",
+    "type": "multiple_choice",
+    "choices": [
+      "decrease in torque, increase in ITT. Range 10-12%",
+      "Cause a slight decrease in torque and slight increase in ITT",
+      "torque, ITT",
+      "the ITT limit of 790 C before the torque limit"
+    ],
+    "explanation": "Correct answer: decrease in torque, increase in ITT. Range 10-12%. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 124,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-125",
+    "deckId": "systems-review",
+    "question": "With a boost pump failed, what is the effect of flying with the crossfeed valve open?",
+    "answer": "having to worry about power problems but you will get a fuel imbalance",
+    "type": "multiple_choice",
+    "choices": [
+      "having to worry about power problems but you will get a fuel imbalance",
+      "You may not be able to obtain takeoff power",
+      "fuel drain collector is full and when electrical power is on",
+      "will activate if both power levers are retarded below the 79% N1 position"
+    ],
+    "explanation": "Correct answer: having to worry about power problems but you will get a fuel imbalance. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 125,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-pri-126",
+    "deckId": "systems-review",
+    "question": "What is the T-44C length?",
+    "answer": "35ft 6in",
+    "type": "multiple_choice",
+    "choices": [
+      "35ft 6in",
+      "14ft 2.6in",
+      "50ft 2.9 in",
+      "20 kts"
+    ],
+    "explanation": "Correct answer: 35ft 6in. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 126,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split dimensions into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-127",
+    "deckId": "systems-review",
+    "question": "What is the T-44C height?",
+    "answer": "14ft 2.6in",
+    "type": "multiple_choice",
+    "choices": [
+      "14ft 2.6in",
+      "35ft 6in",
+      "50ft 2.9 in",
+      "20 kts"
+    ],
+    "explanation": "Correct answer: 14ft 2.6in. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 127,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split dimensions into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-128",
+    "deckId": "systems-review",
+    "question": "What is the T-44C wingspan?",
+    "answer": "50ft 2.9 in",
+    "type": "multiple_choice",
+    "choices": [
+      "50ft 2.9 in",
+      "35ft 6in",
+      "14ft 2.6in",
+      "20 kts"
+    ],
+    "explanation": "Correct answer: 50ft 2.9 in. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 128,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split dimensions into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-129",
+    "deckId": "systems-review",
+    "question": "What type of landings are required in the T-44C?",
+    "answer": "flared",
+    "type": "multiple_choice",
+    "choices": [
+      "flared",
+      "non-flared",
+      "power-off",
+      "touch-and-go only"
+    ],
+    "explanation": "Correct answer: flared. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 129,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split landing limit into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-130",
+    "deckId": "systems-review",
+    "question": "What is the maximum T-44C sink rate at touchdown?",
+    "answer": "600fpm",
+    "type": "multiple_choice",
+    "choices": [
+      "600fpm",
+      "500fpm",
+      "700fpm",
+      "800fpm"
+    ],
+    "explanation": "Correct answer: 600fpm. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 130,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split landing limit into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-131",
+    "deckId": "systems-review",
+    "question": "What is the maximum ramp weight of the T-44C?",
+    "answer": "9710lbs",
+    "type": "multiple_choice",
+    "choices": [
+      "9710lbs",
+      "9650lbs",
+      "9168lbs",
+      "9900lbs"
+    ],
+    "explanation": "Correct answer: 9710lbs. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 131,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split aircraft weights into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-132",
+    "deckId": "systems-review",
+    "question": "What is the maximum takeoff weight of the T-44C?",
+    "answer": "9650lbs",
+    "type": "multiple_choice",
+    "choices": [
+      "9650lbs",
+      "9710lbs",
+      "9168lbs",
+      "9900lbs"
+    ],
+    "explanation": "Correct answer: 9650lbs. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 132,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split aircraft weights into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-133",
+    "deckId": "systems-review",
+    "question": "What is the maximum landing weight of the T-44C?",
+    "answer": "9168lbs",
+    "type": "multiple_choice",
+    "choices": [
+      "9168lbs",
+      "9710lbs",
+      "9650lbs",
+      "9900lbs"
+    ],
+    "explanation": "Correct answer: 9168lbs. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 133,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split aircraft weights into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-134",
+    "deckId": "systems-review",
+    "question": "What is T-44C Vmo below 15,500 ft MSL?",
+    "answer": "227KIAS",
+    "type": "multiple_choice",
+    "choices": [
+      "227KIAS",
+      "220KIAS",
+      "145KIAS",
+      "110KIAS"
+    ],
+    "explanation": "Correct answer: 227KIAS. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 134,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split Vmo statement into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-135",
+    "deckId": "systems-review",
+    "question": "Above what altitude does T-44C Vmo begin decreasing?",
+    "answer": "15,500ft",
+    "type": "multiple_choice",
+    "choices": [
+      "15,500ft",
+      "13,000ft",
+      "18,500ft",
+      "31,000ft"
+    ],
+    "explanation": "Correct answer: 15,500ft. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 135,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split Vmo statement into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-136",
+    "deckId": "systems-review",
+    "question": "How much does T-44C Vmo decrease per 1,000 ft above 15,500 ft MSL?",
+    "answer": "4KIAS",
+    "type": "multiple_choice",
+    "choices": [
+      "4KIAS",
+      "5KIAS",
+      "10KIAS",
+      "20KIAS"
+    ],
+    "explanation": "Correct answer: 4KIAS. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 136,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split Vmo statement into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-137",
+    "deckId": "systems-review",
+    "question": "If the compressor progressive bleed valve fails to close completely, what may happen during takeoff?",
+    "answer": "You may not be able to obtain takeoff power",
+    "type": "multiple_choice",
+    "choices": [
+      "You may not be able to obtain takeoff power",
+      "The engine will immediately flame out",
+      "The propeller will feather automatically",
+      "The boost pump will fail"
+    ],
+    "explanation": "Correct answer: You may not be able to obtain takeoff power. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 137,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover compressor bleed-valve symptom",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-138",
+    "deckId": "systems-review",
+    "question": "If the compressor progressive bleed valve fails to close completely, what may be required for cruise power?",
+    "answer": "Advance the power lever farther forward than normal",
+    "type": "multiple_choice",
+    "choices": [
+      "Advance the power lever farther forward than normal",
+      "Retard the condition lever to low idle",
+      "Open the crossfeed valve",
+      "Turn the prop sync switch off"
+    ],
+    "explanation": "Correct answer: Advance the power lever farther forward than normal. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 138,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover compressor bleed-valve cruise symptom",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-139",
+    "deckId": "systems-review",
+    "question": "What is the maximum ITT allowed on start?",
+    "answer": "1090 C",
+    "type": "multiple_choice",
+    "choices": [
+      "1090 C",
+      "925 C",
+      "790 C",
+      "765 C"
+    ],
+    "explanation": "Correct answer: 1090 C. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 139,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split NATOPS start ITT limits into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-140",
+    "deckId": "systems-review",
+    "question": "During start, when should the condition lever be moved to FUEL CUTOFF for rising ITT?",
+    "answer": "925 C",
+    "type": "multiple_choice",
+    "choices": [
+      "925 C",
+      "1090 C",
+      "790 C",
+      "765 C"
+    ],
+    "explanation": "Correct answer: 925 C. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 140,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split NATOPS start ITT limits into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-141",
+    "deckId": "systems-review",
+    "question": "What prevents compressor stalls at low N1 speeds?",
+    "answer": "Compressor progressive bleed valve",
+    "type": "multiple_choice",
+    "choices": [
+      "Compressor progressive bleed valve",
+      "Electrically controlled bleed air valve",
+      "Flow control valve",
+      "Fuel control heat"
+    ],
+    "explanation": "Correct answer: Compressor progressive bleed valve. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 141,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover compressor bleed-valve fact from wrapped item",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-142",
+    "deckId": "systems-review",
+    "question": "What is the maximum takeoff torque at 2200 RPM on a standard day at sea level?",
+    "answer": "1315 ft-lbs",
+    "type": "multiple_choice",
+    "choices": [
+      "1315 ft-lbs",
+      "1520 ft-lbs",
+      "2500 ft-lbs",
+      "790 ft-lbs"
+    ],
+    "explanation": "Correct answer: 1315 ft-lbs. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 142,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover takeoff torque limit",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-143",
+    "deckId": "systems-review",
+    "question": "What is the maximum takeoff torque at 1900 RPM on a standard day at sea level?",
+    "answer": "1520 ft-lbs",
+    "type": "multiple_choice",
+    "choices": [
+      "1520 ft-lbs",
+      "1315 ft-lbs",
+      "2500 ft-lbs",
+      "790 ft-lbs"
+    ],
+    "explanation": "Correct answer: 1520 ft-lbs. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 143,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover takeoff torque limit",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-144",
+    "deckId": "systems-review",
+    "question": "What is each engine oil system's total capacity?",
+    "answer": "14 Quarts",
+    "type": "multiple_choice",
+    "choices": [
+      "14 Quarts",
+      "9 quarts",
+      "5 Quarts",
+      "20 quarts"
+    ],
+    "explanation": "Correct answer: 14 Quarts. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 144,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split oil quantity statement into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-145",
+    "deckId": "systems-review",
+    "question": "How much oil in the tank is measurable by the dipstick?",
+    "answer": "5 Quarts",
+    "type": "multiple_choice",
+    "choices": [
+      "5 Quarts",
+      "14 Quarts",
+      "9 quarts",
+      "20 quarts"
+    ],
+    "explanation": "Correct answer: 5 Quarts. Sources: T-44C systems.pdf p.1.",
+    "orderIndex": 145,
+    "sources": [
+      "T-44C systems.pdf p.1"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split oil quantity statement into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-146",
+    "deckId": "systems-review",
+    "question": "What does power lever movement in the flight (alpha) range control?",
+    "answer": "N1",
+    "type": "multiple_choice",
+    "choices": [
+      "N1",
+      "propeller blade angle",
+      "fuel cutoff only",
+      "starter-generator output"
+    ],
+    "explanation": "Correct answer: N1. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 146,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split alpha/beta power-lever statement",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-147",
+    "deckId": "systems-review",
+    "question": "What does power lever movement in the beta range control?",
+    "answer": "prop pitch (blade angle)",
+    "type": "multiple_choice",
+    "choices": [
+      "prop pitch (blade angle)",
+      "N1",
+      "fuel cutoff only",
+      "starter-generator output"
+    ],
+    "explanation": "Correct answer: prop pitch (blade angle). Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 147,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split alpha/beta power-lever statement",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-148",
+    "deckId": "systems-review",
+    "question": "On a very hot day at El Paso, what limit will you probably reach first on takeoff?",
+    "answer": "the ITT limit of 790 C before the torque limit",
+    "type": "multiple_choice",
+    "choices": [
+      "the ITT limit of 790 C before the torque limit",
+      "the torque limit of 1315 ft-lb before the ITT limit",
+      "the ITT limit of 790 deg F before the torque limit",
+      "the torque limiter due to high density altitude"
+    ],
+    "explanation": "Correct answer: the ITT limit of 790 C before the torque limit. Sources: T-44C systems.pdf p.2.",
+    "orderIndex": 148,
+    "sources": [
+      "T-44C systems.pdf p.2"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover hot-and-high power-limit scenario",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-149",
+    "deckId": "systems-review",
+    "question": "From the beginning of reverse range to full reverse, what blade-angle range is controlled?",
+    "answer": "5 to -11 degrees",
+    "type": "multiple_choice",
+    "choices": [
+      "5 to -11 degrees",
+      "15 to -5 degrees",
+      "25 to 35 degrees",
+      "87 degrees"
+    ],
+    "explanation": "Correct answer: 5 to -11 degrees. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 149,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split reverse-range propeller statement",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-150",
+    "deckId": "systems-review",
+    "question": "What happens to N1 as the power lever moves from the beginning of reverse range to full reverse?",
+    "answer": "Increase N1 RPM",
+    "type": "multiple_choice",
+    "choices": [
+      "Increase N1 RPM",
+      "Decrease N1 RPM",
+      "Feather the propeller",
+      "Disarm autofeather"
+    ],
+    "explanation": "Correct answer: Increase N1 RPM. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 150,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split reverse-range propeller statement",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-151",
+    "deckId": "systems-review",
+    "question": "If propeller RPM increases to 2200 RPM and the prop lever cannot reduce it, what has failed?",
+    "answer": "Propeller Linkage Failure",
+    "type": "multiple_choice",
+    "choices": [
+      "Propeller Linkage Failure",
+      "Primary governor",
+      "Overspeed governor",
+      "Fuel topping governor"
+    ],
+    "explanation": "Correct answer: Propeller Linkage Failure. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 151,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover propeller linkage failure scenario",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-152",
+    "deckId": "systems-review",
+    "question": "With autofeather armed, what happens if a power lever is retarded to idle to simulate an engine failure?",
+    "answer": "Deactivation of the autofeather system",
+    "type": "multiple_choice",
+    "choices": [
+      "Deactivation of the autofeather system",
+      "The right prop feathers",
+      "The left AUTOFEATHER ARMED light flashes",
+      "Only the right AUTOFEATHER ARMED light extinguishes"
+    ],
+    "explanation": "Correct answer: Deactivation of the autofeather system. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 152,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover autofeather simulated-failure scenario",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-153",
+    "deckId": "systems-review",
+    "question": "Above what propeller speed can reduction gearbox and/or engine power turbine damage occur?",
+    "answer": "2420 RPM",
+    "type": "multiple_choice",
+    "choices": [
+      "2420 RPM",
+      "2332 RPM",
+      "2288 RPM",
+      "2200 RPM"
+    ],
+    "explanation": "Correct answer: 2420 RPM. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 153,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover propeller overspeed damage limit",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-154",
+    "deckId": "systems-review",
+    "question": "What drives propeller blades toward lower blade angles?",
+    "answer": "Oil Pressure",
+    "type": "multiple_choice",
+    "choices": [
+      "Oil Pressure",
+      "Feathering spring",
+      "Blade shank counterweights",
+      "Return springs"
+    ],
+    "explanation": "Correct answer: Oil Pressure. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 154,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover propeller low-pitch force",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-155",
+    "deckId": "systems-review",
+    "question": "What does the PROP GOVERNOR TEST switch test?",
+    "answer": "Overspeed Governor",
+    "type": "multiple_choice",
+    "choices": [
+      "Overspeed Governor",
+      "Primary governor",
+      "Fuel topping governor",
+      "Propeller synchrophaser"
+    ],
+    "explanation": "Correct answer: Overspeed Governor. Sources: T-44C systems.pdf p.3.",
+    "orderIndex": 155,
+    "sources": [
+      "T-44C systems.pdf p.3"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover prop governor test item",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-156",
+    "deckId": "systems-review",
+    "question": "What does a yellow FUEL CROSSFEED light with a flashing fault warning indicate?",
+    "answer": "A boost pump failure; the crossfeed valve can be closed to identify the failed pump",
+    "type": "multiple_choice",
+    "choices": [
+      "A boost pump failure; the crossfeed valve can be closed to identify the failed pump",
+      "A crossfeed valve failure",
+      "A transfer pump failure",
+      "A normal suction-lift indication"
+    ],
+    "explanation": "Correct answer: A boost pump failure; the crossfeed valve can be closed to identify the failed pump. Sources: T-44C systems.pdf p.4.",
+    "orderIndex": 156,
+    "sources": [
+      "T-44C systems.pdf p.4"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover crossfeed fault scenario",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-157",
+    "deckId": "systems-review",
+    "question": "If one nacelle tank reads lower with no annunciators and switches normal, what may have failed?",
+    "answer": "the nacelle low-level float switch; transfer override should not be used",
+    "type": "multiple_choice",
+    "choices": [
+      "the nacelle low-level float switch; transfer override should not be used",
+      "the transfer pump; use transfer override",
+      "the boost pump; open crossfeed",
+      "nothing; this is always normal"
+    ],
+    "explanation": "Correct answer: the nacelle low-level float switch; transfer override should not be used. Sources: T-44C systems.pdf p.4.",
+    "orderIndex": 157,
+    "sources": [
+      "T-44C systems.pdf p.4"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover fuel-quantity float-switch scenario",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-158",
+    "deckId": "systems-review",
+    "question": "What is the good news and bad news of using suction lift instead of crossfeed after a boost pump failure?",
+    "answer": "all fuel remains usable, but the engine can lose power or flame out in a rapid climb above 13,000 ft",
+    "type": "multiple_choice",
+    "choices": [
+      "all fuel remains usable, but the engine can lose power or flame out in a rapid climb above 13,000 ft",
+      "range is normal with no bad news",
+      "crossfeed must stay open and fuel imbalance is impossible",
+      "gravity feed begins when the nacelle tank falls below 3/8 full"
+    ],
+    "explanation": "Correct answer: all fuel remains usable, but the engine can lose power or flame out in a rapid climb above 13,000 ft. Sources: T-44C systems.pdf p.4.",
+    "orderIndex": 158,
+    "sources": [
+      "T-44C systems.pdf p.4"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover suction-lift tradeoff",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-159",
+    "deckId": "systems-review",
+    "question": "To extend range single-engine using crossfeed, how should the boost pumps be configured?",
+    "answer": "feeding side boost pump on, receiving side boost pump off",
+    "type": "multiple_choice",
+    "choices": [
+      "feeding side boost pump on, receiving side boost pump off",
+      "feeding side boost pump off, receiving side boost pump on",
+      "both boost pumps on",
+      "both boost pumps off"
+    ],
+    "explanation": "Correct answer: feeding side boost pump on, receiving side boost pump off. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 159,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover single-engine crossfeed setup",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-160",
+    "deckId": "systems-review",
+    "question": "If the right transfer pump circuit breaker pops and cannot be reset, what is the correct result?",
+    "answer": "the RH transfer pump is inoperative; up to 28 gallons are unusable; no RH NO FUEL TRANSFER light",
+    "type": "multiple_choice",
+    "choices": [
+      "the RH transfer pump is inoperative; up to 28 gallons are unusable; no RH NO FUEL TRANSFER light",
+      "the RH transfer pump operates in override",
+      "the RH NO FUEL TRANSFER light illuminates after 30 seconds",
+      "the right boost pump suctions fuel from the wing tanks"
+    ],
+    "explanation": "Correct answer: the RH transfer pump is inoperative; up to 28 gallons are unusable; no RH NO FUEL TRANSFER light. Sources: T-44C systems.pdf p.5.",
+    "orderIndex": 160,
+    "sources": [
+      "T-44C systems.pdf p.5"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover transfer-pump circuit-breaker scenario",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-161",
+    "deckId": "systems-review",
+    "question": "Which brake pedals can set the parking brake?",
+    "answer": "left seat brake pedals",
+    "type": "multiple_choice",
+    "choices": [
+      "left seat brake pedals",
+      "right seat brake pedals",
+      "either left or right seat brake pedals",
+      "neither seat; it is electrically set"
+    ],
+    "explanation": "Correct answer: left seat brake pedals. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 161,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover parking brake fact",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-162",
+    "deckId": "systems-review",
+    "question": "When augmented by main wheel braking, how far can the nosewheel deflect left or right of center?",
+    "answer": "48 degrees",
+    "type": "multiple_choice",
+    "choices": [
+      "48 degrees",
+      "43 degrees",
+      "15 degrees",
+      "87 degrees"
+    ],
+    "explanation": "Correct answer: 48 degrees. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 162,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover nosewheel steering limit",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-163",
+    "deckId": "systems-review",
+    "question": "With a nose gear unsafe indication, when will the wheels-up warning system activate?",
+    "answer": "if both power levers are retarded below 79% N1",
+    "type": "multiple_choice",
+    "choices": [
+      "if both power levers are retarded below 79% N1",
+      "any time the gear handle is down",
+      "only with full flaps",
+      "only when one power lever is below 85% N1"
+    ],
+    "explanation": "Correct answer: if both power levers are retarded below 79% N1. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 163,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover wheels-up warning condition",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-164",
+    "deckId": "systems-review",
+    "question": "Which switch can help troubleshoot an unsafe right main landing gear with the handle down?",
+    "answer": "PROP SYNC switch; right main uplock switch",
+    "type": "multiple_choice",
+    "choices": [
+      "PROP SYNC switch; right main uplock switch",
+      "GRND MAX heat; generator load",
+      "PROP GOVERNOR TEST switch; left main uplock",
+      "Cabin dump switch; safety valve"
+    ],
+    "explanation": "Correct answer: PROP SYNC switch; right main uplock switch. Sources: T-44C systems.pdf p.10, T-44C systems.pdf p.6.",
+    "orderIndex": 164,
+    "sources": [
+      "T-44C systems.pdf p.10",
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover right-main gear troubleshooting",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-165",
+    "deckId": "systems-review",
+    "question": "How can an unsafe left main landing gear be checked with the gear handle down?",
+    "answer": "turn electric heat to GRND MAX and observe a generator load increase",
+    "type": "multiple_choice",
+    "choices": [
+      "turn electric heat to GRND MAX and observe a generator load increase",
+      "turn PROP SYNC on and observe the PROP SYNC light",
+      "press WARNING HORN SILENCE",
+      "place CABIN PRESS CONTROL to DUMP"
+    ],
+    "explanation": "Correct answer: turn electric heat to GRND MAX and observe a generator load increase. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 165,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover left-main gear troubleshooting",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-166",
+    "deckId": "systems-review",
+    "question": "When will the landing gear WARNING HORN SILENCE button work?",
+    "answer": "If the flaps are up or at the approach position",
+    "type": "multiple_choice",
+    "choices": [
+      "If the flaps are up or at the approach position",
+      "Only with full flaps",
+      "Only below 79% N1",
+      "Only with the gear handle up"
+    ],
+    "explanation": "Correct answer: If the flaps are up or at the approach position. Sources: T-44C systems.pdf p.6.",
+    "orderIndex": 166,
+    "sources": [
+      "T-44C systems.pdf p.6"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover gear warning horn silence condition",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-167",
+    "deckId": "systems-review",
+    "question": "When may CABIN PRESS CONTROL be placed to DUMP, and what does it do?",
+    "answer": "fume elimination; opens the safety valve and ram air door",
+    "type": "multiple_choice",
+    "choices": [
+      "fume elimination; opens the safety valve and ram air door",
+      "normal climb; closes the safety valve",
+      "gear troubleshooting; opens the outflow valve only",
+      "emergency descent; closes the ram air door"
+    ],
+    "explanation": "Correct answer: fume elimination; opens the safety valve and ram air door. Sources: T-44C systems.pdf p.7.",
+    "orderIndex": 167,
+    "sources": [
+      "T-44C systems.pdf p.7"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover cabin dump function",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-168",
+    "deckId": "systems-review",
+    "question": "What output is each T-44C starter-generator rated to provide?",
+    "answer": "28VDC with a rated output of 250 amps",
+    "type": "multiple_choice",
+    "choices": [
+      "28VDC with a rated output of 250 amps",
+      "24 VDC with a rated output of 42 amps",
+      "28 VAC with a rated output of 250 amps",
+      "24 VDC for 5 amp-hours"
+    ],
+    "explanation": "Correct answer: 28VDC with a rated output of 250 amps. Sources: T-44C systems.pdf p.7.",
+    "orderIndex": 168,
+    "sources": [
+      "T-44C systems.pdf p.7"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover starter-generator rating",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-169",
+    "deckId": "systems-review",
+    "question": "Which DC bus is always powered when the main battery is connected?",
+    "answer": "the hot battery bus",
+    "type": "multiple_choice",
+    "choices": [
+      "the hot battery bus",
+      "the avionics essential bus",
+      "the No. 1 fuel bus",
+      "the main avionics bus"
+    ],
+    "explanation": "Correct answer: the hot battery bus. Sources: T-44C systems.pdf p.8, T-44C systems.pdf p.9.",
+    "orderIndex": 169,
+    "sources": [
+      "T-44C systems.pdf p.8",
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover hot battery bus fact",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-170",
+    "deckId": "systems-review",
+    "question": "If the right current limiter fails while both generators are online, what equipment is lost?",
+    "answer": "No equipment is lost, but the generators cannot operate in parallel",
+    "type": "multiple_choice",
+    "choices": [
+      "No equipment is lost, but the generators cannot operate in parallel",
+      "The copilot PFD is lost",
+      "The right fuel quantity gauge goes to zero",
+      "All right-side buses are deenergized"
+    ],
+    "explanation": "Correct answer: No equipment is lost, but the generators cannot operate in parallel. Sources: T-44C systems.pdf p.8.",
+    "orderIndex": 170,
+    "sources": [
+      "T-44C systems.pdf p.8"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover current limiter failure effect",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-171",
+    "deckId": "systems-review",
+    "question": "At what voltage does generator control box undervoltage protection activate?",
+    "answer": "18V",
+    "type": "multiple_choice",
+    "choices": [
+      "18V",
+      "20V",
+      "24V",
+      "31V"
+    ],
+    "explanation": "Correct answer: 18V. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 171,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover generator undervoltage threshold",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-172",
+    "deckId": "systems-review",
+    "question": "What shaft horsepower is the T-44C engine rated at?",
+    "answer": "550",
+    "type": "multiple_choice",
+    "choices": [
+      "550",
+      "750",
+      "850",
+      "1,315"
+    ],
+    "explanation": "Correct answer: 550. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 172,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover engine SHP",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-173",
+    "deckId": "systems-review",
+    "question": "Where is the T-44C manufactured?",
+    "answer": "Wichita, Kansas",
+    "type": "multiple_choice",
+    "choices": [
+      "Wichita, Kansas",
+      "Beechcraft, Texas",
+      "Corpus Christi, Texas",
+      "Pensacola, Florida"
+    ],
+    "explanation": "Correct answer: Wichita, Kansas. Sources: T-44C systems.pdf p.9.",
+    "orderIndex": 173,
+    "sources": [
+      "T-44C systems.pdf p.9"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover manufacturer location",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-174",
+    "deckId": "systems-review",
+    "question": "Where is the external power receptacle located?",
+    "answer": "right wing",
+    "type": "multiple_choice",
+    "choices": [
+      "right wing",
+      "left wing",
+      "nose baggage compartment",
+      "aft fuselage"
+    ],
+    "explanation": "Correct answer: right wing. Sources: T-44C systems.pdf p.10.",
+    "orderIndex": 174,
+    "sources": [
+      "T-44C systems.pdf p.10"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover external power receptacle location",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-175",
+    "deckId": "systems-review",
+    "question": "What is the total T-44C fuel system capacity?",
+    "answer": "387.6 US Gallons",
+    "type": "multiple_choice",
+    "choices": [
+      "387.6 US Gallons",
+      "384 US Gallons",
+      "300 lbs",
+      "28 gallons"
+    ],
+    "explanation": "Correct answer: 387.6 US Gallons. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 175,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split fuel capacity statement into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-176",
+    "deckId": "systems-review",
+    "question": "How much of the T-44C fuel system capacity is usable?",
+    "answer": "384 US Gallons",
+    "type": "multiple_choice",
+    "choices": [
+      "384 US Gallons",
+      "387.6 US Gallons",
+      "300 lbs",
+      "28 gallons"
+    ],
+    "explanation": "Correct answer: 384 US Gallons. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 176,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: split fuel capacity statement into atomic cards",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-177",
+    "deckId": "systems-review",
+    "question": "How many degrees is full flaps?",
+    "answer": "43 deg",
+    "type": "multiple_choice",
+    "choices": [
+      "43 deg",
+      "35%",
+      "15 deg",
+      "48 degrees"
+    ],
+    "explanation": "Correct answer: 43 deg. Sources: T-44C systems.pdf p.11.",
+    "orderIndex": 177,
+    "sources": [
+      "T-44C systems.pdf p.11"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover full-flap angle",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-178",
+    "deckId": "systems-review",
+    "question": "How can the left gear uplock be checked?",
+    "answer": "GRD MAX; observe generator voltage/load",
+    "type": "multiple_choice",
+    "choices": [
+      "GRD MAX; observe generator voltage/load",
+      "PROP SYNC; observe right main uplock",
+      "Pull the master power circuit breaker",
+      "Use the landing gear warning horn silence button"
+    ],
+    "explanation": "Correct answer: GRD MAX; observe generator voltage/load. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 178,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover left gear uplock check",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-179",
+    "deckId": "systems-review",
+    "question": "Which valve ensures cabin pressure does not exceed 4.7 PSID?",
+    "answer": "outflow valve",
+    "type": "multiple_choice",
+    "choices": [
+      "outflow valve",
+      "safety valve",
+      "ambient air solenoid",
+      "flow control valve"
+    ],
+    "explanation": "Correct answer: outflow valve. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 179,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover cabin pressure valve",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-180",
+    "deckId": "systems-review",
+    "question": "When windshield heat is active, what surface temperature does the controller maintain?",
+    "answer": "95 deg F",
+    "type": "multiple_choice",
+    "choices": [
+      "95 deg F",
+      "70 deg F",
+      "90 deg F",
+      "10 to 99 C"
+    ],
+    "explanation": "Correct answer: 95 deg F. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 180,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover windshield heat temperature",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-pri-181",
+    "deckId": "systems-review",
+    "question": "What are the wet-compass big five items?",
+    "answer": "windshield deice, windshield wipers, air conditioner, electric heat, vent blower",
+    "type": "multiple_choice",
+    "choices": [
+      "windshield deice, windshield wipers, air conditioner, electric heat, vent blower",
+      "windshield heat, prop deice, cabin heat, vent blower, pitot heat",
+      "wet compass, turn indicator, ESIS, RTU, audio panel",
+      "air conditioner, cabin dump, safety valve, outflow valve, ram air door"
+    ],
+    "explanation": "Correct answer: windshield deice, windshield wipers, air conditioner, electric heat, vent blower. Sources: T-44C systems.pdf p.12.",
+    "orderIndex": 181,
+    "sources": [
+      "T-44C systems.pdf p.12"
+    ],
+    "confidence": "high",
+    "reviewNotes": "Primary recovery: recover wet-compass big-five list",
+    "generatedDistractors": false
+  }
+]

@@ -1,0 +1,465 @@
+[
+  {
+    "question": "T-44C Length, height, wingspan.",
+    "answer": "35ft 6in, 14ft 2.6in, 50ft 2.9 in",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "All landings must be________ with a maximum sink rate of_______",
+    "answer": "flared, 600fpm",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "maintain the Vyse speed of______ The maximum ramp weight is_____ takeoff weight is _____ and the maximum landing weight",
+    "answer": "9710lbs, 9650lbs, 9168lbs",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "is____ Vmo is ____ KIAS below _____ft MSL. It decreases ____ KIAS for every 1000ft above that",
+    "answer": "227KIAS, 15,500ft, 4KIAS",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "pedals (True/False) In the T-44C, _____",
+    "answer": "the total fuel system capacity is 387.6 US Gallons, of which 384 Gallons are usable",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "cycles You may not be.",
+    "answer": "able to obtain takeoff power",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "You may have.",
+    "answer": "to advance the power lever further forward that normal for cruise power",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "NATOPS start procedures state the maximum ITT on start is _____ but you will have to move",
+    "answer": "1090 C, 925 C",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "the condition lever to FUEL CUTOFF if the ITT appears likely to exceed_____ Compressor stalls at low N1 speeds are prevented by the_____",
+    "answer": "compressor progressive bleed valve",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "The maximum torque allowed for takeoff, on a standard day at sea level is _____",
+    "answer": "1315 ft-lbs at 2200RPM",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Each engine's oil system has a total capacity of ______, of which _____ in the oil tank can be",
+    "answer": "1520 ft-lbs at 1900RPM",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "measured by the oil dipstick.",
+    "answer": "14 Quarts, 5 Quarts measurable",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "high density altitude The ITT gauges are calibrated in degrees Celsius and sense the hot gases_____",
+    "answer": "between the N1 and N2 turbines",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "lever to low idle Select the TRUE statement.",
+    "answer": "The T-44C fire detector system detects infrared radiation",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Power lever movement in the flight (alpha) range controls _____. Power lever movement in",
+    "answer": "N1, prop pitch (blade angle)",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "the beta range controls _____. In El Paso, TX (field elevation 3962ft) on a hot summer day (110 deg F, 45 deg C) on your cross-country, you will probably _______ as you advance the power levers for takeoff.",
+    "answer": "reach the ITT limit of 790 C before the torque limit",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "prop pitch from _____ degrees and will also _____",
+    "answer": "Increase N1 RPM",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "procedure in NATOPS will be successful in feathering the prop (True/False) While flying you observe the left propeller RPM increase to 2200RPM and the left prop lever.",
+    "answer": "Propeller Linkage Failure",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "will not reduce the left propeller RPM. The problem must be a _____ You have the auto feather switch in the armed position and both green AUTOFEATHER ARMED lights are illuminated. Your instructor retards the right power lever to the idle position to simulate and engine failure. This will cause ______",
+    "answer": "Deactivation of the autofeather system",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Reduction gearbox and/or engine power turbine damage will occur with propeller speeds in.",
+    "answer": "2420 RPM",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "excess of _____ RPM The prop blades are driven to lower blade angles by the action of _____",
+    "answer": "Oil Pressure",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "of the ______ Both AUTOFEATHER ARMED lights were illuminated on the takeoff roll, but as you give the PM a thumbs up to raise the landing gear, you accidentally knock the left power lever to idle and Extinguishing",
+    "answer": "of both AUTOFEATHER ARMED lights but no prop feathering",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "the left torque drops to 200 ft-lbs. This will result in _____ The PROP GOVERNOR TEST switch enables testing of the _____",
+    "answer": "Overspeed Governor",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "While performing a turn pattern in the Seagull area, the yellow FUEL CROSSFEED light illuminates and a fault warning light is flashing. This indicates a _____",
+    "answer": "pump and the crossfeed valve can be closed to identify the failed boost",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "pump pump Two hours into your cross-country flight to Las Vegas you do a check of the fuel quantity and see 600lbs total/300lbs nacelle left side, 600lbs total/200lbs nacelle right side. No annunciator lights are illuminated and all fuel switches and circuit breakers are in there normal positions. This could mean_____",
+    "answer": "the right nacelle low level (42 gallon) float switch has failed but transfer override should",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "regain fuel transfer not be used The \"good news\" about using suction lift (as opposed to crossfeeding) in the event of a boost pump failure is _____, while the \"bad news\" is _____",
+    "answer": "I have regained use of all of the fuel, I could lose power and eventually flame out that engine",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "in a rapid climb above 13,000ft in a rapid climb above.",
+    "answer": "13,000ft",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "be operated in override mode You are in cruise flight w/ 650 ft-lbs of torque set on both engines, both boost pump switches on, andthe crossfeed in AUTO. The left boost pump circuit breaker pops, with no other malfunctions. What lights would be illuminated on the annunciator panel? D. No flashing fault.",
+    "answer": "ARMED lights would be illuminated",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "right green AUTOIGNITION ARMED lights would be illuminated To extend your range while single engine, crossfeeding requires the crossfeed valve open _______",
+    "answer": "and the feeding side boost pump on, receiving side boost pump off",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "to ____ hours before the engine driven fuel pump must be overhauled During flight, the right transfer pump circuit breaker pops and cannot be reset. Select the correct statement",
+    "answer": "the RH transfer pump is inoperative, up to 28 gallons of fuel are no longer usable, and you",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "will not see the RH NO FUEL TRANSFER annunciator light will not see the RH.",
+    "answer": "NO FUEL TRANSFER annunciator light",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "elevator, this increasing the effective control surface area (True/False) You were using considerable left nosewheel steering/rudder to counter a crosswind on the The nosewheel.",
+    "answer": "will be automatically centered and nosewheel steering will be disengaged",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "takeoff roll. As you rotate, become airborne and raise the gear ____ Both ailerons have neutral trim tabs, which means that once they are set they do not move",
+    "answer": "FALSE",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "with corresponding aileron movement (True/False).",
+    "answer": "Only the left aileron has a trim tab",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "The parking brake ______",
+    "answer": "can only be set with the left seat brake pedals",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "handle out When nosewheel steering is augemented by main wheel braking, the nose wheel can be.",
+    "answer": "48 degrees",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "deflected up to _____ degrees left or right of center The nose gear indicates unsafe down with the gear handle in the down position, the power levers at the 85% N1 position, and the flaps up. The Wheels Up warning system ________ below the 79% N1 position D. will activate",
+    "answer": "will activate if both power levers are retarded below the 79% N1 position",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "dynamic braking action With the landing gear handle selected down, the switch that can be used to troubleshoot an unsafe right main landing gear is the ______ switch, which indicates the right main gear position via the _____ switch.",
+    "answer": "Prop Sync, Right Main Uplock",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "with the runway With the landing gear handle down, in order to troubleshoot an unsafe left main landing gear you would______",
+    "answer": "turn on the electric heat to \"GRND MAX\" and observe a generator load increase",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "The landing gear WARNING HORN SILENCE button will work______",
+    "answer": "If the flaps are up or at the approach position",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Putting the CABIN PRESS CONTROL switch to the DUMP position could be done ___ and would ___.",
+    "answer": "fume elimination, open the safety valve and the ram air door to allow airflow",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "help determine if the right main gear has dropped from its uplock switch through the cabin through the cabin You are on a cross country flight from Galliano, Louisiana to Denver, Colorado. During the Before Takeoff Checklist you see the pressurization controller correctly for your departure airport. However, during the Approach Checklist you forgot to set the pressurization controller.",
+    "answer": "500ft",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "for your destination airport. Assuming the altimeter setting is the same for both, and your aircraft is pressurized correctly, what is your cabin altitude reading on short final into Denver? Which is not a function of the safety valve?",
+    "answer": "4.7 PSID relief",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "procedure, which digital engine instruments will be operative? The T-44C has a starter-generator located on each engine.",
+    "answer": "That provides 28VDC with a rated output of 250 amps",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Essential Bus for approximately 30 minutes when DC power is lost (main batt + generators) Which is NOT a function of the generator control box?",
+    "answer": "(its actually 28.25 +/- 0.8VDC)",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "down Which of the following DC busses are always powered when the main battery is connected.",
+    "answer": "the hot battery bus",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "If the right current limiter fails, but both generators are operable and on-line, what electrical equipment would be lost?",
+    "answer": "would be lost, but the generators would not be able to operate in parallel",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "and may show an.",
+    "answer": "ammeter split",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "and may show an ammeter split Select the INCORRECT statement.",
+    "answer": "The left No.2 subpanel (feeder) circuit breaker may be reset once in flight",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "If the right current limiter fails in flight, with no other malfunctions, the aircrew would notice______",
+    "answer": "possibly nothing, possibly a load-meter split greater than 0.1",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "amp discharge. The battery should last approximately______ minutes During preflight inspection, you notice the battery voltage is reading 19 volts. Your best course",
+    "answer": "Call for an APU to charge the battery",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "of action is to_______",
+    "answer": "CRANE for 5 amp hours",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "most likely reason for this is because ______, and you _______",
+    "answer": "limiter has failed, need to reduce the load on the left generator",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "guisher.",
+    "answer": "1. 24 V 42 ampere battery",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "gen control box undervoltage protection at.",
+    "answer": "18V",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Items powered only by hot battery bus.",
+    "answer": "RH+LH fire extinguishers, lights",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "engine SHP.",
+    "answer": "550",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "T-44C manufactured in.",
+    "answer": "Wichita, Kansas",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Beta.",
+    "answer": "blade angle 15 to -5 deg",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "order to prevent high generator loading What does autofeather system need?",
+    "answer": "Armed, both power levers above 90%",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "With the landing gear handle down the switch that can be used to troubleshoot unsafe right main landing gear is the _______ switch which indicates the right main gear position via the",
+    "answer": "Prop sync; right main uplock",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "External power receptable located.",
+    "answer": "right wing",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "what acts as a shutoff valve for fuel entering the fuel manifold.",
+    "answer": "engine start control unit",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Fuel system capacity.",
+    "answer": "387.6 gal, 384 useable",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "full flaps degrees.",
+    "answer": "43 deg",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "switch is open How to check left gear uplock.",
+    "answer": "GRD MAX- gen voltage",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "cabin pressure does not exceed 4.7.",
+    "answer": "outflow valve",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "no effect on cabin temp When not in the use the diluter demand regulator masks should be stowed with the regulator.",
+    "answer": "100%",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "when windshield heat is active a controller will maintain the surface temp of ______",
+    "answer": "95 deg F",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Wet compass big 5 Windshield.",
+    "answer": "deice, windshield wipers, air conditioner, electric heat, vent blower",
+    "deckId": "systems-review",
+    "reason": "Dropped low-value primary item"
+  },
+  {
+    "question": "Select the correct statement(s).",
+    "keptAnswer": "The Autopilot System allows automatic control of the aircraft through two axes of the aircraft; The Autopilot also includes automatic electric trim",
+    "deckId": "systems-cai-questions",
+    "otherAnswers": [
+      "The autopilot is connected to either FGC depending on what the pilot selects."
+    ],
+    "reason": "Duplicate question with different answer in same deck; kept highest-confidence answer"
+  },
+  {
+    "question": "In the T-44CC..",
+    "answer": "provided",
+    "deckId": "systems-practice-test",
+    "reason": "Question too short after cleanup"
+  },
+  {
+    "question": "Select the CORRECT statement",
+    "keptAnswer": "PITOT heat should not be used continuously while the aircraft is on the ground (except for takeoff roll).",
+    "deckId": "systems-practice-test",
+    "otherAnswers": [
+      "The pitot heat should not be used continuously on the ground (except for takeoff and landing).",
+      "A and C"
+    ],
+    "reason": "Duplicate question with different answer in same deck; kept highest-confidence answer"
+  },
+  {
+    "question": "LENGTH..",
+    "answer": "35 FT 6.0 IN",
+    "deckId": "systems-review-questions",
+    "reason": "Question too short after cleanup"
+  },
+  {
+    "question": "HEIGHT..",
+    "answer": "14 FT 2.6 IN",
+    "deckId": "systems-review-questions",
+    "reason": "Question too short after cleanup"
+  },
+  {
+    "question": "Vyse..",
+    "answer": "110 KIAS",
+    "deckId": "systems-review-questions",
+    "reason": "Question too short after cleanup"
+  }
+]

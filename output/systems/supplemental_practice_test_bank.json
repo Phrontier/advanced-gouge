@@ -1,0 +1,2762 @@
+[
+  {
+    "id": "sys-prac-001",
+    "deckId": "systems-practice-test",
+    "question": "After experencing an engine failure after takeoff you adjust the nose attitude of the T-44C to maintain the Vyse..",
+    "answer": "1O KIAS",
+    "type": "multiple_choice",
+    "choices": [
+      "1O KIAS",
+      "(one engine inoperative best rate of cimb) speed of",
+      "86 KIAS",
+      "91 KIAS"
+    ],
+    "explanation": "Correct answer: 1O KIAS. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.1.",
+    "orderIndex": 1,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-002",
+    "deckId": "systems-practice-test",
+    "question": "The emergency exit hatch (located at the third cabin window on the right side of the fuselage) can be opened when the aircraft is pressurized..",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.1.",
+    "orderIndex": 2,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-003",
+    "deckId": "systems-practice-test",
+    "question": "The T-44C has a starter generator located on each engine...",
+    "answer": "that provides 28 vdc with a rated output of 250 amps",
+    "type": "multiple_choice",
+    "choices": [
+      "that provides 28 vdc with a rated output of 250 amps",
+      "between the axial and centrifugal compressor",
+      "that provides 24 vdc with a rated output of 42 amps",
+      "ff the N2 reduction gear box"
+    ],
+    "explanation": "Correct answer: that provides 28 vdc with a rated output of 250 amps. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.1.",
+    "orderIndex": 3,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-004",
+    "deckId": "systems-practice-test",
+    "question": "The Auxiliary Battery is located in the avionics bay and provides power to the Avionics Essential Bus for approximately 30 minutes when DC (main battery and both generators) power is lost..",
+    "answer": "24 VDC",
+    "type": "multiple_choice",
+    "choices": [
+      "24 VDC",
+      "25 VDC",
+      "26 VAC",
+      "28 VDC"
+    ],
+    "explanation": "Correct answer: 24 VDC. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.1.",
+    "orderIndex": 4,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.1"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-005",
+    "deckId": "systems-practice-test",
+    "question": "Which is NOT a function of the generator control box?",
+    "answer": "Voltage regulation at 24.25=0.8 vdc",
+    "type": "multiple_choice",
+    "choices": [
+      "Voltage regulation at 24.25=0.8 vdc",
+      "Automatic paralleling",
+      "Reverse current protection",
+      "Under voltage protection"
+    ],
+    "explanation": "Correct answer: Voltage regulation at 24.25=0.8 vdc. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.2.",
+    "orderIndex": 5,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-006",
+    "deckId": "systems-practice-test",
+    "question": "The engine fire extinguishers are activated by power from the..",
+    "answer": "hot battery bus",
+    "type": "multiple_choice",
+    "choices": [
+      "hot battery bus",
+      "subpanel busses",
+      "battery bus",
+      "fuel busses and the hot battery bus"
+    ],
+    "explanation": "Correct answer: hot battery bus. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.2.",
+    "orderIndex": 6,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-007",
+    "deckId": "systems-practice-test",
+    "question": "In cruise flight (650 ft Ib torque) the boost pump switches are selected on and the crossfeed switch is selected to auto. When the left boost pump circuit breaker trips, you will see on the annunciator panel..",
+    "answer": "no flashing foult warning light, only the left and right green auto ignition armed lights that were there since",
+    "type": "multiple_choice",
+    "choices": [
+      "no flashing foult warning light, only the left and right green auto ignition armed lights that were there since",
+      "a flashing fault warning and a left fuel pressure warning light (red]",
+      "a flashing fault warning and a crossfeed light (yellow)",
+      "a flashing fault warning and a left no fuel transfer light (red)"
+    ],
+    "explanation": "Correct answer: no flashing foult warning light, only the left and right green auto ignition armed lights that were there since. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.2.",
+    "orderIndex": 7,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-008",
+    "deckId": "systems-practice-test",
+    "question": "When the right cumrent limiter fails (both generators operating) what electrical equipment is lost?",
+    "answer": "No equipment will be lost, but the generators cannot operate in parallel (possible load meter split)",
+    "type": "multiple_choice",
+    "choices": [
+      "No equipment will be lost, but the generators cannot operate in parallel (possible load meter split)",
+      "Right main bus, No. 2 & 3 avionies busses, No. 2 fuel bus and No. 2 inverter",
+      "The No. 1 & 2 subpanel busses",
+      "Baggage door light and the right fuel pressure light"
+    ],
+    "explanation": "Correct answer: No equipment will be lost, but the generators cannot operate in parallel (possible load meter split). Sources: Systems Practice Test (150 Questions) - Answers.pdf p.2.",
+    "orderIndex": 8,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.2"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-009",
+    "deckId": "systems-practice-test",
+    "question": "After shutting down the left engine you observe the battery amp meter indicates a 50 amp discharge (no other failures are observed). This would indicate..",
+    "answer": "a failure of the right current limiter.",
+    "type": "multiple_choice",
+    "choices": [
+      "a failure of the right current limiter.",
+      "both current limiters are working.",
+      "normal operation because the left generator control box failed when the engine shut down.",
+      "a failure of the left current limiter."
+    ],
+    "explanation": "Correct answer: a failure of the right current limiter.. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.3.",
+    "orderIndex": 9,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-010",
+    "deckId": "systems-practice-test",
+    "question": "Each inverter can convert aircraft DC power to AC power providing power to the aircraft's torque meters..",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.3.",
+    "orderIndex": 10,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-011",
+    "deckId": "systems-practice-test",
+    "question": "After leveling off at 20.000 feet, you do the cruise checklist and notice the right fuel quantity gauge reading zero in total and nacelle positions. There are no annunciator panel lights illuminated. A possible cause is..",
+    "answer": "the no. 2 fuel (panel] bus circuit breaker has tripped",
+    "type": "multiple_choice",
+    "choices": [
+      "the no. 2 fuel (panel] bus circuit breaker has tripped",
+      "a generator failure",
+      "a current limiter failure",
+      "an inverter failure"
+    ],
+    "explanation": "Correct answer: the no. 2 fuel (panel] bus circuit breaker has tripped. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.3.",
+    "orderIndex": 11,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-012",
+    "deckId": "systems-practice-test",
+    "question": "Select the incorrect statement.",
+    "answer": "The left no. 2 subpanel (feeder) circuit breaker may be reset once in flight.",
+    "type": "multiple_choice",
+    "choices": [
+      "The left no. 2 subpanel (feeder) circuit breaker may be reset once in flight.",
+      "The surface deice circuit breaker may be pulled then reset in flight.",
+      "Nonessential circuit breakers may not be reset in flight.",
+      "Essential circuit breakers may be reset once."
+    ],
+    "explanation": "Correct answer: The left no. 2 subpanel (feeder) circuit breaker may be reset once in flight.. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.3.",
+    "orderIndex": 12,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.3"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-013",
+    "deckId": "systems-practice-test",
+    "question": "Which of the following DC busses are always powered if the main battery is connected?",
+    "answer": "The hot battery bus",
+    "type": "multiple_choice",
+    "choices": [
+      "The hot battery bus",
+      "The left main bus",
+      "The right main bus",
+      "The battery bus"
+    ],
+    "explanation": "Correct answer: The hot battery bus. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.4.",
+    "orderIndex": 13,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-014",
+    "deckId": "systems-practice-test",
+    "question": "Compressor stalls at low N1 are prevented by the..",
+    "answer": "compressor progressive bleed valve",
+    "type": "multiple_choice",
+    "choices": [
+      "compressor progressive bleed valve",
+      "electrically controlled bleed air valve",
+      "flux capacitor",
+      "flow control valve"
+    ],
+    "explanation": "Correct answer: compressor progressive bleed valve. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.4.",
+    "orderIndex": 14,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-015",
+    "deckId": "systems-practice-test",
+    "question": "The maximum torque allowed for takeoff on a standard day at sea level is _..",
+    "answer": "1315 f Ib at 2200 грm",
+    "type": "multiple_choice",
+    "choices": [
+      "1315 f Ib at 2200 грm",
+      "limited by the torque limiter",
+      "limited by the bleed air valve",
+      "1315 ft lb at 1900 гpm"
+    ],
+    "explanation": "Correct answer: 1315 f Ib at 2200 грm. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.4.",
+    "orderIndex": 15,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-016",
+    "deckId": "systems-practice-test",
+    "question": "During preflight inspection you notice the main battery voltage is 21 volts. You should..",
+    "answer": "call for an APU to start the left engine",
+    "type": "multiple_choice",
+    "choices": [
+      "call for an APU to start the left engine",
+      "call for an APU to start the right engine",
+      "perform o battery start of the right and left engine",
+      "perform a battery start of the left engine then on APU start of the right engine"
+    ],
+    "explanation": "Correct answer: call for an APU to start the left engine. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.4.",
+    "orderIndex": 16,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.4"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-017",
+    "deckId": "systems-practice-test",
+    "question": "The oil system has a total capacity of of which in the oil tank can be measured by the oil dipstick..",
+    "answer": "14 quarts; 5 quarts",
+    "type": "multiple_choice",
+    "choices": [
+      "14 quarts; 5 quarts",
+      "9 quarts; 5 quarts",
+      "14 gallons; 5 gallons",
+      "14 liters; 5 liters"
+    ],
+    "explanation": "Correct answer: 14 quarts; 5 quarts. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.5.",
+    "orderIndex": 17,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-018",
+    "deckId": "systems-practice-test",
+    "question": "At Albuquerque, NM (elevation 5355 ft msl) on an August aftemoon (38°C) your takeoff will..",
+    "answer": ") be ITT limited at 790°C for 5 minutes on takeoff and then 765°C in the climb",
+    "type": "multiple_choice",
+    "choices": [
+      ") be ITT limited at 790°C for 5 minutes on takeoff and then 765°C in the climb",
+      "be torque limited at 1315 ft Ib on tokeoff and ITT limited at 790°F in the climb",
+      "be allowed to keep the ITT at 790°C for the normal takeoff and climb to altitude because of the high density",
+      "altitude"
+    ],
+    "explanation": "Correct answer: ) be ITT limited at 790°C for 5 minutes on takeoff and then 765°C in the climb. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.5.",
+    "orderIndex": 18,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-019",
+    "deckId": "systems-practice-test",
+    "question": "According to the NATOPS engine starting procedures, a start should be aborted if the ITT is likely to exceed or if there is no light off within seconds of placing the conditions lever into low idle...",
+    "answer": "925°C; 10",
+    "type": "multiple_choice",
+    "choices": [
+      "925°C; 10",
+      "925°F; 10",
+      "1090°C; 10",
+      "1090°F; 10"
+    ],
+    "explanation": "Correct answer: 925°C; 10. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.5.",
+    "orderIndex": 19,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-020",
+    "deckId": "systems-practice-test",
+    "question": "The ITT gauges are calibrated in degrees centigrade and sense the hot gasses..",
+    "answer": "between the N1 and N2 turbines",
+    "type": "multiple_choice",
+    "choices": [
+      "between the N1 and N2 turbines",
+      "in the exhaust stacks",
+      "in the combustion chamber prior to the N1 compressor furbine",
+      "between the axial and centrifugal compressors"
+    ],
+    "explanation": "Correct answer: between the N1 and N2 turbines. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.5.",
+    "orderIndex": 20,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.5"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-021",
+    "deckId": "systems-practice-test",
+    "question": "The power turbine is directly connected to the reduction gear box which tums the propeller..",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.6.",
+    "orderIndex": 21,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-022",
+    "deckId": "systems-practice-test",
+    "question": "The power levers adjust the N1 speed governor in the fuel control unit and..",
+    "answer": "control reverse propeller pitch and engine power",
+    "type": "multiple_choice",
+    "choices": [
+      "control reverse propeller pitch and engine power",
+      "adjust the idle speed of the engine between approximately 50-67% N1",
+      "are used to start or stop the flow of fuel to the engine",
+      "control reverse propeller pitch and engine power when the left squat switch is open"
+    ],
+    "explanation": "Correct answer: control reverse propeller pitch and engine power. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.6.",
+    "orderIndex": 22,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-023",
+    "deckId": "systems-practice-test",
+    "question": "Select the TRUE statement",
+    "answer": "The T-44C engine fire detector system delects infrared radiation.",
+    "type": "multiple_choice",
+    "choices": [
+      "The T-44C engine fire detector system delects infrared radiation.",
+      "The fire detector system will operate with the battery and generators in the OFF position.",
+      "The fire extinguisher agent consists of two pounds of carbon dioxide.",
+      "The fire extinguisher squib connot be fired unless the battery is in the ON position."
+    ],
+    "explanation": "Correct answer: The T-44C engine fire detector system delects infrared radiation.. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.6.",
+    "orderIndex": 23,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-024",
+    "deckId": "systems-practice-test",
+    "question": "The oil cooler, by use of a thermal bypass valve, keeps the oil at a normal temperature of !..",
+    "answer": "10 to 99 degrees C",
+    "type": "multiple_choice",
+    "choices": [
+      "10 to 99 degrees C",
+      "10 to 99 degrees F",
+      "21 to 32 degrees C",
+      "70 to 90 degrees F"
+    ],
+    "explanation": "Correct answer: 10 to 99 degrees C. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.6.",
+    "orderIndex": 24,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.6"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-025",
+    "deckId": "systems-practice-test",
+    "question": "While flying you observe the left propeller RPM increase to 2200 RPM and the left prop lever will not reduce the left propeller RPM. The problem must be a..",
+    "answer": "prop linkage failure",
+    "type": "multiple_choice",
+    "choices": [
+      "prop linkage failure",
+      "fuel control unit malfunction",
+      "primary governor failure",
+      "flameout of the left engine"
+    ],
+    "explanation": "Correct answer: prop linkage failure. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.7.",
+    "orderIndex": 25,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-026",
+    "deckId": "systems-practice-test",
+    "question": "You have the auto feather system switch in the armed position, and both green AUTO FEATHERARMED lights are illuminated, your instructor retards the right power lever to the idle position to simulate an engine failure, this..",
+    "answer": "deactivation of the autofeather system",
+    "type": "multiple_choice",
+    "choices": [
+      "deactivation of the autofeather system",
+      "the left AUTOFEATHER ARMED light to flash",
+      "the right AUTOFEATHER ARMED light to extinguish and the right prop to feather",
+      "nly the right AUTOFEATHER ARMED light to extinguish"
+    ],
+    "explanation": "Correct answer: deactivation of the autofeather system. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.7.",
+    "orderIndex": 26,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-027",
+    "deckId": "systems-practice-test",
+    "question": "With the PROP GOV TEST switch held in the TEST position, the prop proper operation. goveror(s) may be tested for..",
+    "answer": "ver speed",
+    "type": "multiple_choice",
+    "choices": [
+      "ver speed",
+      "primary",
+      "primary and over speed",
+      "fuel topping"
+    ],
+    "explanation": "Correct answer: ver speed. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.7.",
+    "orderIndex": 27,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.7"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-028",
+    "deckId": "systems-practice-test",
+    "question": "Reduction gearbox and/or engine power turbine damage will occur with propeller speeds in excess of RPM...",
+    "answer": "2420",
+    "type": "multiple_choice",
+    "choices": [
+      "2420",
+      "1900",
+      "2288",
+      "2332"
+    ],
+    "explanation": "Correct answer: 2420. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.8.",
+    "orderIndex": 28,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-029",
+    "deckId": "systems-practice-test",
+    "question": "The prop blades are driven to lower blade angles by the action of..",
+    "answer": "il pressure",
+    "type": "multiple_choice",
+    "choices": [
+      "il pressure",
+      "il pressure and counterweights",
+      "il pressure and return springs",
+      "counterweights and feather return springs"
+    ],
+    "explanation": "Correct answer: il pressure. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.8.",
+    "orderIndex": 29,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.8"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-030",
+    "deckId": "systems-practice-test",
+    "question": "ARHNO FUEL TRANSFER light (red) has illuminated. Total fuel quantity on the right is 300 lb and right nacelle quantity is 300 lb..",
+    "answer": "All of the fuel hos been transferred to the right nocelle tank.",
+    "type": "multiple_choice",
+    "choices": [
+      "All of the fuel hos been transferred to the right nocelle tank.",
+      "Select the correct statement",
+      "The right 42 gal float switch has failed.",
+      "The left transfer pump has failed"
+    ],
+    "explanation": "Correct answer: All of the fuel hos been transferred to the right nocelle tank.. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.9.",
+    "orderIndex": 30,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.9"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-031",
+    "deckId": "systems-practice-test",
+    "question": "To extend your range when single engine, crossfeeding requires the crossfeed valve open..",
+    "answer": "and the feeding side boost pump on and the receiving engine boost pump off",
+    "type": "multiple_choice",
+    "choices": [
+      "and the feeding side boost pump on and the receiving engine boost pump off",
+      "and the feeding side boost pump off and the receiving engine boost pump on",
+      "and the feeding side boost pump on and the receiving engine boost pump on",
+      "and the feeding side boost pump off and the receiving nacelle tank boost pump on"
+    ],
+    "explanation": "Correct answer: and the feeding side boost pump on and the receiving engine boost pump off. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.9.",
+    "orderIndex": 31,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.9"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-032",
+    "deckId": "systems-practice-test",
+    "question": "During flight, the right transfer pump circuit breaker pops and cannot be reset..",
+    "answer": "inoperative.",
+    "type": "multiple_choice",
+    "choices": [
+      "inoperative.",
+      "Select the correct statement.",
+      "Up to 28 gallons of fuel cannot be transferred from the right wing fuel system and the RH transfer pump is",
+      "The RH transfer pump is operational in the override position."
+    ],
+    "explanation": "Correct answer: inoperative.. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.10.",
+    "orderIndex": 32,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.10"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-033",
+    "deckId": "systems-practice-test",
+    "question": "When operating on suction lift, a rapid climb out will result in _ on the affected engine beginning at approximately 13,000 feet...",
+    "answer": "a gradual power (forque] loss followed by complete power loss (if the climb is continued)",
+    "type": "multiple_choice",
+    "choices": [
+      "a gradual power (forque] loss followed by complete power loss (if the climb is continued)",
+      "up to 28 gallons to be trapped in the wing",
+      "a flame out",
+      "a fuel transfer failure"
+    ],
+    "explanation": "Correct answer: a gradual power (forque] loss followed by complete power loss (if the climb is continued). Sources: Systems Practice Test (150 Questions) - Answers.pdf p.10.",
+    "orderIndex": 33,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.10"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-034",
+    "deckId": "systems-practice-test",
+    "question": "Loss of the Number 2 fuel bus (such as a popped right fuel panel bus circur breaker) would cause..",
+    "answer": "B and C are correct",
+    "type": "multiple_choice",
+    "choices": [
+      "B and C are correct",
+      "the RH NO FUEL TRANSFER light to illuminate",
+      "the right fuel gauge to read zero and a loss of the right transfer pump",
+      "the right fuel gauge to read zero and up to 28 gallons of fuel to be trapped in the wing"
+    ],
+    "explanation": "Correct answer: B and C are correct. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.10.",
+    "orderIndex": 34,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.10"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-035",
+    "deckId": "systems-practice-test",
+    "question": "When nose wheel steering is augmented by main wheel braking, the nose wheel can be deflected up to left or nght of center..",
+    "answer": "48°",
+    "type": "multiple_choice",
+    "choices": [
+      "48°",
+      "12°",
+      "14°",
+      "24°"
+    ],
+    "explanation": "Correct answer: 48°. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.11.",
+    "orderIndex": 35,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.11"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-036",
+    "deckId": "systems-practice-test",
+    "question": "The gear handle is in the down position with the power levers at the 85% N1 position and the flaps are up. The nose gear indicates unsafe down. The Wheels Up warning system..",
+    "answer": "will activate if both power levers ore retarded below the 79% N1 position",
+    "type": "multiple_choice",
+    "choices": [
+      "will activate if both power levers ore retarded below the 79% N1 position",
+      "will activate when N1 drops below 79% if a engine flames out and the power lever of the failed engine is",
+      "retarded below 79% N1",
+      "will activate immediately"
+    ],
+    "explanation": "Correct answer: will activate if both power levers ore retarded below the 79% N1 position. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.11.",
+    "orderIndex": 36,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.11"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-037",
+    "deckId": "systems-practice-test",
+    "question": "Which system is not affected by a landing gear squat switch?",
+    "answer": "Pitot heat",
+    "type": "multiple_choice",
+    "choices": [
+      "Pitot heat",
+      "Engine inlet lip boot heat",
+      "Landing gear circuits",
+      "Pressurization"
+    ],
+    "explanation": "Correct answer: Pitot heat. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.11.",
+    "orderIndex": 37,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.11"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-038",
+    "deckId": "systems-practice-test",
+    "question": "When actuating the landing gear, coasting and over travel are prevented by and dynamic braking..",
+    "answer": "limit switches",
+    "type": "multiple_choice",
+    "choices": [
+      "limit switches",
+      "acton.",
+      "a jackscrew actuator",
+      "an up lock switch"
+    ],
+    "explanation": "Correct answer: limit switches. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.12.",
+    "orderIndex": 38,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.12"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-039",
+    "deckId": "systems-practice-test",
+    "question": "Choose the INCORRECT statement.",
+    "answer": "Fuel control heat warms the fuel just prior to the fuel control unit.",
+    "type": "multiple_choice",
+    "choices": [
+      "Fuel control heat warms the fuel just prior to the fuel control unit.",
+      "A mechanically activated ice vane decreases aircraft range when used.",
+      "The pilat, copilot and observer all have demand type oxygen masks.",
+      "Windshield wipers should only be operated on wet glass."
+    ],
+    "explanation": "Correct answer: Fuel control heat warms the fuel just prior to the fuel control unit.. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.12.",
+    "orderIndex": 39,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.12"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-040",
+    "deckId": "systems-practice-test",
+    "question": "Select the CORRECT statement",
+    "answer": "PITOT heat should not be used continuously while the aircraft is on the ground (except for takeoff roll).",
+    "type": "multiple_choice",
+    "choices": [
+      "PITOT heat should not be used continuously while the aircraft is on the ground (except for takeoff roll).",
+      "Windshield heat is limited to 95°F on the ground because of a squat switch.",
+      "Proper operation of the electrothermal boot attached to the engine air intake lip may be checked prier to",
+      "takeoff."
+    ],
+    "explanation": "Correct answer: PITOT heat should not be used continuously while the aircraft is on the ground (except for takeoff roll).. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.12, Systems Practice Test (150 Questions) - Answers.pdf p.24, Systems Practice Test (150 Questions) - Answers.pdf p.44.",
+    "orderIndex": 40,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.12",
+      "Systems Practice Test (150 Questions) - Answers.pdf p.24",
+      "Systems Practice Test (150 Questions) - Answers.pdf p.44"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-041",
+    "deckId": "systems-practice-test",
+    "question": "Suction (vacuum) in the pneumatic air system is used for operation of the..",
+    "answer": "turn and slip indicator",
+    "type": "multiple_choice",
+    "choices": [
+      "turn and slip indicator",
+      "cabin door inflation",
+      "fuel flow instruments",
+      "pilots air data computer"
+    ],
+    "explanation": "Correct answer: turn and slip indicator. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.13.",
+    "orderIndex": 41,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.13"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-042",
+    "deckId": "systems-practice-test",
+    "question": "The autopilot must not be used..",
+    "answer": "below 180 feet on on approach with approach flaps",
+    "type": "multiple_choice",
+    "choices": [
+      "below 180 feet on on approach with approach flaps",
+      "below 500 feet on an approach with approach flaps",
+      "below 1500 feet in cruise",
+      "for category l approach operations"
+    ],
+    "explanation": "Correct answer: below 180 feet on on approach with approach flaps. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.13.",
+    "orderIndex": 42,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.13"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-043",
+    "deckId": "systems-practice-test",
+    "question": "The Electronic Standby Instrument System (ESIS) provides a visual display of attitude and slip/skid computed from an intemal 3 axis inertial cluster. Baro corrected altitude, air speed, Mach number and vertical speed..",
+    "answer": "its own internal ADC attached to the pilots pitot static system",
+    "type": "multiple_choice",
+    "choices": [
+      "its own internal ADC attached to the pilots pitot static system",
+      "information come from",
+      "a remotely select Pilot or Copilot ADC",
+      "the Pilots Air Data Computer (ADC)"
+    ],
+    "explanation": "Correct answer: its own internal ADC attached to the pilots pitot static system. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.13.",
+    "orderIndex": 43,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.13"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-044",
+    "deckId": "systems-practice-test",
+    "question": "The Traffic Advisory System (TAS) will detect, track and provide resolution commands when a Traffic Advisory (TA)..",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.14.",
+    "orderIndex": 44,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.14"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-045",
+    "deckId": "systems-practice-test",
+    "question": "If the pilot's ISO/EMER/Normal switch on the audio control panel is switched to ISO/EMER..",
+    "answer": "both A and C",
+    "type": "multiple_choice",
+    "choices": [
+      "both A and C",
+      "the pilot will not be able to hear the copilot or observer on ICS",
+      "neither the pilot, copilot, or observer will be able to communicate over ICS",
+      "defaults transmission to the COMM 1 radio"
+    ],
+    "explanation": "Correct answer: both A and C. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.14.",
+    "orderIndex": 45,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.14"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-046",
+    "deckId": "systems-practice-test",
+    "question": "The FMS must not be used for navigation unless it is receiving suitable navigation information from at least..",
+    "answer": "any one of the above",
+    "type": "multiple_choice",
+    "choices": [
+      "any one of the above",
+      "ne VOR/DME",
+      "two DME stations",
+      "the GPS"
+    ],
+    "explanation": "Correct answer: any one of the above. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.14.",
+    "orderIndex": 46,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.14"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-047",
+    "deckId": "systems-practice-test",
+    "question": "On your cross-country overight stay in Las Vegas the forecast is for hail so you ask the base operator to hangar..",
+    "answer": "50 ft, 2.9 inches",
+    "type": "multiple_choice",
+    "choices": [
+      "50 ft, 2.9 inches",
+      "your T-44CC. He asks what the wingspan is. You say _",
+      "25 f, 6 inches",
+      "35 ft, 6 inches"
+    ],
+    "explanation": "Correct answer: 50 ft, 2.9 inches. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.15.",
+    "orderIndex": 47,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.15"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-048",
+    "deckId": "systems-practice-test",
+    "question": "Just before leaving the hangarto go flying on your RI event, the CDO asks your instructor if you could take the CNATRA secretary (civilian passenger) to NAS Kingsville in conjunction with your flight. This would be ok as long..",
+    "answer": "aircraft commander; student naval aviator",
+    "type": "multiple_choice",
+    "choices": [
+      "aircraft commander; student naval aviator",
+      "as your instructor is a(n)_ _and you are a(n)",
+      "pilot in command; student naval aviator",
+      "aircraft commander; full Lieutenant"
+    ],
+    "explanation": "Correct answer: aircraft commander; student naval aviator. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.15.",
+    "orderIndex": 48,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.15"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-049",
+    "deckId": "systems-practice-test",
+    "question": "The starter generator is rated at and is located_..",
+    "answer": "28 volts/250 amps; on the accessory section",
+    "type": "multiple_choice",
+    "choices": [
+      "28 volts/250 amps; on the accessory section",
+      "28 volts/250 amps; on the reduction gearbox",
+      "42 amp-hr; on the reduction gearbox",
+      "250 volts/28 amps; on the accessory section"
+    ],
+    "explanation": "Correct answer: 28 volts/250 amps; on the accessory section. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.16.",
+    "orderIndex": 49,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.16"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-050",
+    "deckId": "systems-practice-test",
+    "question": "Illumination of the INST INV OUT light on the annunciator panel means..",
+    "answer": "the torquemeters are frozen at the last position",
+    "type": "multiple_choice",
+    "choices": [
+      "the torquemeters are frozen at the last position",
+      "the torquemeters are dead (dropped to zero)",
+      "the left PFD altitude readout is erroneous",
+      "certain portions of the MFD are inoperative"
+    ],
+    "explanation": "Correct answer: the torquemeters are frozen at the last position. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.16.",
+    "orderIndex": 50,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.16"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-051",
+    "deckId": "systems-practice-test",
+    "question": "1 or 0.2 between volt-loadmeters. What has probably occurred?",
+    "answer": "B or C",
+    "type": "multiple_choice",
+    "choices": [
+      "B or C",
+      "The right fuel bus circuit breaker has popped",
+      "A current limiter has failed.",
+      "The autoparalleling function of the generator control box is not working."
+    ],
+    "explanation": "Correct answer: B or C. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.16.",
+    "orderIndex": 51,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.16"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-052",
+    "deckId": "systems-practice-test",
+    "question": "The cabin door observer light receives ts power from the..",
+    "answer": "hot battery bus",
+    "type": "multiple_choice",
+    "choices": [
+      "hot battery bus",
+      "subpanel bus No. 2",
+      "battery bus",
+      "right main bus"
+    ],
+    "explanation": "Correct answer: hot battery bus. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.17.",
+    "orderIndex": 52,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.17"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-053",
+    "deckId": "systems-practice-test",
+    "question": "You are doing a current limiter check as part of the generator failure procedure airbome. You notice the battery volt/ammeter showing a discharge but no other equipment failures or problems are noticed except for the RH..",
+    "answer": "the left current limiter has failed",
+    "type": "multiple_choice",
+    "choices": [
+      "the left current limiter has failed",
+      "GEN OUT light. This could mean",
+      "the right current limiter has failed",
+      "the right starter somehow got engaged"
+    ],
+    "explanation": "Correct answer: the left current limiter has failed. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.17.",
+    "orderIndex": 53,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.17"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-054",
+    "deckId": "systems-practice-test",
+    "question": "Normal oil pressure is..",
+    "answer": "85 to 100 psig provided the N1 is above 72 percent",
+    "type": "multiple_choice",
+    "choices": [
+      "85 to 100 psig provided the N1 is above 72 percent",
+      "10 to 99 psig on the ground",
+      "40 to 100 psig provided the N1 is above 72 percent",
+      "85 to 100 psig on the ground"
+    ],
+    "explanation": "Correct answer: 85 to 100 psig provided the N1 is above 72 percent. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.17.",
+    "orderIndex": 54,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.17"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-055",
+    "deckId": "systems-practice-test",
+    "question": "Ib torque will result in..",
+    "answer": "both AUTOFEATHER ARMED lights to extinguish",
+    "type": "multiple_choice",
+    "choices": [
+      "both AUTOFEATHER ARMED lights to extinguish",
+      "nly the RH AUTOFEATHER ARMED light to extinguish",
+      "the LH AUTOIGNITION ARMED light to illuminate",
+      "no change in the annunciator lights"
+    ],
+    "explanation": "Correct answer: both AUTOFEATHER ARMED lights to extinguish. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.18.",
+    "orderIndex": 55,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.18"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-056",
+    "deckId": "systems-practice-test",
+    "question": "The fuel quantity indicator fuel probes are..",
+    "answer": "DC powered",
+    "type": "multiple_choice",
+    "choices": [
+      "DC powered",
+      "float types and require no power",
+      "AC powered",
+      "vernatherm elements"
+    ],
+    "explanation": "Correct answer: DC powered. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.18.",
+    "orderIndex": 56,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.18"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-057",
+    "deckId": "systems-practice-test",
+    "question": "Compressor stalls at N1 RPM are prevented by the..",
+    "answer": "low; compressor progressive bleed valve",
+    "type": "multiple_choice",
+    "choices": [
+      "low; compressor progressive bleed valve",
+      "high; compressor progressive bleed valve",
+      "compressor progressive bleed valve",
+      "have no effect on the heat exchanger bypass valve position"
+    ],
+    "explanation": "Correct answer: low; compressor progressive bleed valve. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.18.",
+    "orderIndex": 57,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.18"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-prac-058",
+    "deckId": "systems-practice-test",
+    "question": "In flight with no annunciator lights illumnated, all fuel panel switches in the correct position, and left and right fuel totals each reading 600 lb. you do a periodic check of the fuel and notice the nacelle tanks reading 320 lb left,..",
+    "answer": "B or D",
+    "type": "multiple_choice",
+    "choices": [
+      "B or D",
+      "200 Ib right. This could indicate a",
+      "right transfer pump failure",
+      "right transfer pump circuit breaker tripped"
+    ],
+    "explanation": "Correct answer: B or D. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.19.",
+    "orderIndex": 58,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.19"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-059",
+    "deckId": "systems-practice-test",
+    "question": "With a boost pump failed, flying with the crossfeed valve open would allow you to..",
+    "answer": "climb without having to worry about power problems but you will get o fuel imbulance",
+    "type": "multiple_choice",
+    "choices": [
+      "climb without having to worry about power problems but you will get o fuel imbulance",
+      "climb without having to worry about power problems but with a ten-hour limit",
+      "btain the maximum range as long as the valve is left open",
+      "btain the maximum ronge os long as the left engine is on suction lift"
+    ],
+    "explanation": "Correct answer: climb without having to worry about power problems but you will get o fuel imbulance. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.19.",
+    "orderIndex": 59,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.19"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-060",
+    "deckId": "systems-practice-test",
+    "question": "You shut the left engine down for a fuel leak. You decide to use fuel from the left nacelle tank to maximize your range. The..",
+    "answer": "right engine's boost pump is off and the crossfeed is open",
+    "type": "multiple_choice",
+    "choices": [
+      "right engine's boost pump is off and the crossfeed is open",
+      "right engine's boost pump is on and the crossfeed is open",
+      "left engine's boost pump is on and the crossfeed is closed",
+      "left engine's boost pump is off and the crossfeed is open"
+    ],
+    "explanation": "Correct answer: right engine's boost pump is off and the crossfeed is open. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.19.",
+    "orderIndex": 60,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.19"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-061",
+    "deckId": "systems-practice-test",
+    "question": "illuminated. This means..",
+    "answer": "Ithe gear handle is down and the prop levers are not full forward",
+    "type": "multiple_choice",
+    "choices": [
+      "Ithe gear handle is down and the prop levers are not full forward",
+      "the gear hondle is down and the power levers are below 79 percent position",
+      "the gear handle is down and the conditions levers are not at high idle",
+      "the geor handle is down but not all the gear came down properly"
+    ],
+    "explanation": "Correct answer: Ithe gear handle is down and the prop levers are not full forward. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.20.",
+    "orderIndex": 61,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.20"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-062",
+    "deckId": "systems-practice-test",
+    "question": "After a long leg to your cross-country refueling stop, you taxi in with a total of 300 pounds each side. After shutting down, the base operator says he has no jet fuel for you but does have avgas. It would..",
+    "answer": "not be ok to take the avgas as it is an \"emergency fuel\"",
+    "type": "multiple_choice",
+    "choices": [
+      "not be ok to take the avgas as it is an \"emergency fuel\"",
+      "be ok to take the avges provided the last engine overhaul was less than 150 hours ago",
+      "be ok to take the avgas and log the time to be prorated against the overhaul time",
+      "not be ok to take the avgas as it is more expensive than jet fuel"
+    ],
+    "explanation": "Correct answer: not be ok to take the avgas as it is an \"emergency fuel\". Sources: Systems Practice Test (150 Questions) - Answers.pdf p.21.",
+    "orderIndex": 62,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.21"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-063",
+    "deckId": "systems-practice-test",
+    "question": "The crossfeed valve..",
+    "answer": "A and B are correct",
+    "type": "multiple_choice",
+    "choices": [
+      "A and B are correct",
+      "A will open automatically (if in auto) when a boost pump fails",
+      "should not be open in flight with all systems operating normally",
+      "can be opened to transfer fuel from one nacelle tank to the other nacelle tank"
+    ],
+    "explanation": "Correct answer: A and B are correct. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.21.",
+    "orderIndex": 63,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.21"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-064",
+    "deckId": "systems-practice-test",
+    "question": "While cruising at 5000 ft, the right engine flames out due to failure of the engine driven high-pressure fuel pump..",
+    "answer": "will only feather if appropriate action is taken by the aircrem",
+    "type": "multiple_choice",
+    "choices": [
+      "will only feather if appropriate action is taken by the aircrem",
+      "The autofeather system is not armed. The right propeller _",
+      "will feather as soon as the N1 slows down and engine oil pressure drops",
+      "will eventually feather with no action taken by the aircrew"
+    ],
+    "explanation": "Correct answer: will only feather if appropriate action is taken by the aircrem. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.21.",
+    "orderIndex": 64,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.21"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-065",
+    "deckId": "systems-practice-test",
+    "question": "In flight, the aircraft suddenly swerves, noise level changes, one engine's torque goes up, prop rpm goes down..",
+    "answer": "A prop is feathering",
+    "type": "multiple_choice",
+    "choices": [
+      "A prop is feathering",
+      "but N1 is unchanged. What is happening?",
+      "A propeller is overspeeding",
+      "An overspeed governor is failing."
+    ],
+    "explanation": "Correct answer: A prop is feathering. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.22.",
+    "orderIndex": 65,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.22"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-066",
+    "deckId": "systems-practice-test",
+    "question": "The prop blades are driven to higher pitch (blade angle) by the action of _..",
+    "answer": "counter weights and feather return springs",
+    "type": "multiple_choice",
+    "choices": [
+      "counter weights and feather return springs",
+      "increasing oil pressure",
+      "feather return springs and increasing oil pressure",
+      "counter weights and increasing oil pressure"
+    ],
+    "explanation": "Correct answer: counter weights and feather return springs. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.22.",
+    "orderIndex": 66,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.22"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-067",
+    "deckId": "systems-practice-test",
+    "question": "The elevator trim tab is called anti-servo because..",
+    "answer": "when the elevator is moved, the tab moves in the same direction",
+    "type": "multiple_choice",
+    "choices": [
+      "when the elevator is moved, the tab moves in the same direction",
+      "when trimmed, it moves opposite the way a servo tab would",
+      "when the elevator is moved, the tab moves in the opposite direction",
+      "it makes the elevator less effective when moved (than a servo tab would)"
+    ],
+    "explanation": "Correct answer: when the elevator is moved, the tab moves in the same direction. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.23.",
+    "orderIndex": 67,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.23"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-068",
+    "deckId": "systems-practice-test",
+    "question": "You have lowered the gear handle with the power levers at 94 percent N1 and flaps up. The gear handle lights did not extinguish and only the nose and left main gear are indicating green (down)...",
+    "answer": "will activate if both power levers are retarded below the 79 percent switches",
+    "type": "multiple_choice",
+    "choices": [
+      "will activate if both power levers are retarded below the 79 percent switches",
+      "The gear waming system",
+      "will activate if an engine flames out and the N1 spools down below 79 percent",
+      "will octivate immediately"
+    ],
+    "explanation": "Correct answer: will activate if both power levers are retarded below the 79 percent switches. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.23.",
+    "orderIndex": 68,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.23"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-069",
+    "deckId": "systems-practice-test",
+    "question": "You just took off with a 17 knot right crosswind component, are banked into the wind and are using top (left)) rudder to maintain runway alignment. When you raise the gear..",
+    "answer": "the nose gear will automatically center",
+    "type": "multiple_choice",
+    "choices": [
+      "the nose gear will automatically center",
+      "the nose gear may be cocked 14 degrees to the right",
+      "the nose gear may be cocked 12 degrees to the left",
+      "the nose gear will not fully retract"
+    ],
+    "explanation": "Correct answer: the nose gear will automatically center. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.23.",
+    "orderIndex": 69,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.23"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-070",
+    "deckId": "systems-practice-test",
+    "question": "Operation of the is not affected by a landing gear squat switch..",
+    "answer": "pitot heat",
+    "type": "multiple_choice",
+    "choices": [
+      "pitot heat",
+      "landing geor circuits",
+      "pressurization system",
+      "engine inlet lip boot heaters"
+    ],
+    "explanation": "Correct answer: pitot heat. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.24.",
+    "orderIndex": 70,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.24"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-071",
+    "deckId": "systems-practice-test",
+    "question": "The high generator loading..",
+    "answer": "propeller de-ice",
+    "type": "multiple_choice",
+    "choices": [
+      "propeller de-ice",
+      "fuel control heat",
+      "pitot heat",
+      "stall transducer heat"
+    ],
+    "explanation": "Correct answer: propeller de-ice. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.24.",
+    "orderIndex": 71,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.24"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-072",
+    "deckId": "systems-practice-test",
+    "question": "The environmental system safety valve in the rear pressure bulkhead provides..",
+    "answer": "A and B",
+    "type": "multiple_choice",
+    "choices": [
+      "A and B",
+      "positive pressure relief at 4.9 psid",
+      "negative pressure relief (to prevent atmospheric pressure exceeding cabin pressure)",
+      "positive pressure relief at 4.7 psid"
+    ],
+    "explanation": "Correct answer: A and B. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.25.",
+    "orderIndex": 72,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.25"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-073",
+    "deckId": "systems-practice-test",
+    "question": "Suction (vacuum) in the pneumatic system is used for operation of the..",
+    "answer": "cabin pressure controller and the outflow and safety valves",
+    "type": "multiple_choice",
+    "choices": [
+      "cabin pressure controller and the outflow and safety valves",
+      "fuel flow instruments",
+      "cabin door inflation",
+      "ADC-1, ADC-2, and the ESIS ADC"
+    ],
+    "explanation": "Correct answer: cabin pressure controller and the outflow and safety valves. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.25.",
+    "orderIndex": 73,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.25"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-074",
+    "deckId": "systems-practice-test",
+    "question": "Extending the engine ice protection vanes in flight will_..",
+    "answer": "cause a slight decrease in torque and a slight increase in ITT",
+    "type": "multiple_choice",
+    "choices": [
+      "cause a slight decrease in torque and a slight increase in ITT",
+      "bypass the dual oil interface",
+      "not prevent supercooled water droplets from collecting on the FOD screen",
+      "be automatic if the engine lip boot heat is turned on"
+    ],
+    "explanation": "Correct answer: cause a slight decrease in torque and a slight increase in ITT. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.25.",
+    "orderIndex": 74,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.25"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-075",
+    "deckId": "systems-practice-test",
+    "question": "The ESIS has an internal 3-axis inertial sensor cluster for attitude and slip/skid..",
+    "answer": "and uses AHRS-1 for heading information",
+    "type": "multiple_choice",
+    "choices": [
+      "and uses AHRS-1 for heading information",
+      "and uses ADC-1 for altitude, airspeed, and vertical speed",
+      "and has an internal gyrocompass system for heading information",
+      "but cannot obtain alternate static air source input"
+    ],
+    "explanation": "Correct answer: and uses AHRS-1 for heading information. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.26.",
+    "orderIndex": 75,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.26"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-076",
+    "deckId": "systems-practice-test",
+    "question": "The airspeed tape will show a red indication at the maximum airspeed (VMO) of..",
+    "answer": "227 KIAS and will self-adjust above 15,500 ft for mach 0.48 limit",
+    "type": "multiple_choice",
+    "choices": [
+      "227 KIAS and will self-adjust above 15,500 ft for mach 0.48 limit",
+      "227 KIAS at sea level and will self-adjust from there up",
+      "227 KIAS and will self-adjust above 15,500 for lower g-limit available",
+      "will activate immediately"
+    ],
+    "explanation": "Correct answer: 227 KIAS and will self-adjust above 15,500 ft for mach 0.48 limit. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.26.",
+    "orderIndex": 76,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.26"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-077",
+    "deckId": "systems-practice-test",
+    "question": "When at zero angle of bank, exceeding 30 deg nose up or 20 deg nose down..",
+    "answer": "A and B",
+    "type": "multiple_choice",
+    "choices": [
+      "A and B",
+      "the excessive pitch chevrons will appear",
+      "declutter will occur",
+      "the gyro could possibly tumble"
+    ],
+    "explanation": "Correct answer: A and B. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.26.",
+    "orderIndex": 77,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.26"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-078",
+    "deckId": "systems-practice-test",
+    "question": "The RH GEN OUT light has illuminated. You notice that the copilot's PFD has gone dark and the #2 INV OUT light has illuminated..",
+    "answer": "The right current limiter has failed and you need to reduce the load on the left generator",
+    "type": "multiple_choice",
+    "choices": [
+      "The right current limiter has failed and you need to reduce the load on the left generator",
+      "The left current limiter has failed and you have lost the fire extinguishers",
+      "The right current limiter has failed and you have lost the fire extinguishers",
+      "The left current limiter has failed and you need to reduce the load on the left generator"
+    ],
+    "explanation": "Correct answer: The right current limiter has failed and you need to reduce the load on the left generator. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.27.",
+    "orderIndex": 78,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.27"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-079",
+    "deckId": "systems-practice-test",
+    "question": "If the NAV-1 circuit breaker trips, you will also lose..",
+    "answer": "ADF-1 copability on pilot's and copilot's PFD's",
+    "type": "multiple_choice",
+    "choices": [
+      "ADF-1 copability on pilot's and copilot's PFD's",
+      "FMS required navigation performance",
+      "NAV-2 capability on pilot's and copilot's PFD's",
+      "TACAN capability on pilot's and copilot's PFD's"
+    ],
+    "explanation": "Correct answer: ADF-1 copability on pilot's and copilot's PFD's. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.27.",
+    "orderIndex": 79,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.27"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-080",
+    "deckId": "systems-practice-test",
+    "question": "The autopilot can be used..",
+    "answer": "n an approach flap approach down to 180 ft AGL",
+    "type": "multiple_choice",
+    "choices": [
+      "n an approach flap approach down to 180 ft AGL",
+      "n a full flap approach down to 180 AGL",
+      "after takeoff as soon as climbing above 180 AGL",
+      "n takeoff and landing as long as just the yow damper is used"
+    ],
+    "explanation": "Correct answer: n an approach flap approach down to 180 ft AGL. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.27.",
+    "orderIndex": 80,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.27"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-081",
+    "deckId": "systems-practice-test",
+    "question": "The MFD has a key but that function is not available on that unit in the T-44CC..",
+    "answer": "WX",
+    "type": "multiple_choice",
+    "choices": [
+      "WX",
+      "AUX",
+      "TERR",
+      "MAP"
+    ],
+    "explanation": "Correct answer: WX. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.28.",
+    "orderIndex": 81,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.28"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-082",
+    "deckId": "systems-practice-test",
+    "question": "deselect that feature on your retum to NAS Corpus. You_..",
+    "answer": "will have no terrain warmings available at all enroute or af NAS Corpus",
+    "type": "multiple_choice",
+    "choices": [
+      "will have no terrain warmings available at all enroute or af NAS Corpus",
+      "will still obtain terrain warnings on short final into NAS Corpus",
+      "will still have visual, but not aural, warnings available while enroute",
+      "will have aural, but not visual, warnings available enroute and on short final into NAS Corpus"
+    ],
+    "explanation": "Correct answer: will have no terrain warmings available at all enroute or af NAS Corpus. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.28.",
+    "orderIndex": 82,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.28"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-083",
+    "deckId": "systems-practice-test",
+    "question": "To use a preset frequency in the V/UHF transceiver you must first..",
+    "answer": "press the PRE key",
+    "type": "multiple_choice",
+    "choices": [
+      "press the PRE key",
+      "press the ENT key",
+      "press the MAN key",
+      "press the 4 key"
+    ],
+    "explanation": "Correct answer: press the PRE key. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.28.",
+    "orderIndex": 83,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.28"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-084",
+    "deckId": "systems-practice-test",
+    "question": "In order to use the CDU to tune a COMM radio, NAVAID, ortranspond eryou push..",
+    "answer": "the TUN button",
+    "type": "multiple_choice",
+    "choices": [
+      "the TUN button",
+      "the IDX button",
+      "the LEGS button",
+      "you cannot use the CDU to tune those items"
+    ],
+    "explanation": "Correct answer: the TUN button. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.29.",
+    "orderIndex": 84,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.29"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-085",
+    "deckId": "systems-practice-test",
+    "question": "The weather radar will detect weather out to 300 nm but when WX+T is selected, the range is active out to nm and the highest precipitation and turbulence show as a color..",
+    "answer": "50; magenta",
+    "type": "multiple_choice",
+    "choices": [
+      "50; magenta",
+      "50; green",
+      "300; green",
+      "300; magento"
+    ],
+    "explanation": "Correct answer: 50; magenta. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.29.",
+    "orderIndex": 85,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.29"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-086",
+    "deckId": "systems-practice-test",
+    "question": "The maximum allowable ramp weight is and the maximum landing weight is..",
+    "answer": "9710 lb; 9168 lb",
+    "type": "multiple_choice",
+    "choices": [
+      "9710 lb; 9168 lb",
+      "9168 lb; 8400 lb",
+      "9650 lb; 9168 lb",
+      "9710 lb; 9650 lb"
+    ],
+    "explanation": "Correct answer: 9710 lb; 9168 lb. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.29.",
+    "orderIndex": 86,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.29"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-087",
+    "deckId": "systems-practice-test",
+    "question": "The yaw damper..",
+    "answer": "A and C",
+    "type": "multiple_choice",
+    "choices": [
+      "A and C",
+      "is always engaged if the autopilot is engoged",
+      "is automatically engaged above 18,000 f",
+      "con be used by itself"
+    ],
+    "explanation": "Correct answer: A and C. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.30.",
+    "orderIndex": 87,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.30"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-088",
+    "deckId": "systems-practice-test",
+    "question": "The maximum torque allowed for takeoff is..",
+    "answer": "1315 ft-lb and can be used unless limited by density altitude or temperature",
+    "type": "multiple_choice",
+    "choices": [
+      "1315 ft-lb and can be used unless limited by density altitude or temperature",
+      "limited by the torque limiter",
+      "1520 ft-lb and can be used on a low altitude, cold day takeoff",
+      "is limited by the dual oil interface"
+    ],
+    "explanation": "Correct answer: 1315 ft-lb and can be used unless limited by density altitude or temperature. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.30.",
+    "orderIndex": 88,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.30"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-089",
+    "deckId": "systems-practice-test",
+    "question": "You have landed at your cross-country overight stop and hail is forecast You ask the base operator to hangar your aircraft. He asks how high, wide and long the plane is You say..",
+    "answer": "about 14.3 ft high, 50.3 ft wide, and 35.5 ft long",
+    "type": "multiple_choice",
+    "choices": [
+      "about 14.3 ft high, 50.3 ft wide, and 35.5 ft long",
+      "about 13.4 ft high, 50.3 ft wide, and 35.5 ft long",
+      "about 14.3 ft high, 35.5 ft wide, and 55 ft long",
+      "about 15.5 ft high, 53.5 ft wide, and 37 ft long"
+    ],
+    "explanation": "Correct answer: about 14.3 ft high, 50.3 ft wide, and 35.5 ft long. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.30.",
+    "orderIndex": 89,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.30"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-090",
+    "deckId": "systems-practice-test",
+    "question": "The maxımum cross-wind component for landing is kts, unless the flaps are full down, in which case it KtS..",
+    "answer": "20;20",
+    "type": "multiple_choice",
+    "choices": [
+      "20;20",
+      "15; 20",
+      "20; 10",
+      "20; 15"
+    ],
+    "explanation": "Correct answer: 20;20. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.31.",
+    "orderIndex": 90,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.31"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-091",
+    "deckId": "systems-practice-test",
+    "question": "The V/UHF radio can be used for transmitting by the..",
+    "answer": "pilot and copilot",
+    "type": "multiple_choice",
+    "choices": [
+      "pilot and copilot",
+      "pilot, copilot, and observer",
+      "pilot and observer",
+      "copilot and observer"
+    ],
+    "explanation": "Correct answer: pilot and copilot. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.31.",
+    "orderIndex": 91,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.31"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-092",
+    "deckId": "systems-practice-test",
+    "question": "The T-44CC aircraft ELT must be tumed ON as part of preflight..",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.31.",
+    "orderIndex": 92,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.31"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-093",
+    "deckId": "systems-practice-test",
+    "question": "The pilot's and co-pilot's shoulder hamesses..",
+    "answer": "will lock with a 2 to 3 G deceleration",
+    "type": "multiple_choice",
+    "choices": [
+      "will lock with a 2 to 3 G deceleration",
+      "will lock if 2 to 3 radial G's are pulled",
+      "will lock with a 2 to 3 lateral G's are pulled",
+      "can be manually locked by using the manual lock handle"
+    ],
+    "explanation": "Correct answer: will lock with a 2 to 3 G deceleration. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.31.",
+    "orderIndex": 93,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.31"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-094",
+    "deckId": "systems-practice-test",
+    "question": "You and the co-pilot have acted quickly to reduce electrical loads following a dual generator failure The battery ammeter is showing a 40 amp discharge. The main battery should last about _ and the auxiliary..",
+    "answer": "I one hour; 30 minutes",
+    "type": "multiple_choice",
+    "choices": [
+      "I one hour; 30 minutes",
+      "battery should last for if needed",
+      "½ hour ; 30 minutes",
+      "½ hour; 2.5 hours"
+    ],
+    "explanation": "Correct answer: I one hour; 30 minutes. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.32.",
+    "orderIndex": 94,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.32"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-095",
+    "deckId": "systems-practice-test",
+    "question": "During pre-flight inspection, you notice the main battery voltage is 19 volts. Your best course of action is to..",
+    "answer": "call for an APU to charge the battery",
+    "type": "multiple_choice",
+    "choices": [
+      "call for an APU to charge the battery",
+      "stort the right engine first using the battery",
+      "call for an APU to start the left engine",
+      "call for an APU to start the right engine"
+    ],
+    "explanation": "Correct answer: call for an APU to charge the battery. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.32.",
+    "orderIndex": 95,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.32"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-096",
+    "deckId": "systems-practice-test",
+    "question": "The right generator is failing intemally and the output voltage is dropping. The unit that senses this and disconnects the generator from the bus at a certain under-voltage is called the _..",
+    "answer": "right main; generator contral box (panel)",
+    "type": "multiple_choice",
+    "choices": [
+      "right main; generator contral box (panel)",
+      "battery; generator control box (panel)",
+      "right main; DC-to-DC converter",
+      "left main; paralleling circuit"
+    ],
+    "explanation": "Correct answer: right main; generator contral box (panel). Sources: Systems Practice Test (150 Questions) - Answers.pdf p.32.",
+    "orderIndex": 96,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.32"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-097",
+    "deckId": "systems-practice-test",
+    "question": "If the right current limiter fails in flight, the aircrew would notice..",
+    "answer": "possibly nothing, possibly a load-meter split greater than 0.1 to 0.2 load",
+    "type": "multiple_choice",
+    "choices": [
+      "possibly nothing, possibly a load-meter split greater than 0.1 to 0.2 load",
+      "the battery to show a discharge",
+      "a failure of the co-pilot's PFD",
+      "the right fuel quantity gauge go to zero"
+    ],
+    "explanation": "Correct answer: possibly nothing, possibly a load-meter split greater than 0.1 to 0.2 load. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.33.",
+    "orderIndex": 97,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.33"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-098",
+    "deckId": "systems-practice-test",
+    "question": "The DC-to-DC converters ensurea constant28DCto the during periods of high DC demand..",
+    "answer": "PFD and AHRS",
+    "type": "multiple_choice",
+    "choices": [
+      "PFD and AHRS",
+      "such as an airbome engine start",
+      "PFD and RTU",
+      "AHRS and ADC"
+    ],
+    "explanation": "Correct answer: PFD and AHRS. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.33.",
+    "orderIndex": 98,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.33"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-099",
+    "deckId": "systems-practice-test",
+    "question": "Ifthe engine compressor progressive bleed valve fails to close completely..",
+    "answer": "both C and D are possible",
+    "type": "multiple_choice",
+    "choices": [
+      "both C and D are possible",
+      "a compressor stall could occur at high rpm",
+      "a compressor stall could occur at low гpm",
+      "you may not be able to obtain takeoff power"
+    ],
+    "explanation": "Correct answer: both C and D are possible. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.34.",
+    "orderIndex": 99,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.34"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-100",
+    "deckId": "systems-practice-test",
+    "question": "The engine operating condition labeled MAX. CONTINUOUS is used for..",
+    "answer": "emergency use at the discretion of the pilot",
+    "type": "multiple_choice",
+    "choices": [
+      "emergency use at the discretion of the pilot",
+      "long range cruising",
+      "normal cruising after the climb is completed",
+      "exlending TBO [time between overhauls)"
+    ],
+    "explanation": "Correct answer: emergency use at the discretion of the pilot. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.34.",
+    "orderIndex": 100,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.34"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-101",
+    "deckId": "systems-practice-test",
+    "question": "Engine oil _ and the oil tank contains of oil..",
+    "answer": "perates the prop pitch change mechanism and torquemeter system; 9 quarts",
+    "type": "multiple_choice",
+    "choices": [
+      "perates the prop pitch change mechanism and torquemeter system; 9 quarts",
+      "cools and lubricates the engine; 9 gallons",
+      "cools and lubricates the engine; 14 quarts",
+      "perates the prop pitch change mechanism and torquemeter system; 14 quarts"
+    ],
+    "explanation": "Correct answer: perates the prop pitch change mechanism and torquemeter system; 9 quarts. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.34.",
+    "orderIndex": 101,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.34"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-102",
+    "deckId": "systems-practice-test",
+    "question": "NATOPS start procedures state the maximum ITT on start to be but you will put the condition lever to..",
+    "answer": "1090 deg C; 925 deg C",
+    "type": "multiple_choice",
+    "choices": [
+      "1090 deg C; 925 deg C",
+      "FUEL CUTOFF if the ITT appears likely to exceed",
+      "790 deg C; 1090 deg C",
+      "925 deg C for 2 seconds; 790 deg C"
+    ],
+    "explanation": "Correct answer: 1090 deg C; 925 deg C. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.35.",
+    "orderIndex": 102,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.35"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-103",
+    "deckId": "systems-practice-test",
+    "question": "The propeller blades are driven to higher pitch angles by the action of ,such as when you..",
+    "answer": "return springs and counter weights; select 1900 rpm after takeoff",
+    "type": "multiple_choice",
+    "choices": [
+      "return springs and counter weights; select 1900 rpm after takeoff",
+      "il pressure; select high rpm with the prop levers just before landing",
+      "il pressure; select 1900 rpm at about 300 feet after tokeoff",
+      "return springs and counter weights; select high rpm just before landing"
+    ],
+    "explanation": "Correct answer: return springs and counter weights; select 1900 rpm after takeoff. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.35.",
+    "orderIndex": 103,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.35"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-104",
+    "deckId": "systems-practice-test",
+    "question": "The PROP GOVERNOR TEST switch enables testing of the..",
+    "answer": "verspeed governor",
+    "type": "multiple_choice",
+    "choices": [
+      "verspeed governor",
+      "torque and ITT",
+      "fuel topping governor",
+      "primary governor"
+    ],
+    "explanation": "Correct answer: verspeed governor. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.36.",
+    "orderIndex": 104,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.36"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-105",
+    "deckId": "systems-practice-test",
+    "question": "raise the gear you accidentally knocked the left power lever to idle and the left torque went to 100 ft-lbs. This will..",
+    "answer": "extinguishing of both AUTOFEATHER ARMED lights but no prop feathering",
+    "type": "multiple_choice",
+    "choices": [
+      "extinguishing of both AUTOFEATHER ARMED lights but no prop feathering",
+      "result in",
+      "extinguishing of the LH AUTOFEATHER ARMED light and feathering of the right prop",
+      "extinguishing of both AUTOFEATHER ARMED lights and feathering of the right prop"
+    ],
+    "explanation": "Correct answer: extinguishing of both AUTOFEATHER ARMED lights but no prop feathering. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.36.",
+    "orderIndex": 105,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.36"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-106",
+    "deckId": "systems-practice-test",
+    "question": "The yellow PROP REV NOT READY light will illuminate if _..",
+    "answer": "the gear handle is down and the prop levers are not full forward",
+    "type": "multiple_choice",
+    "choices": [
+      "the gear handle is down and the prop levers are not full forward",
+      "the gear handle is up and condition levers are not at high idle",
+      "the gear handle is down and the power levers are aft of the idle position",
+      "the gear hendle is up and the prop levers are not full forward"
+    ],
+    "explanation": "Correct answer: the gear handle is down and the prop levers are not full forward. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.36.",
+    "orderIndex": 106,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.36"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-107",
+    "deckId": "systems-practice-test",
+    "question": "While performing a tum pattem in the Seagull area the yellow FUEL CROSSFEED light illuminates and the fault..",
+    "answer": "ailure of a boost pump; close the crossfeed valve to identify the foiled pump",
+    "type": "multiple_choice",
+    "choices": [
+      "ailure of a boost pump; close the crossfeed valve to identify the foiled pump",
+      "waring light is flashing. This indicates",
+      "failure of the crossfeed valve",
+      "failure of a boost pump and an engine is in suction lift mode"
+    ],
+    "explanation": "Correct answer: ailure of a boost pump; close the crossfeed valve to identify the foiled pump. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.37.",
+    "orderIndex": 107,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.37"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-108",
+    "deckId": "systems-practice-test",
+    "question": "If the right boost pump circuit breaker pops (trips) in flight, you will notice..",
+    "answer": "perhaps an audible pop but no annunciator lights",
+    "type": "multiple_choice",
+    "choices": [
+      "perhaps an audible pop but no annunciator lights",
+      "a flashing fault warning light",
+      "a FUEL CROSSFEED light",
+      "RH FUEL PRESSURE light illuminating momentarily"
+    ],
+    "explanation": "Correct answer: perhaps an audible pop but no annunciator lights. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.37.",
+    "orderIndex": 108,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.37"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-109",
+    "deckId": "systems-practice-test",
+    "question": "nacelle left side, 600 total200 nacelle right side. No annunciator lights are illuminated and all fuel switches and..",
+    "answer": "the right nacelle low level (42 gallon) float switch has failed but transfer override should regain transfer",
+    "type": "multiple_choice",
+    "choices": [
+      "the right nacelle low level (42 gallon) float switch has failed but transfer override should regain transfer",
+      "circuit breakers are in their normal positions. This could mean ]",
+      "nothing, this could be normal",
+      "the right transfer pump has failed"
+    ],
+    "explanation": "Correct answer: the right nacelle low level (42 gallon) float switch has failed but transfer override should regain transfer. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.37.",
+    "orderIndex": 109,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.37"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-110",
+    "deckId": "systems-practice-test",
+    "question": "On a cross country, the left boost pump failed. After referring to the appropriate checklist, you decide to use..",
+    "answer": "above 13K",
+    "type": "multiple_choice",
+    "choices": [
+      "above 13K",
+      "suction lift for the left engine. You have",
+      "access to all the fuel; you have to log the time and could lose power and eventually flame out in a rapid climb",
+      "to rely on gravity feed which will kick in when the nacelle tank falls below 3/8 full"
+    ],
+    "explanation": "Correct answer: above 13K. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.38.",
+    "orderIndex": 110,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.38"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-111",
+    "deckId": "systems-practice-test",
+    "question": "When trimming the elevator electrically, operator must pull down on the dual-element thumb switch to trim up and push up the switch to trim down. This is because the elevator trim tab is an anti-servo tab and operates..",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.38.",
+    "orderIndex": 111,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.38"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-112",
+    "deckId": "systems-practice-test",
+    "question": "The flight guidance system can be coupled to either the pilot's or copilot's Flight Guidance Computer (FGC)..",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.38.",
+    "orderIndex": 112,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.38"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-113",
+    "deckId": "systems-practice-test",
+    "question": "In order for the landing gear to operate electrically..",
+    "answer": "the right squat switch/safety switch must be opened (weight off the wheels)",
+    "type": "multiple_choice",
+    "choices": [
+      "the right squat switch/safety switch must be opened (weight off the wheels)",
+      "the left squat switch/safety switch must be opened (weight off the wheels)",
+      "the left squat switch/safety switch must be closed (weight on the wheels)",
+      "the right squat switch/safety switch must be closed (weight on the wheels)"
+    ],
+    "explanation": "Correct answer: the right squat switch/safety switch must be opened (weight off the wheels). Sources: Systems Practice Test (150 Questions) - Answers.pdf p.38.",
+    "orderIndex": 113,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.38"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-114",
+    "deckId": "systems-practice-test",
+    "question": "The flight hour meter is automatically activated when airbome via the..",
+    "answer": "right squat switch",
+    "type": "multiple_choice",
+    "choices": [
+      "right squat switch",
+      "right current limiter",
+      "left squat switch",
+      "left uplock switch"
+    ],
+    "explanation": "Correct answer: right squat switch. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.39.",
+    "orderIndex": 114,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.39"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-115",
+    "deckId": "systems-practice-test",
+    "question": "The parking brake..",
+    "answer": "can only be set with the left seat brake pedals",
+    "type": "multiple_choice",
+    "choices": [
+      "can only be set with the left seat brake pedals",
+      "con only be set with the right seat broke pedals",
+      "con be set with either right or left seat brake pedals",
+      "incorperales o compulerizd anti-lock system for wat runwoys"
+    ],
+    "explanation": "Correct answer: can only be set with the left seat brake pedals. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.39.",
+    "orderIndex": 115,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.39"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-116",
+    "deckId": "systems-practice-test",
+    "question": "You were using considerable left nosewheel steering/rudder to counter a crosswind on takeoff roll. As you rotate..",
+    "answer": "the nosewheel will be automatically centered and nosewheel steering disengaged",
+    "type": "multiple_choice",
+    "choices": [
+      "the nosewheel will be automatically centered and nosewheel steering disengaged",
+      "and become airbome and raise the gear,",
+      "you must release the electric NWS switch so the nosewheel will center",
+      "you must step on the brakes to stop wheel rotation in the wheel wells"
+    ],
+    "explanation": "Correct answer: the nosewheel will be automatically centered and nosewheel steering disengaged. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.39.",
+    "orderIndex": 116,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.39"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-117",
+    "deckId": "systems-practice-test",
+    "question": "The landing gear WARN HORN SILENCE button will work _..",
+    "answer": "if the flops are up",
+    "type": "multiple_choice",
+    "choices": [
+      "if the flops are up",
+      "if the flaps are up or at the approach position",
+      "if the power levers are below the 79% position in any flap position",
+      "if the flaps are down and the power levers are above the 79% position"
+    ],
+    "explanation": "Correct answer: if the flops are up. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.40.",
+    "orderIndex": 117,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.40"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-118",
+    "deckId": "systems-practice-test",
+    "question": "With the CABIN TEMP MODE switch in MAN COOL position rotating the CABIN TEMP switch to the full decrease..",
+    "answer": "have no effect on the heat exchanger bypass valve position",
+    "type": "multiple_choice",
+    "choices": [
+      "have no effect on the heat exchanger bypass valve position",
+      "position will",
+      "ensure maximum cooling of the cabin",
+      "reset the MANUAL TEMP control to full decrease"
+    ],
+    "explanation": "Correct answer: have no effect on the heat exchanger bypass valve position. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.40.",
+    "orderIndex": 118,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.40"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-119",
+    "deckId": "systems-practice-test",
+    "question": "Putting the CABIN PRESS DUMP TEST switch to the DUMP position could be done and would..",
+    "answer": "for smoke and fume elimination; open the safety valve and ram air door to allow air to flow through the cabin",
+    "type": "multiple_choice",
+    "choices": [
+      "for smoke and fume elimination; open the safety valve and ram air door to allow air to flow through the cabin",
+      "to reset the outflow valve and restore normal pressurization",
+      "to test the pressurization system before takeoff, close the safety valve",
+      "to troubleshoot an unsafe right main gear on down selection; help determine if the right main geor has"
+    ],
+    "explanation": "Correct answer: for smoke and fume elimination; open the safety valve and ram air door to allow air to flow through the cabin. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.40.",
+    "orderIndex": 119,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.40"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-120",
+    "deckId": "systems-practice-test",
+    "question": "Rain is forecast for your first cross-country refueling stop. Before takeoff you could..",
+    "answer": "test the windshield wipers if you asked the line crew to throw some water on the windshield first (perhaps",
+    "type": "multiple_choice",
+    "choices": [
+      "test the windshield wipers if you asked the line crew to throw some water on the windshield first (perhaps",
+      "test the wipers in the SLOW mode as long as the line crew has a fan on the windshield",
+      "before engine stort,",
+      "go ahead and test the windshield wipers even though it is not raining here"
+    ],
+    "explanation": "Correct answer: test the windshield wipers if you asked the line crew to throw some water on the windshield first (perhaps. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.41.",
+    "orderIndex": 120,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.41"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-121",
+    "deckId": "systems-practice-test",
+    "question": "The pneumatic system provides suction (vacuum) which can be used to..",
+    "answer": "A and C",
+    "type": "multiple_choice",
+    "choices": [
+      "A and C",
+      "deflate the wing leading edge boots",
+      "deflate the cabin door seal",
+      "operate the rate gyro for the tum needle"
+    ],
+    "explanation": "Correct answer: A and C. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.41.",
+    "orderIndex": 121,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.41"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-122",
+    "deckId": "systems-practice-test",
+    "question": "A small green circle on the HSl shows..",
+    "answer": "the aircraft's drift angle",
+    "type": "multiple_choice",
+    "choices": [
+      "the aircraft's drift angle",
+      "½ BANK has been selected on the FGP",
+      "compass errors (comparator) if it turns red",
+      "the deviation from course (set on the CDI)"
+    ],
+    "explanation": "Correct answer: the aircraft's drift angle. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.41.",
+    "orderIndex": 122,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.41"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-123",
+    "deckId": "systems-practice-test",
+    "question": "Setting the AHRS NORM switch to the number 2 position on the reversionary panel would be done if..",
+    "answer": "the left side heading and attitude information becomes unusable",
+    "type": "multiple_choice",
+    "choices": [
+      "the left side heading and attitude information becomes unusable",
+      "the left side altitude and airspeed information becomes unusable",
+      "the right side altitude and airspeed information becomes unusable",
+      "the right side heading and attitude information becomes unusable"
+    ],
+    "explanation": "Correct answer: the left side heading and attitude information becomes unusable. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.42.",
+    "orderIndex": 123,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.42"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-124",
+    "deckId": "systems-practice-test",
+    "question": "The ALTERNATE position of the pilot emergency static air source switch provides..",
+    "answer": "static air pressure information to ADC1 and the ESIS ADC",
+    "type": "multiple_choice",
+    "choices": [
+      "static air pressure information to ADC1 and the ESIS ADC",
+      "static air pressure information to ADC1 and ADC2",
+      "static air pressure information to the ADCs selected on the reversionary ponel",
+      "pitot and static air pressure information to ADC1 only"
+    ],
+    "explanation": "Correct answer: static air pressure information to ADC1 and the ESIS ADC. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.42.",
+    "orderIndex": 124,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.42"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-125",
+    "deckId": "systems-practice-test",
+    "question": "To set or check the \"V speeds\" (V1, V2, Vref, VT, VR) for display on the airspeed scale, you would first press the..",
+    "answer": "REFS button on the DCP",
+    "type": "multiple_choice",
+    "choices": [
+      "REFS button on the DCP",
+      "FORMAT LSK (line select key on the PFD)",
+      "NAV/BRG button on the DCP",
+      "SPEED knob on the FGP (can be done by either pilot)"
+    ],
+    "explanation": "Correct answer: REFS button on the DCP. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.42.",
+    "orderIndex": 125,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.42"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-126",
+    "deckId": "systems-practice-test",
+    "question": "Airbomne with the weather radar in WX mode the range is . - Switching to the WX+T mode will provide a range of This can be displayed on the HSI if it is in the mode..",
+    "answer": "Weather",
+    "type": "multiple_choice",
+    "choices": [
+      "Weather",
+      "50 nm; 300 nm; 120 arc",
+      "50 nm; 300 nm; 360",
+      "300 nm; 50 nm; 120 arc"
+    ],
+    "explanation": "Correct answer: Weather. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.43.",
+    "orderIndex": 126,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.43"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-127",
+    "deckId": "systems-practice-test",
+    "question": "The ADF system is contained within the and to navigate using the ADF you would use the..",
+    "answer": "NAV-1 receiver; single needle",
+    "type": "multiple_choice",
+    "choices": [
+      "NAV-1 receiver; single needle",
+      "NAV-2 receiver; single needle",
+      "NAV.1 receiver; single needle and CDI",
+      "NAV-2 receiver; double needle"
+    ],
+    "explanation": "Correct answer: NAV-1 receiver; single needle. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.43.",
+    "orderIndex": 127,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.43"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-128",
+    "deckId": "systems-practice-test",
+    "question": "The yaw damper (YD)_ and uses the to keep the..",
+    "answer": "can be engoged separately from the AP; rudder servo; yaw rate zero",
+    "type": "multiple_choice",
+    "choices": [
+      "can be engoged separately from the AP; rudder servo; yaw rate zero",
+      "cannot be engaged separately from the AP, rudder servo; yaw rate zero",
+      "can be engoged separately from the AP; aileron servo; CDI centered in NAV mode",
+      "cannot be engaged separately from the AP; cileron servo; aircraft on the heading bug"
+    ],
+    "explanation": "Correct answer: can be engoged separately from the AP; rudder servo; yaw rate zero. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.43.",
+    "orderIndex": 128,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.43"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-129",
+    "deckId": "systems-practice-test",
+    "question": "In flight the electric elevator trim activates in the nose up direction and it is not your instructor doing it. A good..",
+    "answer": "reaker betore releasing the butfor",
+    "type": "multiple_choice",
+    "choices": [
+      "reaker betore releasing the butfor",
+      "push the red AP/YD discornect button to the first detent, controi the otfitude while asking your instructer to course of action would be to",
+      "push and hold the red AP/YD disconnect button to the bottom (second) detent and pull the PITCH TRIM circui pull the MASTER POWER circuit breaker",
+      "grab the manual elevator trim wheel and stop it from turning any more then retrim"
+    ],
+    "explanation": "Correct answer: reaker betore releasing the butfor. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.44.",
+    "orderIndex": 129,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.44"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-130",
+    "deckId": "systems-practice-test",
+    "question": "Before flight, manual position updates to the FMS can be made on the page on the CDU..",
+    "answer": "POS INIT",
+    "type": "multiple_choice",
+    "choices": [
+      "POS INIT",
+      "PERF",
+      "FPLN",
+      "DEP ARR"
+    ],
+    "explanation": "Correct answer: POS INIT. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.44.",
+    "orderIndex": 130,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.44"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-131",
+    "deckId": "systems-practice-test",
+    "question": "When either go-around switch is pressed..",
+    "answer": "A and C",
+    "type": "multiple_choice",
+    "choices": [
+      "A and C",
+      "the autopilot disconnects",
+      "the flight director command bars pitch to the current aircraft attitude",
+      "the flight director command bars pitch to 7 degrees nose up"
+    ],
+    "explanation": "Correct answer: A and C. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.45.",
+    "orderIndex": 131,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.45"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-prac-132",
+    "deckId": "systems-practice-test",
+    "question": "The T-44CC flight management system (FMS) uses to compute present position...",
+    "answer": "blended inputs from both VORs, DME, and GPS",
+    "type": "multiple_choice",
+    "choices": [
+      "blended inputs from both VORs, DME, and GPS",
+      "GPS only",
+      "FPLN and RAIM information",
+      "inertial navigation sensors and multiple DME interrogation"
+    ],
+    "explanation": "Correct answer: blended inputs from both VORs, DME, and GPS. Sources: Systems Practice Test (150 Questions) - Answers.pdf p.45.",
+    "orderIndex": 132,
+    "sources": [
+      "Systems Practice Test (150 Questions) - Answers.pdf p.45"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Scanned practice test; selected answer detected from blue dot",
+    "generatedDistractors": false
+  }
+]

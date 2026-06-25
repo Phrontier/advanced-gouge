@@ -1,0 +1,572 @@
+{
+  "source_counts": {
+    "primary_raw": 196,
+    "primary_after_recovery": 256,
+    "cai": 239,
+    "review": 84,
+    "practice": 135
+  },
+  "card_counts": {
+    "systems-review": 181,
+    "systems-cai-questions": 238,
+    "systems-practice-test": 132,
+    "systems-review-questions": 80
+  },
+  "primary_raw_candidate_count": 196,
+  "primary_after_recovery_candidate_count": 256,
+  "primary_recovered_count": 60,
+  "primary_recovered_items": [
+    {
+      "sourceQuestion": "T-44C Length, height, wingspan.",
+      "sourceAnswer": "35ft 6in, 14ft 2.6in, 50ft 2.9 in",
+      "page": 1,
+      "recoveredQuestion": "What is the T-44C length?",
+      "recoveredAnswer": "35ft 6in",
+      "reason": "split dimensions into atomic cards"
+    },
+    {
+      "sourceQuestion": "T-44C Length, height, wingspan.",
+      "sourceAnswer": "35ft 6in, 14ft 2.6in, 50ft 2.9 in",
+      "page": 1,
+      "recoveredQuestion": "What is the T-44C height?",
+      "recoveredAnswer": "14ft 2.6in",
+      "reason": "split dimensions into atomic cards"
+    },
+    {
+      "sourceQuestion": "T-44C Length, height, wingspan.",
+      "sourceAnswer": "35ft 6in, 14ft 2.6in, 50ft 2.9 in",
+      "page": 1,
+      "recoveredQuestion": "What is the T-44C wingspan?",
+      "recoveredAnswer": "50ft 2.9 in",
+      "reason": "split dimensions into atomic cards"
+    },
+    {
+      "sourceQuestion": "All landings must be________ with a maximum sink rate of_______",
+      "sourceAnswer": "flared, 600fpm",
+      "page": 1,
+      "recoveredQuestion": "What type of landings are required in the T-44C?",
+      "recoveredAnswer": "flared",
+      "reason": "split landing limit into atomic cards"
+    },
+    {
+      "sourceQuestion": "All landings must be________ with a maximum sink rate of_______",
+      "sourceAnswer": "flared, 600fpm",
+      "page": 1,
+      "recoveredQuestion": "What is the maximum T-44C sink rate at touchdown?",
+      "recoveredAnswer": "600fpm",
+      "reason": "split landing limit into atomic cards"
+    },
+    {
+      "sourceQuestion": "maintain the Vyse speed of______ The maximum ramp weight is_____ takeoff weight is _____ and the maximum landing weight",
+      "sourceAnswer": "9710lbs, 9650lbs, 9168lbs",
+      "page": 1,
+      "recoveredQuestion": "What is the maximum ramp weight of the T-44C?",
+      "recoveredAnswer": "9710lbs",
+      "reason": "split aircraft weights into atomic cards"
+    },
+    {
+      "sourceQuestion": "maintain the Vyse speed of______ The maximum ramp weight is_____ takeoff weight is _____ and the maximum landing weight",
+      "sourceAnswer": "9710lbs, 9650lbs, 9168lbs",
+      "page": 1,
+      "recoveredQuestion": "What is the maximum takeoff weight of the T-44C?",
+      "recoveredAnswer": "9650lbs",
+      "reason": "split aircraft weights into atomic cards"
+    },
+    {
+      "sourceQuestion": "maintain the Vyse speed of______ The maximum ramp weight is_____ takeoff weight is _____ and the maximum landing weight",
+      "sourceAnswer": "9710lbs, 9650lbs, 9168lbs",
+      "page": 1,
+      "recoveredQuestion": "What is the maximum landing weight of the T-44C?",
+      "recoveredAnswer": "9168lbs",
+      "reason": "split aircraft weights into atomic cards"
+    },
+    {
+      "sourceQuestion": "is____ Vmo is ____ KIAS below _____ft MSL. It decreases ____ KIAS for every 1000ft above that",
+      "sourceAnswer": "227KIAS, 15,500ft, 4KIAS",
+      "page": 1,
+      "recoveredQuestion": "What is T-44C Vmo below 15,500 ft MSL?",
+      "recoveredAnswer": "227KIAS",
+      "reason": "split Vmo statement into atomic cards"
+    },
+    {
+      "sourceQuestion": "is____ Vmo is ____ KIAS below _____ft MSL. It decreases ____ KIAS for every 1000ft above that",
+      "sourceAnswer": "227KIAS, 15,500ft, 4KIAS",
+      "page": 1,
+      "recoveredQuestion": "Above what altitude does T-44C Vmo begin decreasing?",
+      "recoveredAnswer": "15,500ft",
+      "reason": "split Vmo statement into atomic cards"
+    },
+    {
+      "sourceQuestion": "is____ Vmo is ____ KIAS below _____ft MSL. It decreases ____ KIAS for every 1000ft above that",
+      "sourceAnswer": "227KIAS, 15,500ft, 4KIAS",
+      "page": 1,
+      "recoveredQuestion": "How much does T-44C Vmo decrease per 1,000 ft above 15,500 ft MSL?",
+      "recoveredAnswer": "4KIAS",
+      "reason": "split Vmo statement into atomic cards"
+    },
+    {
+      "sourceQuestion": "cycles You may not be.",
+      "sourceAnswer": "able to obtain takeoff power",
+      "page": 1,
+      "recoveredQuestion": "If the compressor progressive bleed valve fails to close completely, what may happen during takeoff?",
+      "recoveredAnswer": "You may not be able to obtain takeoff power",
+      "reason": "recover compressor bleed-valve symptom"
+    },
+    {
+      "sourceQuestion": "You may have.",
+      "sourceAnswer": "to advance the power lever further forward that normal for cruise power",
+      "page": 1,
+      "recoveredQuestion": "If the compressor progressive bleed valve fails to close completely, what may be required for cruise power?",
+      "recoveredAnswer": "Advance the power lever farther forward than normal",
+      "reason": "recover compressor bleed-valve cruise symptom"
+    },
+    {
+      "sourceQuestion": "NATOPS start procedures state the maximum ITT on start is _____ but you will have to move",
+      "sourceAnswer": "1090 C, 925 C",
+      "page": 1,
+      "recoveredQuestion": "What is the maximum ITT allowed on start?",
+      "recoveredAnswer": "1090 C",
+      "reason": "split NATOPS start ITT limits into atomic cards"
+    },
+    {
+      "sourceQuestion": "NATOPS start procedures state the maximum ITT on start is _____ but you will have to move",
+      "sourceAnswer": "1090 C, 925 C",
+      "page": 1,
+      "recoveredQuestion": "During start, when should the condition lever be moved to FUEL CUTOFF for rising ITT?",
+      "recoveredAnswer": "925 C",
+      "reason": "split NATOPS start ITT limits into atomic cards"
+    },
+    {
+      "sourceQuestion": "the condition lever to FUEL CUTOFF if the ITT appears likely to exceed_____ Compressor stalls at low N1 speeds are prevented by the_____",
+      "sourceAnswer": "A. Compressor progressive bleed valve",
+      "page": 1,
+      "recoveredQuestion": "What prevents compressor stalls at low N1 speeds?",
+      "recoveredAnswer": "Compressor progressive bleed valve",
+      "reason": "recover compressor bleed-valve fact from wrapped item"
+    },
+    {
+      "sourceQuestion": "The maximum torque allowed for takeoff, on a standard day at sea level is _____",
+      "sourceAnswer": "1315 ft-lbs at 2200RPM",
+      "page": 1,
+      "recoveredQuestion": "What is the maximum takeoff torque at 2200 RPM on a standard day at sea level?",
+      "recoveredAnswer": "1315 ft-lbs",
+      "reason": "recover takeoff torque limit"
+    },
+    {
+      "sourceQuestion": "The maximum torque allowed for takeoff, on a standard day at sea level is _____",
+      "sourceAnswer": "1315 ft-lbs at 2200RPM",
+      "page": 1,
+      "recoveredQuestion": "What is the maximum takeoff torque at 1900 RPM on a standard day at sea level?",
+      "recoveredAnswer": "1520 ft-lbs",
+      "reason": "recover takeoff torque limit"
+    },
+    {
+      "sourceQuestion": "measured by the oil dipstick.",
+      "sourceAnswer": "14 Quarts, 5 Quarts measurable",
+      "page": 1,
+      "recoveredQuestion": "What is each engine oil system's total capacity?",
+      "recoveredAnswer": "14 Quarts",
+      "reason": "split oil quantity statement into atomic cards"
+    },
+    {
+      "sourceQuestion": "measured by the oil dipstick.",
+      "sourceAnswer": "14 Quarts, 5 Quarts measurable",
+      "page": 1,
+      "recoveredQuestion": "How much oil in the tank is measurable by the dipstick?",
+      "recoveredAnswer": "5 Quarts",
+      "reason": "split oil quantity statement into atomic cards"
+    },
+    {
+      "sourceQuestion": "Power lever movement in the flight (alpha) range controls _____. Power lever movement in",
+      "sourceAnswer": "N1, prop pitch (blade angle)",
+      "page": 2,
+      "recoveredQuestion": "What does power lever movement in the flight (alpha) range control?",
+      "recoveredAnswer": "N1",
+      "reason": "split alpha/beta power-lever statement"
+    },
+    {
+      "sourceQuestion": "Power lever movement in the flight (alpha) range controls _____. Power lever movement in",
+      "sourceAnswer": "N1, prop pitch (blade angle)",
+      "page": 2,
+      "recoveredQuestion": "What does power lever movement in the beta range control?",
+      "recoveredAnswer": "prop pitch (blade angle)",
+      "reason": "split alpha/beta power-lever statement"
+    },
+    {
+      "sourceQuestion": "the beta range controls _____. In El Paso, TX (field elevation 3962ft) on a hot summer day (110 deg F, 45 deg C) on your cross-country, you will probably _______ as you advance the power levers for takeoff.",
+      "sourceAnswer": "A. reach the ITT limit of 790 C before the torque limit",
+      "page": 2,
+      "recoveredQuestion": "On a very hot day at El Paso, what limit will you probably reach first on takeoff?",
+      "recoveredAnswer": "the ITT limit of 790 C before the torque limit",
+      "reason": "recover hot-and-high power-limit scenario"
+    },
+    {
+      "sourceQuestion": "prop pitch from _____ degrees and will also _____",
+      "sourceAnswer": "Increase N1 RPM",
+      "page": 3,
+      "recoveredQuestion": "From the beginning of reverse range to full reverse, what blade-angle range is controlled?",
+      "recoveredAnswer": "5 to -11 degrees",
+      "reason": "split reverse-range propeller statement"
+    },
+    {
+      "sourceQuestion": "prop pitch from _____ degrees and will also _____",
+      "sourceAnswer": "Increase N1 RPM",
+      "page": 3,
+      "recoveredQuestion": "What happens to N1 as the power lever moves from the beginning of reverse range to full reverse?",
+      "recoveredAnswer": "Increase N1 RPM",
+      "reason": "split reverse-range propeller statement"
+    },
+    {
+      "sourceQuestion": "procedure in NATOPS will be successful in feathering the prop (True/False) While flying you observe the left propeller RPM increase to 2200RPM and the left prop lever.",
+      "sourceAnswer": "Propeller Linkage Failure",
+      "page": 3,
+      "recoveredQuestion": "If propeller RPM increases to 2200 RPM and the prop lever cannot reduce it, what has failed?",
+      "recoveredAnswer": "Propeller Linkage Failure",
+      "reason": "recover propeller linkage failure scenario"
+    },
+    {
+      "sourceQuestion": "will not reduce the left propeller RPM. The problem must be a _____ You have the auto feather switch in the armed position and both green AUTOFEATHER ARMED lights are illuminated. Your instructor retards the right power lever to the idle position to simulate and engine failure. This will cause ______",
+      "sourceAnswer": "D. Deactivation of the autofeather system",
+      "page": 3,
+      "recoveredQuestion": "With autofeather armed, what happens if a power lever is retarded to idle to simulate an engine failure?",
+      "recoveredAnswer": "Deactivation of the autofeather system",
+      "reason": "recover autofeather simulated-failure scenario"
+    },
+    {
+      "sourceQuestion": "Reduction gearbox and/or engine power turbine damage will occur with propeller speeds in.",
+      "sourceAnswer": "2420 RPM",
+      "page": 3,
+      "recoveredQuestion": "Above what propeller speed can reduction gearbox and/or engine power turbine damage occur?",
+      "recoveredAnswer": "2420 RPM",
+      "reason": "recover propeller overspeed damage limit"
+    },
+    {
+      "sourceQuestion": "excess of _____ RPM The prop blades are driven to lower blade angles by the action of _____",
+      "sourceAnswer": "Oil Pressure",
+      "page": 3,
+      "recoveredQuestion": "What drives propeller blades toward lower blade angles?",
+      "recoveredAnswer": "Oil Pressure",
+      "reason": "recover propeller low-pitch force"
+    },
+    {
+      "sourceQuestion": "the left torque drops to 200 ft-lbs. This will result in _____ The PROP GOVERNOR TEST switch enables testing of the _____",
+      "sourceAnswer": "Overspeed Governor",
+      "page": 3,
+      "recoveredQuestion": "What does the PROP GOVERNOR TEST switch test?",
+      "recoveredAnswer": "Overspeed Governor",
+      "reason": "recover prop governor test item"
+    },
+    {
+      "sourceQuestion": "While performing a turn pattern in the Seagull area, the yellow FUEL CROSSFEED light illuminates and a fault warning light is flashing. This indicates a _____",
+      "sourceAnswer": "pump and the crossfeed valve can be closed to identify the failed boost",
+      "page": 4,
+      "recoveredQuestion": "What does a yellow FUEL CROSSFEED light with a flashing fault warning indicate?",
+      "recoveredAnswer": "A boost pump failure; the crossfeed valve can be closed to identify the failed pump",
+      "reason": "recover crossfeed fault scenario"
+    },
+    {
+      "sourceQuestion": "pump pump Two hours into your cross-country flight to Las Vegas you do a check of the fuel quantity and see 600lbs total/300lbs nacelle left side, 600lbs total/200lbs nacelle right side. No annunciator lights are illuminated and all fuel switches and circuit breakers are in there normal positions. This could mean_____",
+      "sourceAnswer": "low level (42 gallon) float switch has failed but transfer override should",
+      "page": 4,
+      "recoveredQuestion": "If one nacelle tank reads lower with no annunciators and switches normal, what may have failed?",
+      "recoveredAnswer": "the nacelle low-level float switch; transfer override should not be used",
+      "reason": "recover fuel-quantity float-switch scenario"
+    },
+    {
+      "sourceQuestion": "regain fuel transfer not be used The \"good news\" about using suction lift (as opposed to crossfeeding) in the event of a boost pump failure is _____, while the \"bad news\" is _____",
+      "sourceAnswer": "use of all of the fuel, I could lose power and eventually flame out that engine",
+      "page": 4,
+      "recoveredQuestion": "What is the good news and bad news of using suction lift instead of crossfeed after a boost pump failure?",
+      "recoveredAnswer": "all fuel remains usable, but the engine can lose power or flame out in a rapid climb above 13,000 ft",
+      "reason": "recover suction-lift tradeoff"
+    },
+    {
+      "sourceQuestion": "right green AUTOIGNITION ARMED lights would be illuminated To extend your range while single engine, crossfeeding requires the crossfeed valve open _______",
+      "sourceAnswer": "the feeding side boost pump on, receiving side boost pump off",
+      "page": 5,
+      "recoveredQuestion": "To extend range single-engine using crossfeed, how should the boost pumps be configured?",
+      "recoveredAnswer": "feeding side boost pump on, receiving side boost pump off",
+      "reason": "recover single-engine crossfeed setup"
+    },
+    {
+      "sourceQuestion": "to ____ hours before the engine driven fuel pump must be overhauled During flight, the right transfer pump circuit breaker pops and cannot be reset. Select the correct statement",
+      "sourceAnswer": "pump is inoperative, up to 28 gallons of fuel are no longer usable, and you",
+      "page": 5,
+      "recoveredQuestion": "If the right transfer pump circuit breaker pops and cannot be reset, what is the correct result?",
+      "recoveredAnswer": "the RH transfer pump is inoperative; up to 28 gallons are unusable; no RH NO FUEL TRANSFER light",
+      "reason": "recover transfer-pump circuit-breaker scenario"
+    },
+    {
+      "sourceQuestion": "The parking brake ______",
+      "sourceAnswer": "D. can only be set with the left seat brake pedals",
+      "page": 6,
+      "recoveredQuestion": "Which brake pedals can set the parking brake?",
+      "recoveredAnswer": "left seat brake pedals",
+      "reason": "recover parking brake fact"
+    },
+    {
+      "sourceQuestion": "handle out When nosewheel steering is augemented by main wheel braking, the nose wheel can be.",
+      "sourceAnswer": "48 degrees",
+      "page": 6,
+      "recoveredQuestion": "When augmented by main wheel braking, how far can the nosewheel deflect left or right of center?",
+      "recoveredAnswer": "48 degrees",
+      "reason": "recover nosewheel steering limit"
+    },
+    {
+      "sourceQuestion": "deflected up to _____ degrees left or right of center The nose gear indicates unsafe down with the gear handle in the down position, the power levers at the 85% N1 position, and the flaps up. The Wheels Up warning system ________ below the 79% N1 position D. will activate",
+      "sourceAnswer": "if both power levers are retarded below the 79% N1 position",
+      "page": 6,
+      "recoveredQuestion": "With a nose gear unsafe indication, when will the wheels-up warning system activate?",
+      "recoveredAnswer": "if both power levers are retarded below 79% N1",
+      "reason": "recover wheels-up warning condition"
+    },
+    {
+      "sourceQuestion": "dynamic braking action With the landing gear handle selected down, the switch that can be used to troubleshoot an unsafe right main landing gear is the ______ switch, which indicates the right main gear position via the _____ switch.",
+      "sourceAnswer": "C. Prop Sync, Right Main Uplock",
+      "page": 6,
+      "recoveredQuestion": "Which switch can help troubleshoot an unsafe right main landing gear with the handle down?",
+      "recoveredAnswer": "PROP SYNC switch; right main uplock switch",
+      "reason": "recover right-main gear troubleshooting"
+    },
+    {
+      "sourceQuestion": "with the runway With the landing gear handle down, in order to troubleshoot an unsafe left main landing gear you would______",
+      "sourceAnswer": "electric heat to \"GRND MAX\" and observe a generator load increase",
+      "page": 6,
+      "recoveredQuestion": "How can an unsafe left main landing gear be checked with the gear handle down?",
+      "recoveredAnswer": "turn electric heat to GRND MAX and observe a generator load increase",
+      "reason": "recover left-main gear troubleshooting"
+    },
+    {
+      "sourceQuestion": "The landing gear WARNING HORN SILENCE button will work______",
+      "sourceAnswer": "B. if the flaps are up",
+      "page": 6,
+      "recoveredQuestion": "When will the landing gear WARNING HORN SILENCE button work?",
+      "recoveredAnswer": "If the flaps are up or at the approach position",
+      "reason": "recover gear warning horn silence condition"
+    },
+    {
+      "sourceQuestion": "Putting the CABIN PRESS CONTROL switch to the DUMP position could be done ___ and would ___.",
+      "sourceAnswer": "fume elimination, open the safety valve and the ram air door to allow airflow",
+      "page": 7,
+      "recoveredQuestion": "When may CABIN PRESS CONTROL be placed to DUMP, and what does it do?",
+      "recoveredAnswer": "fume elimination; opens the safety valve and ram air door",
+      "reason": "recover cabin dump function"
+    },
+    {
+      "sourceQuestion": "procedure, which digital engine instruments will be operative? The T-44C has a starter-generator located on each engine.",
+      "sourceAnswer": "A. That provides 28VDC with a rated output of 250 amps",
+      "page": 7,
+      "recoveredQuestion": "What output is each T-44C starter-generator rated to provide?",
+      "recoveredAnswer": "28VDC with a rated output of 250 amps",
+      "reason": "recover starter-generator rating"
+    },
+    {
+      "sourceQuestion": "The engine fire extinguishers are activated by power from the _____ Bus",
+      "sourceAnswer": "Hot Battery Bus",
+      "page": 8,
+      "recoveredQuestion": "Which DC bus is always powered when the main battery is connected?",
+      "recoveredAnswer": "the hot battery bus",
+      "reason": "recover hot battery bus fact"
+    },
+    {
+      "sourceQuestion": "down Which of the following DC busses are always powered when the main battery is connected.",
+      "sourceAnswer": "D. the hot battery bus",
+      "page": 8,
+      "recoveredQuestion": "Which DC bus is always powered when the main battery is connected?",
+      "recoveredAnswer": "the hot battery bus",
+      "reason": "recover hot battery bus fact"
+    },
+    {
+      "sourceQuestion": "If the right current limiter fails, but both generators are operable and on-line, what electrical equipment would be lost?",
+      "sourceAnswer": "would be lost, but the generators would not be able to operate in parallel",
+      "page": 8,
+      "recoveredQuestion": "If the right current limiter fails while both generators are online, what equipment is lost?",
+      "recoveredAnswer": "No equipment is lost, but the generators cannot operate in parallel",
+      "reason": "recover current limiter failure effect"
+    },
+    {
+      "sourceQuestion": "If the right current limiter fails in flight, with no other malfunctions, the aircrew would notice______",
+      "sourceAnswer": "possibly nothing, possibly a load-meter split greater than 0.1",
+      "page": 8,
+      "recoveredQuestion": "If the right current limiter fails while both generators are online, what equipment is lost?",
+      "recoveredAnswer": "No equipment is lost, but the generators cannot operate in parallel",
+      "reason": "recover current limiter failure effect"
+    },
+    {
+      "sourceQuestion": "gen control box undervoltage protection at.",
+      "sourceAnswer": "18V",
+      "page": 9,
+      "recoveredQuestion": "At what voltage does generator control box undervoltage protection activate?",
+      "recoveredAnswer": "18V",
+      "reason": "recover generator undervoltage threshold"
+    },
+    {
+      "sourceQuestion": "Items powered only by hot battery bus.",
+      "sourceAnswer": "RH+LH fire extinguishers, lights",
+      "page": 9,
+      "recoveredQuestion": "Which DC bus is always powered when the main battery is connected?",
+      "recoveredAnswer": "the hot battery bus",
+      "reason": "recover hot battery bus fact"
+    },
+    {
+      "sourceQuestion": "engine SHP.",
+      "sourceAnswer": "550",
+      "page": 9,
+      "recoveredQuestion": "What shaft horsepower is the T-44C engine rated at?",
+      "recoveredAnswer": "550",
+      "reason": "recover engine SHP"
+    },
+    {
+      "sourceQuestion": "T-44C manufactured in.",
+      "sourceAnswer": "Wichita, Kansas",
+      "page": 9,
+      "recoveredQuestion": "Where is the T-44C manufactured?",
+      "recoveredAnswer": "Wichita, Kansas",
+      "reason": "recover manufacturer location"
+    },
+    {
+      "sourceQuestion": "With the landing gear handle down the switch that can be used to troubleshoot unsafe right main landing gear is the _______ switch which indicates the right main gear position via the",
+      "sourceAnswer": "Prop sync; right main uplock",
+      "page": 10,
+      "recoveredQuestion": "Which switch can help troubleshoot an unsafe right main landing gear with the handle down?",
+      "recoveredAnswer": "PROP SYNC switch; right main uplock switch",
+      "reason": "recover right-main gear troubleshooting"
+    },
+    {
+      "sourceQuestion": "External power receptable located.",
+      "sourceAnswer": "right wing",
+      "page": 10,
+      "recoveredQuestion": "Where is the external power receptacle located?",
+      "recoveredAnswer": "right wing",
+      "reason": "recover external power receptacle location"
+    },
+    {
+      "sourceQuestion": "Fuel system capacity.",
+      "sourceAnswer": "387.6 gal, 384 useable",
+      "page": 11,
+      "recoveredQuestion": "What is the total T-44C fuel system capacity?",
+      "recoveredAnswer": "387.6 US Gallons",
+      "reason": "split fuel capacity statement into atomic cards"
+    },
+    {
+      "sourceQuestion": "Fuel system capacity.",
+      "sourceAnswer": "387.6 gal, 384 useable",
+      "page": 11,
+      "recoveredQuestion": "How much of the T-44C fuel system capacity is usable?",
+      "recoveredAnswer": "384 US Gallons",
+      "reason": "split fuel capacity statement into atomic cards"
+    },
+    {
+      "sourceQuestion": "full flaps degrees.",
+      "sourceAnswer": "43 deg",
+      "page": 11,
+      "recoveredQuestion": "How many degrees is full flaps?",
+      "recoveredAnswer": "43 deg",
+      "reason": "recover full-flap angle"
+    },
+    {
+      "sourceQuestion": "switch is open How to check left gear uplock.",
+      "sourceAnswer": "GRD MAX- gen voltage",
+      "page": 12,
+      "recoveredQuestion": "How can the left gear uplock be checked?",
+      "recoveredAnswer": "GRD MAX; observe generator voltage/load",
+      "reason": "recover left gear uplock check"
+    },
+    {
+      "sourceQuestion": "cabin pressure does not exceed 4.7.",
+      "sourceAnswer": "outflow valve",
+      "page": 12,
+      "recoveredQuestion": "Which valve ensures cabin pressure does not exceed 4.7 PSID?",
+      "recoveredAnswer": "outflow valve",
+      "reason": "recover cabin pressure valve"
+    },
+    {
+      "sourceQuestion": "when windshield heat is active a controller will maintain the surface temp of ______",
+      "sourceAnswer": "95 deg F",
+      "page": 12,
+      "recoveredQuestion": "When windshield heat is active, what surface temperature does the controller maintain?",
+      "recoveredAnswer": "95 deg F",
+      "reason": "recover windshield heat temperature"
+    },
+    {
+      "sourceQuestion": "Wet compass big 5 Windshield.",
+      "sourceAnswer": "deice, windshield wipers, air conditioner, electric heat, vent blower",
+      "page": 12,
+      "recoveredQuestion": "What are the wet-compass big five items?",
+      "recoveredAnswer": "windshield deice, windshield wipers, air conditioner, electric heat, vent blower",
+      "reason": "recover wet-compass big-five list"
+    }
+  ],
+  "primary_discarded_count": 70,
+  "primary_trace": {
+    "raw_candidates": 196,
+    "recovered_atomic_cards_added": 60,
+    "candidate_rows_after_recovery": 256,
+    "app_cards_kept": 181,
+    "discarded_candidate_rows": 70
+  },
+  "candidate_count": 714,
+  "final_card_count": 631,
+  "skipped_count": 76,
+  "validation_errors": [],
+  "practice_detection": {
+    "questions_seen": 148,
+    "questions_with_selected_answer": 139,
+    "ambiguous_or_missing": [
+      {
+        "page": 12,
+        "question_number": 43,
+        "choices": 1,
+        "selected": null
+      },
+      {
+        "page": 12,
+        "question_number": 4,
+        "choices": 2,
+        "selected": null
+      },
+      {
+        "page": 15,
+        "question_number": 54,
+        "choices": 1,
+        "selected": null
+      },
+      {
+        "page": 15,
+        "question_number": 2,
+        "choices": 2,
+        "selected": null
+      },
+      {
+        "page": 18,
+        "question_number": 1,
+        "choices": 2,
+        "selected": null
+      },
+      {
+        "page": 20,
+        "question_number": 1,
+        "choices": 1,
+        "selected": null
+      },
+      {
+        "page": 22,
+        "question_number": 5,
+        "choices": 2,
+        "selected": null
+      },
+      {
+        "page": 35,
+        "question_number": 116,
+        "choices": 1,
+        "selected": null
+      },
+      {
+        "page": 35,
+        "question_number": 5,
+        "choices": 2,
+        "selected": null
+      }
+    ]
+  }
+}

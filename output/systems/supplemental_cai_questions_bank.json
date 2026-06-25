@@ -1,0 +1,4912 @@
+[
+  {
+    "id": "sys-cai-001",
+    "deckId": "systems-cai-questions",
+    "question": "What company manufactures the T-44C?",
+    "answer": "Beech",
+    "type": "multiple_choice",
+    "choices": [
+      "Beech",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Beech. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 1,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-002",
+    "deckId": "systems-cai-questions",
+    "question": "What is the primary mission of the T-44C?",
+    "answer": "Multi-engine training",
+    "type": "multiple_choice",
+    "choices": [
+      "Multi-engine training",
+      "The battery; An external power source (GPU); The opposite engine’s generator",
+      "Close the crossfeed valve and allow the engine on the high fuel side to suction lift",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Multi-engine training. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 2,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-003",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) the student/observer audio control panel has the capability to transmit on the UHF radio...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 3,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-004",
+    "deckId": "systems-cai-questions",
+    "question": "The wing span of the T-44C is?",
+    "answer": "50’ 2.9”",
+    "type": "multiple_choice",
+    "choices": [
+      "50’ 2.9”",
+      "2",
+      "50; 2000",
+      "Select the left Line Select Key No. 2"
+    ],
+    "explanation": "Correct answer: 50’ 2.9”. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 4,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-005",
+    "deckId": "systems-cai-questions",
+    "question": "What is the max ramp weight?",
+    "answer": "9710",
+    "type": "multiple_choice",
+    "choices": [
+      "9710",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 9710. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 5,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-006",
+    "deckId": "systems-cai-questions",
+    "question": "What is the max TO weight?",
+    "answer": "9650",
+    "type": "multiple_choice",
+    "choices": [
+      "9650",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 9650. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 6,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-007",
+    "deckId": "systems-cai-questions",
+    "question": "The max airspeed during landing gear retraction (V ) is _____. LO",
+    "answer": "145 KIAS",
+    "type": "multiple_choice",
+    "choices": [
+      "145 KIAS",
+      "91 KIAS",
+      "102 KIAS",
+      "120 KIAS"
+    ],
+    "explanation": "Correct answer: 145 KIAS. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 7,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-008",
+    "deckId": "systems-cai-questions",
+    "question": "The min safe one engine inoperative (V ) airspeed is _____? SSE",
+    "answer": "91 KIAS",
+    "type": "multiple_choice",
+    "choices": [
+      "91 KIAS",
+      "102 KIAS",
+      "120 KIAS",
+      "145 KIAS"
+    ],
+    "explanation": "Correct answer: 91 KIAS. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 8,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-009",
+    "deckId": "systems-cai-questions",
+    "question": "While recovering from an unusual attitude during a routine basic instrument syllabus flight, you inadvertently push the yoke forward too fast resulting in both you and your IP hitting your heads on the overhead. More than likely…..",
+    "answer": "You exceeded the -1g limitation so you should abort the flight and have the aircraft inspected",
+    "type": "multiple_choice",
+    "choices": [
+      "You exceeded the -1g limitation so you should abort the flight and have the aircraft inspected",
+      "A flight plan adjustment may be in order since you just lost 28 gallons of usable fuel",
+      "From the ALT knob on the Flight Guidance Panel",
+      "What airspeed the aircraft will be at in ~10 seconds"
+    ],
+    "explanation": "Correct answer: You exceeded the -1g limitation so you should abort the flight and have the aircraft inspected. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 9,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-010",
+    "deckId": "systems-cai-questions",
+    "question": "Maximum altitude is _____ feet.",
+    "answer": "31000",
+    "type": "multiple_choice",
+    "choices": [
+      "31000",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 31000. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 10,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-011",
+    "deckId": "systems-cai-questions",
+    "question": "If the surface area of the cabin door was 1000 square inches and the aircraft was pressurized to the maximum differential, what would the force on the door be?",
+    "answer": "4700 lbs",
+    "type": "multiple_choice",
+    "choices": [
+      "4700 lbs",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 4700 lbs. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 11,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-012",
+    "deckId": "systems-cai-questions",
+    "question": "Max sink rate at ground contact is _____ FPM.",
+    "answer": "600",
+    "type": "multiple_choice",
+    "choices": [
+      "600",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 600. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 12,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-013",
+    "deckId": "systems-cai-questions",
+    "question": "Max XW component is _____ knots.",
+    "answer": "20",
+    "type": "multiple_choice",
+    "choices": [
+      "20",
+      "The oil system capacity is 20 qts",
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°",
+      "7"
+    ],
+    "explanation": "Correct answer: 20. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 13,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-014",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) Passengers may be carried onboard when the crew consists of a PIC and a SNA...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 14,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-015",
+    "deckId": "systems-cai-questions",
+    "question": "What is the minimum crew without passengers?",
+    "answer": "PIC and a copilot",
+    "type": "multiple_choice",
+    "choices": [
+      "PIC and a copilot",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: PIC and a copilot. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 15,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-016",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) the pilot and copilot shoulder harnesses have an inertial reel which may be locked using the lock/unlock manual control...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 16,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-017",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) Passenger seats are NOT equipped with shoulder harnesses...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 17,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-018",
+    "deckId": "systems-cai-questions",
+    "question": "The pilot and copilot AV-8 life preservers are stored _____.",
+    "answer": "In the pockets of the seat backs",
+    "type": "multiple_choice",
+    "choices": [
+      "In the pockets of the seat backs",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: In the pockets of the seat backs. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 18,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-019",
+    "deckId": "systems-cai-questions",
+    "question": "The T-44C is equipped with a Type II liferaft that has a max capacity of _____ people.",
+    "answer": "7",
+    "type": "multiple_choice",
+    "choices": [
+      "7",
+      "5 o 7",
+      "The autopilot disconnects; The FD goes to wings level and 7° nose up",
+      "1"
+    ],
+    "explanation": "Correct answer: 7. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 19,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-020",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) Two 2.5 pound bromotrifluoromethane hand-type fire extinguishers are installed in the AC. One is stored beneath the pilot seat; another is stored just forward of the airstair door...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 20,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-021",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) a first aid kit is provided in the aircraft and may be removed in the event of an emergency...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 21,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-022",
+    "deckId": "systems-cai-questions",
+    "question": "The ELT will activate automatically whenever the AC is exposed to a force between _____ g’s.",
+    "answer": "5 o 7",
+    "type": "multiple_choice",
+    "choices": [
+      "5 o 7",
+      "7",
+      "5",
+      "5; -11"
+    ],
+    "explanation": "Correct answer: 5 o 7. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 22,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-023",
+    "deckId": "systems-cai-questions",
+    "question": "An activated ELT will automatically transmit a tone on frequency(s) _____.",
+    "answer": "121.5 (VHF); 243.0 (UHF); 406.028 (MHz)",
+    "type": "multiple_choice",
+    "choices": [
+      "121.5 (VHF); 243.0 (UHF); 406.028 (MHz)",
+      "5",
+      "5 o 7",
+      "5; -11"
+    ],
+    "explanation": "Correct answer: 121.5 (VHF); 243.0 (UHF); 406.028 (MHz). Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 23,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-024",
+    "deckId": "systems-cai-questions",
+    "question": "In the aircraft, DC power is produced by two engine-driven 28 volt, _____ ampere starter-generators.",
+    "answer": "250",
+    "type": "multiple_choice",
+    "choices": [
+      "250",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 250. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 24,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-025",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) To obtain bus voltage readings you need to depress the spring-loaded switch on the load Voltmeter...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 25,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-026",
+    "deckId": "systems-cai-questions",
+    "question": "The main battery is rated at _____ volts and _____ amp hours.",
+    "answer": "24; 42",
+    "type": "multiple_choice",
+    "choices": [
+      "24; 42",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 24; 42. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 26,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-027",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following is NOT provided by the generator control boxes (panels)?",
+    "answer": "Current limiting",
+    "type": "multiple_choice",
+    "choices": [
+      "Current limiting",
+      "Both current limiters are intact",
+      "Advance to 2200 RPM; Remain at the current RPM",
+      "The generator is putting out 28V electrical current"
+    ],
+    "explanation": "Correct answer: Current limiting. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 27,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-028",
+    "deckId": "systems-cai-questions",
+    "question": "A loadmeter reading of 0.4 would indicate an output current (amperes) of _____.",
+    "answer": "100",
+    "type": "multiple_choice",
+    "choices": [
+      "100",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 100. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 28,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-029",
+    "deckId": "systems-cai-questions",
+    "question": "During an interior preflight you notice that the battery voltage reads 20V. What is your best course of action?",
+    "answer": "Notify MX to bring a GPU to assist with starting the engines",
+    "type": "multiple_choice",
+    "choices": [
+      "Notify MX to bring a GPU to assist with starting the engines",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Notify MX to bring a GPU to assist with starting the engines. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 29,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-030",
+    "deckId": "systems-cai-questions",
+    "question": "The external DC power can be applied through a receptacle in the _____ wing just outboard of the nacelle.",
+    "answer": "Right",
+    "type": "multiple_choice",
+    "choices": [
+      "Right",
+      "Right squat switch",
+      "Right main uplock switch",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Right. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 30,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-031",
+    "deckId": "systems-cai-questions",
+    "question": "What DC bus is always powered if the battery is connected?",
+    "answer": "Hot Battery Bus",
+    "type": "multiple_choice",
+    "choices": [
+      "Hot Battery Bus",
+      "The battery has a charge that is less than 50%",
+      "The fuel drain collector tank is full; The battery is on",
+      "The battery; An external power source (GPU); The opposite engine’s generator"
+    ],
+    "explanation": "Correct answer: Hot Battery Bus. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 31,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-032",
+    "deckId": "systems-cai-questions",
+    "question": "What item on the Hot Battery Bus is NOT dual powered?",
+    "answer": "Fire extinguishers",
+    "type": "multiple_choice",
+    "choices": [
+      "Fire extinguishers",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Fire extinguishers. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 32,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-033",
+    "deckId": "systems-cai-questions",
+    "question": "The FAULT WARNING light will flash _____.",
+    "answer": "Only when a red annunciator light illuminates",
+    "type": "multiple_choice",
+    "choices": [
+      "Only when a red annunciator light illuminates",
+      "Press the fault warning light",
+      "False; Only if a prop linkage fails",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Only when a red annunciator light illuminates. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 33,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-034",
+    "deckId": "systems-cai-questions",
+    "question": "While flying on a night mission a LH GEN OUT light illuminates full bright and the FAULT WARNING light starts flashing. In order to dim the LH GEN OUT light, you should first _____.",
+    "answer": "Press the fault warning light",
+    "type": "multiple_choice",
+    "choices": [
+      "Press the fault warning light",
+      "Only when a red annunciator light illuminates",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Press the fault warning light. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 34,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-035",
+    "deckId": "systems-cai-questions",
+    "question": "What interior lights would extinguish if the MASTER COCKPIT LIGHTS switch was set to the OFF position?",
+    "answer": "Radio panel lights",
+    "type": "multiple_choice",
+    "choices": [
+      "Radio panel lights",
+      "Running lights",
+      "From the ALT knob on the Flight Guidance Panel",
+      "The pilot tunes the preset number into the radio with preset tune mode enabled"
+    ],
+    "explanation": "Correct answer: Radio panel lights. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 35,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-036",
+    "deckId": "systems-cai-questions",
+    "question": "What exterior lights are NOT installed on the T-44C?",
+    "answer": "Running lights",
+    "type": "multiple_choice",
+    "choices": [
+      "Running lights",
+      "Radio panel lights",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Running lights. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 36,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-037",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The landing and taxi lights will be automatically switched off if the landing gear is retracted with the lights on...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 37,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-038",
+    "deckId": "systems-cai-questions",
+    "question": "A blown current limiter would _____.",
+    "answer": "Prevent two generators from operating in parallel",
+    "type": "multiple_choice",
+    "choices": [
+      "Prevent two generators from operating in parallel",
+      "When an ILS/DME is from a co-located VOR",
+      "From the ALT knob on the Flight Guidance Panel",
+      "Two outboard segments on the LH prop are inoperative"
+    ],
+    "explanation": "Correct answer: Prevent two generators from operating in parallel. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 38,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-039",
+    "deckId": "systems-cai-questions",
+    "question": "Given a LH GEN OUT light illuminated, a normal generator voltage, and the generator switch in the RESET position, a _____ failure is indicated.",
+    "answer": "Generator control",
+    "type": "multiple_choice",
+    "choices": [
+      "Generator control",
+      "Starter control unit",
+      "The generator is putting out 28V electrical current",
+      "The battery; An external power source (GPU); The opposite engine’s generator"
+    ],
+    "explanation": "Correct answer: Generator control. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 39,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-040",
+    "deckId": "systems-cai-questions",
+    "question": "Following a generator failure, you notice a slight charge (5 amps) on the battery volt/ammeter and no other equipment failures are noted. This indicates _____.",
+    "answer": "Both current limiters are intact",
+    "type": "multiple_choice",
+    "choices": [
+      "Both current limiters are intact",
+      "Abnormal generator paralleling exists; One of the current limiters has failed",
+      "Current limiting",
+      "Advance to 2200 RPM; Remain at the current RPM"
+    ],
+    "explanation": "Correct answer: Both current limiters are intact. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 40,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-041",
+    "deckId": "systems-cai-questions",
+    "question": "With a failed right generator and failed left current limiter which of the following buses would be deenergized?",
+    "answer": "No buses will be deenergized",
+    "type": "multiple_choice",
+    "choices": [
+      "No buses will be deenergized",
+      "What airspeed the aircraft will be at in ~10 seconds",
+      "Oil pressure will be increased in the prop dome and blade angle will decrease",
+      "A configuration error page on the RTu will display or the RTU displays will be blank"
+    ],
+    "explanation": "Correct answer: No buses will be deenergized. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 41,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-042",
+    "deckId": "systems-cai-questions",
+    "question": "Given a left generator load of 0.7, a right generator load of 0.5, and the air conditioning in AUTO, which statement is most correct?",
+    "answer": "Abnormal generator paralleling exists; One of the current limiters has failed",
+    "type": "multiple_choice",
+    "choices": [
+      "Abnormal generator paralleling exists; One of the current limiters has failed",
+      "One of the boost pumps has failed",
+      "Both current limiters are intact",
+      "The electric elevator trim has failed"
+    ],
+    "explanation": "Correct answer: Abnormal generator paralleling exists; One of the current limiters has failed. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 42,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-043",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) Subpanel feeder circuit breakers should never be reset in flight...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 43,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-044",
+    "deckId": "systems-cai-questions",
+    "question": "Essential circuit breakers may be reset a maximum of _____ time(s) in flight.",
+    "answer": "1",
+    "type": "multiple_choice",
+    "choices": [
+      "1",
+      "3; 1",
+      "15;1",
+      "Left Line Select Key No.1"
+    ],
+    "explanation": "Correct answer: 1. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 44,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-045",
+    "deckId": "systems-cai-questions",
+    "question": "The PT6A-34B engine is rated at _____ shp.",
+    "answer": "550",
+    "type": "multiple_choice",
+    "choices": [
+      "550",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 550. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 45,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-046",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The compressor is connected to the power turbine by a common shaft...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 46,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-047",
+    "deckId": "systems-cai-questions",
+    "question": "The compressor section is comprised of a _____ stage axial compressor and a _____ stage centrifugal compressor.",
+    "answer": "3; 1",
+    "type": "multiple_choice",
+    "choices": [
+      "3; 1",
+      "1",
+      "15;1",
+      "Left Line Select Key No.1"
+    ],
+    "explanation": "Correct answer: 3; 1. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 47,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-048",
+    "deckId": "systems-cai-questions",
+    "question": "The speed of the compressor is _____ at 100%.",
+    "answer": "37,500 RPM",
+    "type": "multiple_choice",
+    "choices": [
+      "37,500 RPM",
+      "18,500 MSL",
+      "Attempt to adjust prop RPM",
+      "Advance to 2200 RPM; Remain at the current RPM"
+    ],
+    "explanation": "Correct answer: 37,500 RPM. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 48,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-049",
+    "deckId": "systems-cai-questions",
+    "question": "Approximately _____% of the intake air is mixed with fuel to form a combustible gas.",
+    "answer": "25",
+    "type": "multiple_choice",
+    "choices": [
+      "25",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 25. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 49,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-050",
+    "deckId": "systems-cai-questions",
+    "question": "The combustion chamber contains _____ fuel spray nozzles.",
+    "answer": "14",
+    "type": "multiple_choice",
+    "choices": [
+      "14",
+      "12; 14",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 14. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 50,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-051",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The power turbine is directly connected to the reduction gear box, which turns the propeller...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 51,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-052",
+    "deckId": "systems-cai-questions",
+    "question": "With the prop rotating at 2200 RPM the speed of the power turbine is _____ RPM.",
+    "answer": "33000",
+    "type": "multiple_choice",
+    "choices": [
+      "33000",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 33000. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 52,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-053",
+    "deckId": "systems-cai-questions",
+    "question": "The reduction gear box provides a reduction ratio of _____:_____.",
+    "answer": "15;1",
+    "type": "multiple_choice",
+    "choices": [
+      "15;1",
+      "1",
+      "15",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: 15;1. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 53,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-054",
+    "deckId": "systems-cai-questions",
+    "question": "The reduction gear box uses a _____ stage planetary type reduction system.",
+    "answer": "2",
+    "type": "multiple_choice",
+    "choices": [
+      "2",
+      "50’ 2.9”",
+      "Select the left Line Select Key No. 2",
+      "7"
+    ],
+    "explanation": "Correct answer: 2. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 54,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-055",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The oil to fuel heater senses the fuel temp and starts to bypass the oil at 70 deg F, at 90 deg F the oil totally bypasses the heater core...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 55,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-056",
+    "deckId": "systems-cai-questions",
+    "question": "The Fuel Drain Collector pump returns fuel back to the nacelle fuel tank any time _____.",
+    "answer": "The fuel drain collector tank is full; The battery is on",
+    "type": "multiple_choice",
+    "choices": [
+      "The fuel drain collector tank is full; The battery is on",
+      "Close the crossfeed valve and allow the engine on the high fuel side to suction lift",
+      "Hot Battery Bus",
+      "The prop levers full forward"
+    ],
+    "explanation": "Correct answer: The fuel drain collector tank is full; The battery is on. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 56,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-057",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The fuel drain collector system collects residual fuel from the fuel manifold flow divider after engine shutdown...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 57,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-058",
+    "deckId": "systems-cai-questions",
+    "question": "A starter can receive power from _____.",
+    "answer": "The battery; An external power source (GPU); The opposite engine’s generator",
+    "type": "multiple_choice",
+    "choices": [
+      "The battery; An external power source (GPU); The opposite engine’s generator",
+      "Pilot’s",
+      "Hot Battery Bus",
+      "Generator control"
+    ],
+    "explanation": "Correct answer: The battery; An external power source (GPU); The opposite engine’s generator. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 58,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-059",
+    "deckId": "systems-cai-questions",
+    "question": "Starters are limited to 40 sec on, 60 sec off for two cycles, then 40 sec on, and _____ minutes off.",
+    "answer": "30",
+    "type": "multiple_choice",
+    "choices": [
+      "30",
+      "30 minutes",
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°",
+      "7"
+    ],
+    "explanation": "Correct answer: 30. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 59,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-060",
+    "deckId": "systems-cai-questions",
+    "question": "With the starter switch in the IGN and ENG START position, which of the following statements are NOT true...",
+    "answer": "The generator is putting out 28V electrical current",
+    "type": "multiple_choice",
+    "choices": [
+      "The generator is putting out 28V electrical current",
+      "Abnormal generator paralleling exists; One of the current limiters has failed",
+      "Current limiting",
+      "Generator control"
+    ],
+    "explanation": "Correct answer: The generator is putting out 28V electrical current. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 60,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-061",
+    "deckId": "systems-cai-questions",
+    "question": "The autoignition system will activate the ignitors any time the system is armed and torque drops below _____ (+/- 50) ft-lbs.",
+    "answer": "410",
+    "type": "multiple_choice",
+    "choices": [
+      "410",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 410. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 61,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-062",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following actions will NOT occur with the autoignition system armed and a power loss below 410 (+/-50) ft-lbs...",
+    "answer": "The starter will energize",
+    "type": "multiple_choice",
+    "choices": [
+      "The starter will energize",
+      "Starter control unit",
+      "No buses will be deenergized",
+      "What airspeed the aircraft will be at in ~10 seconds"
+    ],
+    "explanation": "Correct answer: The starter will energize. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 62,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-063",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) With a loss of DC power the engine torquemeters will still be operative...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 63,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-064",
+    "deckId": "systems-cai-questions",
+    "question": "Max N allowed during engine reversing is _____. 1",
+    "answer": "86%",
+    "type": "multiple_choice",
+    "choices": [
+      "86%",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 86%. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 64,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-065",
+    "deckId": "systems-cai-questions",
+    "question": "Max power available from the engines for takeoff is the definition for _____.",
+    "answer": "Max allowable power",
+    "type": "multiple_choice",
+    "choices": [
+      "Max allowable power",
+      "GRD MAX",
+      "The tests are automatic upon power up",
+      "Power levers above the 79% switches, gear up, approach flaps"
+    ],
+    "explanation": "Correct answer: Max allowable power. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 65,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-066",
+    "deckId": "systems-cai-questions",
+    "question": "Power lever movement is the beta range controls which of the following?",
+    "answer": "Propeller pitch",
+    "type": "multiple_choice",
+    "choices": [
+      "Propeller pitch",
+      "Propeller deice",
+      "Excessive pitch chevrons will appear on the attitude indicator",
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°"
+    ],
+    "explanation": "Correct answer: Propeller pitch. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 66,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-067",
+    "deckId": "systems-cai-questions",
+    "question": "In the reverse range propeller movement is from _____ to _____ degrees of blade angle.",
+    "answer": "5; -11",
+    "type": "multiple_choice",
+    "choices": [
+      "5; -11",
+      "5",
+      "5 o 7",
+      "121.5 (VHF); 243.0 (UHF); 406.028 (MHz)"
+    ],
+    "explanation": "Correct answer: 5; -11. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 67,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-068",
+    "deckId": "systems-cai-questions",
+    "question": "The condition levers are connected directly to the _____ and are used to start and stop the flow of fuel and adjust idle N RPM. 1",
+    "answer": "Starter control unit",
+    "type": "multiple_choice",
+    "choices": [
+      "Starter control unit",
+      "Generator control",
+      "The starter will energize",
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN"
+    ],
+    "explanation": "Correct answer: Starter control unit. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 68,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-069",
+    "deckId": "systems-cai-questions",
+    "question": "The condition levers in the LOW IDLE position maintain engine idle N speed of _____ to _____% at sea 1 level.",
+    "answer": "51; 54",
+    "type": "multiple_choice",
+    "choices": [
+      "51; 54",
+      "51 gallon; 59 gallon",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 51; 54. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 69,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-070",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following statements about the oil system is NOT correct?",
+    "answer": "The oil system capacity is 20 qts",
+    "type": "multiple_choice",
+    "choices": [
+      "The oil system capacity is 20 qts",
+      "20",
+      "Activate the emergency braking system",
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°"
+    ],
+    "explanation": "Correct answer: The oil system capacity is 20 qts. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 70,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-071",
+    "deckId": "systems-cai-questions",
+    "question": "Air is passed through the oil cooler and cools the engine oil to maintain a proper temp of _____ to _____ degrees C.",
+    "answer": "10; 99",
+    "type": "multiple_choice",
+    "choices": [
+      "10; 99",
+      "10",
+      "What airspeed the aircraft will be at in ~10 seconds",
+      "7"
+    ],
+    "explanation": "Correct answer: 10; 99. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 71,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-072",
+    "deckId": "systems-cai-questions",
+    "question": "Warning of an external left engine compartment fire is indicated by which of the following?",
+    "answer": "LH FIRE annunciator lights; LH FIRE EXT PUSH TO EXT lights on the instrument panel; Flashing fault warning light",
+    "type": "multiple_choice",
+    "choices": [
+      "LH FIRE annunciator lights; LH FIRE EXT PUSH TO EXT lights on the instrument panel; Flashing fault warning light",
+      "Press the fault warning light",
+      "Radio panel lights",
+      "Only when a red annunciator light illuminates"
+    ],
+    "explanation": "Correct answer: LH FIRE annunciator lights; LH FIRE EXT PUSH TO EXT lights on the instrument panel; Flashing fault warning light. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 72,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-073",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) A flame surveillance system that detects external engine fire is installed on each engine. The system uses three photocells that detect infrared radiation...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 73,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-074",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The left hand extinguishing agent may be transferred to the right engine if required...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 74,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-075",
+    "deckId": "systems-cai-questions",
+    "question": "During an engine fire on the ground you inadvertently secure the battery and generators before you press the FIRE EXT PUSH TO EXT button. What will happen?",
+    "answer": "The fire extinguishing system will still operate, but the light in the FIRE EXT PUSH TO EXT button will be; extinguished.",
+    "type": "multiple_choice",
+    "choices": [
+      "The fire extinguishing system will still operate, but the light in the FIRE EXT PUSH TO EXT button will be; extinguished.",
+      "No buses will be deenergized",
+      "What airspeed the aircraft will be at in ~10 seconds",
+      "Oil pressure will be increased in the prop dome and blade angle will decrease"
+    ],
+    "explanation": "Correct answer: The fire extinguishing system will still operate, but the light in the FIRE EXT PUSH TO EXT button will be; extinguished.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 75,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-076",
+    "deckId": "systems-cai-questions",
+    "question": "Which prop system components drive the propeller toward feather pitch?",
+    "answer": "Bladeshank counterweights; Feathering spring",
+    "type": "multiple_choice",
+    "choices": [
+      "Bladeshank counterweights; Feathering spring",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Bladeshank counterweights; Feathering spring. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 76,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-077",
+    "deckId": "systems-cai-questions",
+    "question": "The props are hydraulically controlled, _____ speed, full feathering, and reversible.",
+    "answer": "Constant",
+    "type": "multiple_choice",
+    "choices": [
+      "Constant",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Constant. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 77,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-078",
+    "deckId": "systems-cai-questions",
+    "question": "While on short final for landing, the pilot advances the prop levers to the full forward position. Which of the following statements is correct?",
+    "answer": "Oil pressure will be increased in the prop dome and blade angle will decrease",
+    "type": "multiple_choice",
+    "choices": [
+      "Oil pressure will be increased in the prop dome and blade angle will decrease",
+      "No buses will be deenergized",
+      "What airspeed the aircraft will be at in ~10 seconds",
+      "A configuration error page on the RTu will display or the RTU displays will be blank"
+    ],
+    "explanation": "Correct answer: Oil pressure will be increased in the prop dome and blade angle will decrease. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 78,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-079",
+    "deckId": "systems-cai-questions",
+    "question": "The full aft position on the prop levers is placarded FEATHER and positions the prop to _____ degrees of blade angle.",
+    "answer": "87",
+    "type": "multiple_choice",
+    "choices": [
+      "87",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 87. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 79,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-080",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) the PROP GOV TEST switch resets the overspeed governor to maintain RPM from 1900 to 2100 for test purposes...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 80,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-081",
+    "deckId": "systems-cai-questions",
+    "question": "During flight the right prop RPM increases to 2332 RPM. This indicates a failure of which of the following?",
+    "answer": "Primary governor; Overspeed governor",
+    "type": "multiple_choice",
+    "choices": [
+      "Primary governor; Overspeed governor",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Primary governor; Overspeed governor. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 81,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-082",
+    "deckId": "systems-cai-questions",
+    "question": "The normal operating range for the prop is from _____ to _____ RPM.",
+    "answer": "1800; 2200",
+    "type": "multiple_choice",
+    "choices": [
+      "1800; 2200",
+      "2200",
+      "Advance to 2200 RPM; Remain at the current RPM",
+      "7"
+    ],
+    "explanation": "Correct answer: 1800; 2200. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 82,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-083",
+    "deckId": "systems-cai-questions",
+    "question": "The pneumatic section of the primary governor begins to act as a fuel topping governor when the propeller RPM exceeds _____.",
+    "answer": "2332",
+    "type": "multiple_choice",
+    "choices": [
+      "2332",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 2332. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 83,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-084",
+    "deckId": "systems-cai-questions",
+    "question": "Which condition is not a requirement for the autofeather system to feather an inoperative engine’s propeller?",
+    "answer": "The prop levers full forward",
+    "type": "multiple_choice",
+    "choices": [
+      "The prop levers full forward",
+      "Attempt to adjust prop RPM",
+      "False; Only if a prop linkage fails",
+      "The prop syn switch is moved to the OFF position"
+    ],
+    "explanation": "Correct answer: The prop levers full forward. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 84,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-085",
+    "deckId": "systems-cai-questions",
+    "question": "The TEST position of the autofeather switch allows which of the following switches to be bypassed?",
+    "answer": "90% N1",
+    "type": "multiple_choice",
+    "choices": [
+      "90% N1",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 90% N1. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 85,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-086",
+    "deckId": "systems-cai-questions",
+    "question": "The _____ prop may not fully feather with the prop sync switch on.",
+    "answer": "Right",
+    "type": "multiple_choice",
+    "choices": [
+      "Right",
+      "Right squat switch",
+      "Right main uplock switch",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Right. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 86,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-087",
+    "deckId": "systems-cai-questions",
+    "question": "The prop synchrophaser actuator will recenter when?",
+    "answer": "The prop syn switch is moved to the OFF position",
+    "type": "multiple_choice",
+    "choices": [
+      "The prop syn switch is moved to the OFF position",
+      "Left squat switch",
+      "Right squat switch",
+      "Bleed Air Valve switch"
+    ],
+    "explanation": "Correct answer: The prop syn switch is moved to the OFF position. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 87,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-088",
+    "deckId": "systems-cai-questions",
+    "question": "While conducting a routine training flight the right prop suddenly advances to 2288 RPM. Your first action should be?",
+    "answer": "Attempt to adjust prop RPM",
+    "type": "multiple_choice",
+    "choices": [
+      "Attempt to adjust prop RPM",
+      "37,500 RPM",
+      "The prop levers full forward",
+      "False; Only if a prop linkage fails"
+    ],
+    "explanation": "Correct answer: Attempt to adjust prop RPM. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 88,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-089",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) If the primary governor fails the prop will either feather or remain at the current RPM setting...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 89,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-090",
+    "deckId": "systems-cai-questions",
+    "question": "If the prop linkage fails the prop will _____.",
+    "answer": "Advance to 2200 RPM; Remain at the current RPM",
+    "type": "multiple_choice",
+    "choices": [
+      "Advance to 2200 RPM; Remain at the current RPM",
+      "2200",
+      "37,500 RPM",
+      "1800; 2200"
+    ],
+    "explanation": "Correct answer: Advance to 2200 RPM; Remain at the current RPM. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 90,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-091",
+    "deckId": "systems-cai-questions",
+    "question": "A prop linkage failure will result in the prop either remaining at the last RPM setting or advancing to _____ RPM",
+    "answer": "2200",
+    "type": "multiple_choice",
+    "choices": [
+      "2200",
+      "1800; 2200",
+      "Advance to 2200 RPM; Remain at the current RPM",
+      "7"
+    ],
+    "explanation": "Correct answer: 2200. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 91,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-092",
+    "deckId": "systems-cai-questions",
+    "question": "The total fuel system capacity is _____ gallons, of which _____ gallons are usable.",
+    "answer": "387.6; 384",
+    "type": "multiple_choice",
+    "choices": [
+      "387.6; 384",
+      "4; 6",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 387.6; 384. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 92,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-093",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following fuel system components are not dual powered?",
+    "answer": "Transfer pumps",
+    "type": "multiple_choice",
+    "choices": [
+      "Transfer pumps",
+      "One of the boost pumps has failed",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Transfer pumps. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 93,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-094",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following float switches will deenergize the transfer pump?",
+    "answer": "51 gallon; 59 gallon",
+    "type": "multiple_choice",
+    "choices": [
+      "51 gallon; 59 gallon",
+      "51; 54",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 51 gallon; 59 gallon. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 94,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-095",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The transfer pump is located in the nacelle tank and transfers fuel from the center section tank to the nacelle tank?",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 95,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-096",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following actions does not occur when the transfer pump switch is placed in the OVERRIDE position?",
+    "answer": "The output rate of the pump is increased",
+    "type": "multiple_choice",
+    "choices": [
+      "The output rate of the pump is increased",
+      "Oil pressure will be increased in the prop dome and blade angle will decrease",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: The output rate of the pump is increased. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 96,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-097",
+    "deckId": "systems-cai-questions",
+    "question": "The boost pumps provide a pressure of approximately _____ psi to the engine driven high pressure pump.",
+    "answer": "30",
+    "type": "multiple_choice",
+    "choices": [
+      "30",
+      "30 minutes",
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°",
+      "7"
+    ],
+    "explanation": "Correct answer: 30. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 97,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-098",
+    "deckId": "systems-cai-questions",
+    "question": "How many fuel drains are on each wing?",
+    "answer": "5",
+    "type": "multiple_choice",
+    "choices": [
+      "5",
+      "5 o 7",
+      "5; -11",
+      "121.5 (VHF); 243.0 (UHF); 406.028 (MHz)"
+    ],
+    "explanation": "Correct answer: 5. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 98,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-099",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The purge valve opens to vent air and excess fuel any time the starter switch is placed in the IGNITION and START position...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 99,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-100",
+    "deckId": "systems-cai-questions",
+    "question": "AVGAS is an emergency fuel and continuous use AVGAS is limited to _____ hours between overhaul.",
+    "answer": "150",
+    "type": "multiple_choice",
+    "choices": [
+      "150",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 150. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 100,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-101",
+    "deckId": "systems-cai-questions",
+    "question": "The crossfeed valve is located on the outboard valve of the _____ wheel well.",
+    "answer": "Left",
+    "type": "multiple_choice",
+    "choices": [
+      "Left",
+      "Left squat switch",
+      "Left Line Select Key No.1",
+      "Select the left Line Select Key No. 2"
+    ],
+    "explanation": "Correct answer: Left. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 101,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-102",
+    "deckId": "systems-cai-questions",
+    "question": "While on a normal cross-country flight you suddenly get a flashing MASTER CAUTION light and a FUEL CROSSFEED annunciator light. Which of the following statements are true?",
+    "answer": "One of the boost pumps has failed",
+    "type": "multiple_choice",
+    "choices": [
+      "One of the boost pumps has failed",
+      "Abnormal generator paralleling exists; One of the current limiters has failed",
+      "The electric elevator trim has failed",
+      "Transfer pumps"
+    ],
+    "explanation": "Correct answer: One of the boost pumps has failed. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 102,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-103",
+    "deckId": "systems-cai-questions",
+    "question": "A failed transfer pump will leave up to _____ gallons of fuel trapped in the center section tank.",
+    "answer": "28",
+    "type": "multiple_choice",
+    "choices": [
+      "28",
+      "A flight plan adjustment may be in order since you just lost 28 gallons of usable fuel",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 28. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 103,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-104",
+    "deckId": "systems-cai-questions",
+    "question": "In the middle of a 4 hour cross-country, a RH TRANSFER annunciator illuminates. Following the proper procedures you find 600 lbs of fuel in the right wing (total) and 300 lbs of fuel in the right nacelle tank. When you position the transfer pump switch to OVERRIDE, the light remains on. Which of the following is most correct?",
+    "answer": "A flight plan adjustment may be in order since you just lost 28 gallons of usable fuel",
+    "type": "multiple_choice",
+    "choices": [
+      "A flight plan adjustment may be in order since you just lost 28 gallons of usable fuel",
+      "28",
+      "No buses will be deenergized",
+      "From the ALT knob on the Flight Guidance Panel"
+    ],
+    "explanation": "Correct answer: A flight plan adjustment may be in order since you just lost 28 gallons of usable fuel. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 104,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-105",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) To identify which boost pump has failed, after the crossfeed valve has opened, you should place the crossfeed switch in the OPEN position...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 105,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-106",
+    "deckId": "systems-cai-questions",
+    "question": "After a boost pump failure, a rapid climbout using suction lift will cause a gradual power loss on the affected engine beginning at approximately _____ feet.",
+    "answer": "13000",
+    "type": "multiple_choice",
+    "choices": [
+      "13000",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 13000. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 106,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-107",
+    "deckId": "systems-cai-questions",
+    "question": "While on a cross country with no divert fields, the left boost pump fails and the crossfeed opens. After an hour of flying in this condition, a significant fuel imbalance begins to develop. Which of the following is the best course of action?",
+    "answer": "Close the crossfeed valve and allow the engine on the high fuel side to suction lift",
+    "type": "multiple_choice",
+    "choices": [
+      "Close the crossfeed valve and allow the engine on the high fuel side to suction lift",
+      "The fuel drain collector tank is full; The battery is on",
+      "Safety valve",
+      "Multi-engine training"
+    ],
+    "explanation": "Correct answer: Close the crossfeed valve and allow the engine on the high fuel side to suction lift. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 107,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-108",
+    "deckId": "systems-cai-questions",
+    "question": "You may use suction lift for up to _____ hours before the engine-driven boost pump must be overhauled.",
+    "answer": "10",
+    "type": "multiple_choice",
+    "choices": [
+      "10",
+      "10; 99",
+      "What airspeed the aircraft will be at in ~10 seconds",
+      "7"
+    ],
+    "explanation": "Correct answer: 10. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 108,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-109",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following flight controls is NOT a primary flight control?",
+    "answer": "Wing flaps",
+    "type": "multiple_choice",
+    "choices": [
+      "Wing flaps",
+      "FLAP; WING FLAP MOTOR",
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Wing flaps. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 109,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-110",
+    "deckId": "systems-cai-questions",
+    "question": "The primary flight controls are normally (in the training mission) _____ operated but can also be operated by electric servo motors in the AP/YD mode.",
+    "answer": "Mechanically",
+    "type": "multiple_choice",
+    "choices": [
+      "Mechanically",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Mechanically. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 110,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-111",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) A Go Around button is located on both the pilot’s and the copilot’s yokes...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 111,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-112",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The rudder pedals are adjustable to an infinite number of positions to accommodate any size pilot...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 112,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-113",
+    "deckId": "systems-cai-questions",
+    "question": "You steer the nosewheel with the _____.",
+    "answer": "Rudder pedals",
+    "type": "multiple_choice",
+    "choices": [
+      "Rudder pedals",
+      "Rudder",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Rudder pedals. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 113,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-114",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following secondary controls are NOT installed on the T-44C?",
+    "answer": "Spoilers",
+    "type": "multiple_choice",
+    "choices": [
+      "Spoilers",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Spoilers. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 114,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-115",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) On the T-44C, wing flaps are considered a secondary flight control...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 115,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-116",
+    "deckId": "systems-cai-questions",
+    "question": "The elevator trim tab incorporates _____ action to increase the effective surface area thereby increasing the manual force required to deflect the elevator.",
+    "answer": "Anti-servo",
+    "type": "multiple_choice",
+    "choices": [
+      "Anti-servo",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Anti-servo. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 116,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-117",
+    "deckId": "systems-cai-questions",
+    "question": "In the event that both electric trim switches are activated simultaneously which switch would take priority?",
+    "answer": "Pilot’s",
+    "type": "multiple_choice",
+    "choices": [
+      "Pilot’s",
+      "A drift angle pointer that shows the pilot the aircraft’s course across the ground.",
+      "Pilot alternate static air",
+      "Tests are automatic when the pilot turns the V/UHF Transceiver on"
+    ],
+    "explanation": "Correct answer: Pilot’s. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 117,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-118",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) Aileron trim tabs are located on both ailerons to reduce the control pressure in the roll axis...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 118,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-119",
+    "deckId": "systems-cai-questions",
+    "question": "The aileron trim tab is adjusted by the trim wheel on the control pedestal with the amount of deflection indicated in relative units. Full travel of the control wheel is equivalent to _____ degrees of up and down tab movement.",
+    "answer": "15",
+    "type": "multiple_choice",
+    "choices": [
+      "15",
+      "15;1",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 15. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 119,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-120",
+    "deckId": "systems-cai-questions",
+    "question": "With the left engine inoperative, which direction should the rudder trim control wheel be turned?",
+    "answer": "Right",
+    "type": "multiple_choice",
+    "choices": [
+      "Right",
+      "Right squat switch",
+      "Right main uplock switch",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Right. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 120,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-121",
+    "deckId": "systems-cai-questions",
+    "question": "When the rudder trim control wheel is turned to the left which side of the rudder will the trim tab move to?",
+    "answer": "Right",
+    "type": "multiple_choice",
+    "choices": [
+      "Right",
+      "Right squat switch",
+      "Right main uplock switch",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Right. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 121,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-122",
+    "deckId": "systems-cai-questions",
+    "question": "The APPROACH position on the flap handle is equivalent to _____ percent of flap travel.",
+    "answer": "35",
+    "type": "multiple_choice",
+    "choices": [
+      "35",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 35. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 122,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-123",
+    "deckId": "systems-cai-questions",
+    "question": "The DOWN position on the flap handle is equivalent to _____ degrees.",
+    "answer": "43",
+    "type": "multiple_choice",
+    "choices": [
+      "43",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 43. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 123,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-124",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following CBs, when tripped, will prevent flap actuation?",
+    "answer": "FLAP; WING FLAP MOTOR",
+    "type": "multiple_choice",
+    "choices": [
+      "FLAP; WING FLAP MOTOR",
+      "Wing flaps",
+      "Deactivates the landing gear motor and prevents overtravel of the gear.",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: FLAP; WING FLAP MOTOR. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 124,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-125",
+    "deckId": "systems-cai-questions",
+    "question": "The aircraft should never be towed with the _____ installed as serious steering linkage damage can result.",
+    "answer": "Rudder",
+    "type": "multiple_choice",
+    "choices": [
+      "Rudder",
+      "Rudder pedals",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Rudder. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 125,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-126",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following items is NOT positively locked by the flight control lock?",
+    "answer": "Wing flaps",
+    "type": "multiple_choice",
+    "choices": [
+      "Wing flaps",
+      "FLAP; WING FLAP MOTOR",
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Wing flaps. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 126,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-127",
+    "deckId": "systems-cai-questions",
+    "question": "The landing gear system is retractable, tricycle type and _____ operated.",
+    "answer": "Electrically",
+    "type": "multiple_choice",
+    "choices": [
+      "Electrically",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Electrically. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 127,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-128",
+    "deckId": "systems-cai-questions",
+    "question": "To prevent coasting and overtravel of the landing gear, the T-44C uses which of the following?",
+    "answer": "Dynamic braking; Limit switches",
+    "type": "multiple_choice",
+    "choices": [
+      "Dynamic braking; Limit switches",
+      "Activate the emergency braking system",
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Dynamic braking; Limit switches. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 128,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-129",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following situations will NOT illuminate the two red bulbs in the landing gear control switch?",
+    "answer": "Power levers above the 79% switches, gear up, approach flaps",
+    "type": "multiple_choice",
+    "choices": [
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "The tests are automatic upon power up",
+      "An error message or code appears on the identification screen after power up.",
+      "Wing flaps"
+    ],
+    "explanation": "Correct answer: Power levers above the 79% switches, gear up, approach flaps. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 129,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-130",
+    "deckId": "systems-cai-questions",
+    "question": "Normal landing gear extension time is _____ to _____ seconds.",
+    "answer": "4; 6",
+    "type": "multiple_choice",
+    "choices": [
+      "4; 6",
+      "4",
+      "387.6; 384",
+      "Select the ENT key, then the 4 key, followed by the ENT key"
+    ],
+    "explanation": "Correct answer: 4; 6. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 130,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-131",
+    "deckId": "systems-cai-questions",
+    "question": "Under which of the following conditions will the red WHEELS UP light and the light in the gear handle illuminate simultaneously?",
+    "answer": "Both power levers below the 79% N1 switch with the gear up; Flaps extended beyond the approach position with the gear up",
+    "type": "multiple_choice",
+    "choices": [
+      "Both power levers below the 79% N1 switch with the gear up; Flaps extended beyond the approach position with the gear up",
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "The tests are automatic upon power up",
+      "The prop syn switch is moved to the OFF position"
+    ],
+    "explanation": "Correct answer: Both power levers below the 79% N1 switch with the gear up; Flaps extended beyond the approach position with the gear up. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 131,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-132",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) With the flaps up in flight, the WHEELS UP light on the glareshield can be extinguished by pressing the WARN HORN SILENCE button on the copilot subpanel...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 132,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-133",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following switches prevents the landing gear from being retracted on the ground?",
+    "answer": "Right squat switch",
+    "type": "multiple_choice",
+    "choices": [
+      "Right squat switch",
+      "Left squat switch",
+      "Right main uplock switch",
+      "Right"
+    ],
+    "explanation": "Correct answer: Right squat switch. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 133,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-134",
+    "deckId": "systems-cai-questions",
+    "question": "Which switch opens the ambient air solenoids in flight and allows the cabin to pressurize?",
+    "answer": "Left squat switch",
+    "type": "multiple_choice",
+    "choices": [
+      "Left squat switch",
+      "Right squat switch",
+      "Left",
+      "Bleed Air Valve switch"
+    ],
+    "explanation": "Correct answer: Left squat switch. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 134,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-135",
+    "deckId": "systems-cai-questions",
+    "question": "If the PROP SYNC annunciator light illuminates when the prop sync switch is placed to the ON position, which landing gear switch is OPEN?",
+    "answer": "Right main uplock switch",
+    "type": "multiple_choice",
+    "choices": [
+      "Right main uplock switch",
+      "Right squat switch",
+      "Right",
+      "Left squat switch"
+    ],
+    "explanation": "Correct answer: Right main uplock switch. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 135,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-136",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) While holding the electric heater switch in the GRD MAX position, the generator load remains the same as the generator load with the switch in the NORM position. This is an indication of the left main gear in the up position...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 136,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-137",
+    "deckId": "systems-cai-questions",
+    "question": "The landing gear up limit switch does which of the following functions?",
+    "answer": "Deactivates the g-meter when the landing gear is extended",
+    "type": "multiple_choice",
+    "choices": [
+      "Deactivates the g-meter when the landing gear is extended",
+      "Deactivates the landing gear motor and prevents overtravel of the gear.",
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Deactivates the g-meter when the landing gear is extended. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 137,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-138",
+    "deckId": "systems-cai-questions",
+    "question": "The landing gear down limit switch does which of the following functions?",
+    "answer": "Deactivates the landing gear motor and prevents overtravel of the gear.",
+    "type": "multiple_choice",
+    "choices": [
+      "Deactivates the landing gear motor and prevents overtravel of the gear.",
+      "Deactivates the g-meter when the landing gear is extended",
+      "FLAP; WING FLAP MOTOR",
+      "Power levers above the 79% switches, gear up, approach flaps"
+    ],
+    "explanation": "Correct answer: Deactivates the landing gear motor and prevents overtravel of the gear.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 138,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-139",
+    "deckId": "systems-cai-questions",
+    "question": "The recommended airspeed for manually extending the landing gear is _____ KIAS.",
+    "answer": "120",
+    "type": "multiple_choice",
+    "choices": [
+      "120",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 120. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 139,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-140",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) After takeoff on a long cross-country, a failure of the electric motor leaves the landing gear down and locked. Under these circumstances manual retraction of the landing gear is possible...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 140,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-141",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) With a loss of brakes while attempting to taxi the pilot should activate the emergency air brake system to bring the aircraft to a stop...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 141,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-142",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following steps is NOT a proper procedure to be performed in the event of a wheel brake failure?",
+    "answer": "Activate the emergency braking system",
+    "type": "multiple_choice",
+    "choices": [
+      "Activate the emergency braking system",
+      "Dynamic braking; Limit switches",
+      "The oil system capacity is 20 qts",
+      "3; 1"
+    ],
+    "explanation": "Correct answer: Activate the emergency braking system. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 142,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-143",
+    "deckId": "systems-cai-questions",
+    "question": "The amount of nose wheel steering available by using the rudder pedals only (no brakes) is _____ deg left and _____ deg right.",
+    "answer": "12; 14",
+    "type": "multiple_choice",
+    "choices": [
+      "12; 14",
+      "14",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 12; 14. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 143,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-144",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) While in flight, pressing the rudder pedals will move the nose wheel slightly within the wheel well...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 144,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-145",
+    "deckId": "systems-cai-questions",
+    "question": "The pressurization control system controls only the _____ of air from the pressure vessel to achieve a pressure differential.",
+    "answer": "Outflow",
+    "type": "multiple_choice",
+    "choices": [
+      "Outflow",
+      "Outflow valve; Safety valve",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Outflow. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 145,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-146",
+    "deckId": "systems-cai-questions",
+    "question": "Air used to pressure the main cabin is taken from which of the following areas?",
+    "answer": "Bleed air from the compressor section and ambient air",
+    "type": "multiple_choice",
+    "choices": [
+      "Bleed air from the compressor section and ambient air",
+      "Bleed Air Valve switch",
+      "Pilot alternate static air",
+      "When an ILS/DME is from a co-located VOR"
+    ],
+    "explanation": "Correct answer: Bleed air from the compressor section and ambient air. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 146,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-147",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following components contain a preadjusted valve to ensure that the cabin pressure differential does not exceed 4.9 psi?",
+    "answer": "Safety valve",
+    "type": "multiple_choice",
+    "choices": [
+      "Safety valve",
+      "Outflow valve; Safety valve",
+      "Bleed Air Valve switch",
+      "Close the crossfeed valve and allow the engine on the high fuel side to suction lift"
+    ],
+    "explanation": "Correct answer: Safety valve. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 147,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-148",
+    "deckId": "systems-cai-questions",
+    "question": "The rate knob on the cabin pressure controller allows the operator to control the cabin rate of climb from _____ fpm to _____ fpm.",
+    "answer": "50; 2000",
+    "type": "multiple_choice",
+    "choices": [
+      "50; 2000",
+      "50’ 2.9”",
+      "The battery has a charge that is less than 50%",
+      "7"
+    ],
+    "explanation": "Correct answer: 50; 2000. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 148,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-149",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following components incorporate a negative relief valve to ensure that the cabin pressure differential remains positive?",
+    "answer": "Outflow valve; Safety valve",
+    "type": "multiple_choice",
+    "choices": [
+      "Outflow valve; Safety valve",
+      "Safety valve",
+      "Outflow",
+      "Bleed Air Valve switch"
+    ],
+    "explanation": "Correct answer: Outflow valve; Safety valve. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 149,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-150",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) Moving the cabin pressure controller switch to the DUMP position will open the safety valve and completely relieve all cabin pressure...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 150,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-151",
+    "deckId": "systems-cai-questions",
+    "question": "Prior to takeoff, with both engines running, the safety valve is in the _____ position, and the outflow valve is in the _____ position.",
+    "answer": "Open; closed",
+    "type": "multiple_choice",
+    "choices": [
+      "Open; closed",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Open; closed. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 151,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-152",
+    "deckId": "systems-cai-questions",
+    "question": "To avoid excessive pressure bump after takeoff, the _____ Landing Gear Squat Switch opens to remove electrical power from the Preset and Safety Valve Solenoid actuates a time delay relay.",
+    "answer": "Left",
+    "type": "multiple_choice",
+    "choices": [
+      "Left",
+      "Left squat switch",
+      "Left Line Select Key No.1",
+      "Select the left Line Select Key No. 2"
+    ],
+    "explanation": "Correct answer: Left. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 152,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-153",
+    "deckId": "systems-cai-questions",
+    "question": "How many heating elements are activated in flight with the Electric Heat Switch in the NORM position?",
+    "answer": "4",
+    "type": "multiple_choice",
+    "choices": [
+      "4",
+      "4; 6",
+      "Select the ENT key, then the 4 key, followed by the ENT key",
+      "7"
+    ],
+    "explanation": "Correct answer: 4. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 153,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-154",
+    "deckId": "systems-cai-questions",
+    "question": "The switch that actuates a solenoid in the flow control unit of the engine to bring warm compressed air to the cabin is?",
+    "answer": "Bleed Air Valve switch",
+    "type": "multiple_choice",
+    "choices": [
+      "Bleed Air Valve switch",
+      "Bleed air from the compressor section and ambient air",
+      "Safety valve",
+      "Left squat switch"
+    ],
+    "explanation": "Correct answer: Bleed Air Valve switch. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 154,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-155",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) With the Mode Selector switch in the AUTO position, moving the MANUAL TEMP INCR/DECR switch will have no effect on the cabin temp...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 155,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-156",
+    "deckId": "systems-cai-questions",
+    "question": "On a very cold day, maximum heating while on the ground may be obtained by positioning the electric heat switch in which of the following positions?",
+    "answer": "GRD MAX",
+    "type": "multiple_choice",
+    "choices": [
+      "GRD MAX",
+      "Max allowable power",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: GRD MAX. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 156,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-157",
+    "deckId": "systems-cai-questions",
+    "question": "While operating on a cold winter morning with the electric heat on, your aircraft encounters icing conditions. Which of the following items, when turned on, will secure the electric heater?",
+    "answer": "Windshield heat",
+    "type": "multiple_choice",
+    "choices": [
+      "Windshield heat",
+      "Windshield heat; Windshield wipers",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Windshield heat. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 157,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-158",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) To prevent electrical system overload from occurring, the Electric Heater will be locked out if either the windshield heat, prop deice, and engine lip boot heat are operated simultaneously with the electric heater...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 158,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-159",
+    "deckId": "systems-cai-questions",
+    "question": "The oxygen supply cylinder is located behind the aft pressure bulkhead and has a maximum capacity of _____ cubic feet.",
+    "answer": "49",
+    "type": "multiple_choice",
+    "choices": [
+      "49",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 49. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 159,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-160",
+    "deckId": "systems-cai-questions",
+    "question": "When not in use the diluter demand regulator masks should be stowed with the regulator lever in which of the following positions?",
+    "answer": "100%",
+    "type": "multiple_choice",
+    "choices": [
+      "100%",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 100%. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 160,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-161",
+    "deckId": "systems-cai-questions",
+    "question": "When the windshield heat is activated a controller will maintain a windshield surface temperature of _____°F.",
+    "answer": "95",
+    "type": "multiple_choice",
+    "choices": [
+      "95",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 95. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 161,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-162",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following indications will you notice on the engine instruments when the ice vanes are extended in flight?",
+    "answer": "Decrease in torque, increase in ITT",
+    "type": "multiple_choice",
+    "choices": [
+      "Decrease in torque, increase in ITT",
+      "Oil pressure will be increased in the prop dome and blade angle will decrease",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Decrease in torque, increase in ITT. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 162,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-163",
+    "deckId": "systems-cai-questions",
+    "question": "During the propeller deice ground test, you notice during the third cycle that the amperage is 6 amps. Assuming that the first cycle powered the RH prop outboard segments, which of the following statements is correct?",
+    "answer": "Two outboard segments on the LH prop are inoperative",
+    "type": "multiple_choice",
+    "choices": [
+      "Two outboard segments on the LH prop are inoperative",
+      "Attempt to adjust prop RPM",
+      "The prop levers full forward",
+      "An ID is enunciated on the RTU"
+    ],
+    "explanation": "Correct answer: Two outboard segments on the LH prop are inoperative. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 163,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-164",
+    "deckId": "systems-cai-questions",
+    "question": "Which of the following items when activated will NOT cause the standby compass to display invalid magnetic headings?",
+    "answer": "Propeller deice",
+    "type": "multiple_choice",
+    "choices": [
+      "Propeller deice",
+      "Propeller pitch",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Propeller deice. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 164,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-165",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The windshield anti-ice heat must be secured in order for the standby wet compass to provide accurate heading information...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 165,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-166",
+    "deckId": "systems-cai-questions",
+    "question": "With the left engine failed in icing conditions, the pneumatic system will _____.",
+    "answer": "Work normally",
+    "type": "multiple_choice",
+    "choices": [
+      "Work normally",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Work normally. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 166,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-167",
+    "deckId": "systems-cai-questions",
+    "question": "The ESIS has an _____ that connects to the aircraft Pitot-Static System and provides baro corrected altitude, airspeed, mach number, and vertical speed information.",
+    "answer": "Internal data computer",
+    "type": "multiple_choice",
+    "choices": [
+      "Internal data computer",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Internal data computer. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 167,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-168",
+    "deckId": "systems-cai-questions",
+    "question": "What provides static air to the air data computer if the primary static ports become blocked?",
+    "answer": "Pilot alternate static air",
+    "type": "multiple_choice",
+    "choices": [
+      "Pilot alternate static air",
+      "Pilot’s",
+      "Bleed Air Valve switch",
+      "Bleed air from the compressor section and ambient air"
+    ],
+    "explanation": "Correct answer: Pilot alternate static air. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 168,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-169",
+    "deckId": "systems-cai-questions",
+    "question": "What does the trend vector show on the ASI?",
+    "answer": "What airspeed the aircraft will be at in ~10 seconds",
+    "type": "multiple_choice",
+    "choices": [
+      "What airspeed the aircraft will be at in ~10 seconds",
+      "No buses will be deenergized",
+      "Oil pressure will be increased in the prop dome and blade angle will decrease",
+      "A configuration error page on the RTu will display or the RTU displays will be blank"
+    ],
+    "explanation": "Correct answer: What airspeed the aircraft will be at in ~10 seconds. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 169,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-170",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) the airspeed tape auto adjusts and shows the V /M airspeed for the current altitude the MO MO aircraft is at...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 170,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-171",
+    "deckId": "systems-cai-questions",
+    "question": "The airspeed tape has 4 fixed airspeed references that do not change. From the list below, select two fo those airspeeds...",
+    "answer": "Vfe Dn; Vfe App",
+    "type": "multiple_choice",
+    "choices": [
+      "Vfe Dn; Vfe App",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Vfe Dn; Vfe App. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 171,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-172",
+    "deckId": "systems-cai-questions",
+    "question": "What is the significance of the bar under the triangle on top of the attitude indicator as marked by the yellow arrow?",
+    "answer": "It is a slip/skid indicator that has replaced the conventional “ball” in an inclinometer",
+    "type": "multiple_choice",
+    "choices": [
+      "It is a slip/skid indicator that has replaced the conventional “ball” in an inclinometer",
+      "The battery has a charge that is less than 50%",
+      "Yaw Damper has been turned on.",
+      "One of the boost pumps has failed"
+    ],
+    "explanation": "Correct answer: It is a slip/skid indicator that has replaced the conventional “ball” in an inclinometer. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 172,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-173",
+    "deckId": "systems-cai-questions",
+    "question": "What occurs when the attitude indicator exceeds +30° nose up or -20° nose down?",
+    "answer": "Excessive pitch chevrons will appear on the attitude indicator",
+    "type": "multiple_choice",
+    "choices": [
+      "Excessive pitch chevrons will appear on the attitude indicator",
+      "A configuration error page on the RTu will display or the RTU displays will be blank",
+      "Propeller pitch",
+      "The starter will energize"
+    ],
+    "explanation": "Correct answer: Excessive pitch chevrons will appear on the attitude indicator. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 173,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-174",
+    "deckId": "systems-cai-questions",
+    "question": "When does the declutter function occur on the ADI?",
+    "answer": "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°",
+    "type": "multiple_choice",
+    "choices": [
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°",
+      "20",
+      "30",
+      "30 minutes"
+    ],
+    "explanation": "Correct answer: When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 174,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-175",
+    "deckId": "systems-cai-questions",
+    "question": "How does the pilot change the altitude assignment in the pre-select altitude window?",
+    "answer": "From the ALT knob on the Flight Guidance Panel",
+    "type": "multiple_choice",
+    "choices": [
+      "From the ALT knob on the Flight Guidance Panel",
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN",
+      "Radio panel lights",
+      "An ID is enunciated on the RTU"
+    ],
+    "explanation": "Correct answer: From the ALT knob on the Flight Guidance Panel. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 175,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-176",
+    "deckId": "systems-cai-questions",
+    "question": "The pilot notices a yellow line under the altimeter setting on the pilot’s PFD. What does this yellow line indicate?",
+    "answer": "The pilot and co-pilot’s altimeter settings are different by more than .02 inHg on each respective PFD",
+    "type": "multiple_choice",
+    "choices": [
+      "The pilot and co-pilot’s altimeter settings are different by more than .02 inHg on each respective PFD",
+      "Pilot’s",
+      "By selecting TEST on the Radar menu",
+      "Tests are automatic when the pilot turns the V/UHF Transceiver on"
+    ],
+    "explanation": "Correct answer: The pilot and co-pilot’s altimeter settings are different by more than .02 inHg on each respective PFD. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 176,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-177",
+    "deckId": "systems-cai-questions",
+    "question": "When does radio altitude start to come into view on the ADI?",
+    "answer": "2500 ft AGL",
+    "type": "multiple_choice",
+    "choices": [
+      "2500 ft AGL",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 2500 ft AGL. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 177,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-178",
+    "deckId": "systems-cai-questions",
+    "question": "At what altitude does the brown scale, indicating the ground, come into view on the altimeter tape?",
+    "answer": "270’",
+    "type": "multiple_choice",
+    "choices": [
+      "270’",
+      "7",
+      "1",
+      "2"
+    ],
+    "explanation": "Correct answer: 270’. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 178,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-179",
+    "deckId": "systems-cai-questions",
+    "question": "What does the blue bar indicate on the altimeter tape?",
+    "answer": "Decision height; Minimum descent altitude",
+    "type": "multiple_choice",
+    "choices": [
+      "Decision height; Minimum descent altitude",
+      "Sets the FD command bars to the current aircraft altitude",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Decision height; Minimum descent altitude. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 179,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-180",
+    "deckId": "systems-cai-questions",
+    "question": "What does the green circle represent on the HSI?",
+    "answer": "A drift angle pointer that shows the pilot the aircraft’s course across the ground.",
+    "type": "multiple_choice",
+    "choices": [
+      "A drift angle pointer that shows the pilot the aircraft’s course across the ground.",
+      "Pilot’s",
+      "Pilot alternate static air",
+      "The battery has a charge that is less than 50%"
+    ],
+    "explanation": "Correct answer: A drift angle pointer that shows the pilot the aircraft’s course across the ground.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 180,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-181",
+    "deckId": "systems-cai-questions",
+    "question": "How does the pilot test the Weather Radar?",
+    "answer": "By selecting TEST on the Radar menu",
+    "type": "multiple_choice",
+    "choices": [
+      "By selecting TEST on the Radar menu",
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN",
+      "By selecting the adjacent Line Select Key twice",
+      "An ID is enunciated on the RTU"
+    ],
+    "explanation": "Correct answer: By selecting TEST on the Radar menu. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 181,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-182",
+    "deckId": "systems-cai-questions",
+    "question": "How does the pilot bring up the Radar menu?",
+    "answer": "By selecting the RADAR key on the DCP; By selecting the right LSK 2 key labeled RADAR on the PFD",
+    "type": "multiple_choice",
+    "choices": [
+      "By selecting the RADAR key on the DCP; By selecting the right LSK 2 key labeled RADAR on the PFD",
+      "By selecting TEST on the Radar menu",
+      "By selecting the adjacent Line Select Key twice",
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN"
+    ],
+    "explanation": "Correct answer: By selecting the RADAR key on the DCP; By selecting the right LSK 2 key labeled RADAR on the PFD. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 182,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-183",
+    "deckId": "systems-cai-questions",
+    "question": "What happens to the Weather Radar 60 seconds after the aircraft has landed if it was on and transmitting in flight?",
+    "answer": "Automatically goes to STBY",
+    "type": "multiple_choice",
+    "choices": [
+      "Automatically goes to STBY",
+      "The autopilot disconnects; The FD goes to wings level and 7° nose up",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Automatically goes to STBY. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 183,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-184",
+    "deckId": "systems-cai-questions",
+    "question": "What color on the Weather Radar display represents the most precipitation?",
+    "answer": "Magenta",
+    "type": "multiple_choice",
+    "choices": [
+      "Magenta",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Magenta. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 184,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-185",
+    "deckId": "systems-cai-questions",
+    "question": "What color on the Weather Radar display represents the least amount of precipitation?",
+    "answer": "Green",
+    "type": "multiple_choice",
+    "choices": [
+      "Green",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Green. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 185,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-186",
+    "deckId": "systems-cai-questions",
+    "question": "What is the minimum time the ESIS will operate with 50% charge?",
+    "answer": "30 minutes",
+    "type": "multiple_choice",
+    "choices": [
+      "30 minutes",
+      "30",
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°",
+      "7"
+    ],
+    "explanation": "Correct answer: 30 minutes. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 186,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-187",
+    "deckId": "systems-cai-questions",
+    "question": "What NAV source is the ESIS configured to receive NAV information from when selected from the submenu?",
+    "answer": "NAV1",
+    "type": "multiple_choice",
+    "choices": [
+      "NAV1",
+      "The NAV1 Main Display Page on the RTU",
+      "The Preset Page which is accessed from the NAV1 Main Display Page",
+      "It is automatic when an ILS frequency is tuned into the NAV1 receiver"
+    ],
+    "explanation": "Correct answer: NAV1. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 187,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-188",
+    "deckId": "systems-cai-questions",
+    "question": "How does the pilot bring up the CDI and glide slope indicator on the ESIS?",
+    "answer": "It is automatic when an ILS frequency is tuned into the NAV1 receiver",
+    "type": "multiple_choice",
+    "choices": [
+      "It is automatic when an ILS frequency is tuned into the NAV1 receiver",
+      "NAV1",
+      "The tests are automatic upon power up",
+      "The NAV1 Main Display Page on the RTU"
+    ],
+    "explanation": "Correct answer: It is automatic when an ILS frequency is tuned into the NAV1 receiver. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 188,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-189",
+    "deckId": "systems-cai-questions",
+    "question": "Select the functions of the adjustment knob on the ESIS when the Menu page is not displayed.",
+    "answer": "When turned it adjusts the barometric pressure setting; When pushed it sets standard barometric setting",
+    "type": "multiple_choice",
+    "choices": [
+      "When turned it adjusts the barometric pressure setting; When pushed it sets standard barometric setting",
+      "Yaw Damper has been turned on.",
+      "Sets the FD command bars to the current aircraft altitude",
+      "It is automatic when an ILS frequency is tuned into the NAV1 receiver"
+    ],
+    "explanation": "Correct answer: When turned it adjusts the barometric pressure setting; When pushed it sets standard barometric setting. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 189,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-190",
+    "deckId": "systems-cai-questions",
+    "question": "Select all the functions of the adjustment knob on the ESIS after the menu button has been selected.",
+    "answer": "The knob is pushed to select a menu item; The knob is turned to scroll through the menu items",
+    "type": "multiple_choice",
+    "choices": [
+      "The knob is pushed to select a menu item; The knob is turned to scroll through the menu items",
+      "Select the MAN key",
+      "Left Line Select Key No.1",
+      "Yaw Damper has been turned on."
+    ],
+    "explanation": "Correct answer: The knob is pushed to select a menu item; The knob is turned to scroll through the menu items. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 190,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-191",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) For flight, the proper position for the ESIS ON/ARMED/OFF switch is OFF until an electrical problem is experienced, at which time the pilot can select the ON/ARM position...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 191,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-192",
+    "deckId": "systems-cai-questions",
+    "question": "How is the battery source tested on the ESIS?",
+    "answer": "By selecting the ON/ARMED/OFF switch to TEST and ensuring the AUX TEST light illuminates for 5; seconds or more.",
+    "type": "multiple_choice",
+    "choices": [
+      "By selecting the ON/ARMED/OFF switch to TEST and ensuring the AUX TEST light illuminates for 5; seconds or more.",
+      "By selecting TEST on the Radar menu",
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN",
+      "Only when a red annunciator light illuminates"
+    ],
+    "explanation": "Correct answer: By selecting the ON/ARMED/OFF switch to TEST and ensuring the AUX TEST light illuminates for 5; seconds or more.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 192,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-193",
+    "deckId": "systems-cai-questions",
+    "question": "The AUX BATT switch is moved to the TEST position and AUX TEST light illuminates for 2 seconds. What does this indicate?",
+    "answer": "The battery has a charge that is less than 50%",
+    "type": "multiple_choice",
+    "choices": [
+      "The battery has a charge that is less than 50%",
+      "It is a slip/skid indicator that has replaced the conventional “ball” in an inclinometer",
+      "50’ 2.9”",
+      "50; 2000"
+    ],
+    "explanation": "Correct answer: The battery has a charge that is less than 50%. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 193,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-194",
+    "deckId": "systems-cai-questions",
+    "question": "How is the actual ESIS system tested?",
+    "answer": "The tests are automatic upon power up",
+    "type": "multiple_choice",
+    "choices": [
+      "The tests are automatic upon power up",
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "Tests are automatic when the pilot turns the V/UHF Transceiver on",
+      "An error message or code appears on the identification screen after power up."
+    ],
+    "explanation": "Correct answer: The tests are automatic upon power up. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 194,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-195",
+    "deckId": "systems-cai-questions",
+    "question": "How does the pilot know when the ESIS failed a test?",
+    "answer": "An error message or code appears on the identification screen after power up.",
+    "type": "multiple_choice",
+    "choices": [
+      "An error message or code appears on the identification screen after power up.",
+      "The tests are automatic upon power up",
+      "Power levers above the 79% switches, gear up, approach flaps",
+      "A configuration error page on the RTu will display or the RTU displays will be blank"
+    ],
+    "explanation": "Correct answer: An error message or code appears on the identification screen after power up.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 195,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-196",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) It is important that the aircraft is not moved while the ALIGNING countdown timer is displayed and counting down...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 196,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-197",
+    "deckId": "systems-cai-questions",
+    "question": "What would a pilot see if the airspeed portion of the ESIS failed?",
+    "answer": "Depending on what has failed on the airspeed tape:; A red X over a blanked out airspeed tape and window; ii. A red boxed IAS over the airspeed display",
+    "type": "multiple_choice",
+    "choices": [
+      "Depending on what has failed on the airspeed tape:; A red X over a blanked out airspeed tape and window; ii. A red boxed IAS over the airspeed display",
+      "Yaw Damper has been turned on.",
+      "One of the boost pumps has failed",
+      "The NAV1 Main Display Page on the RTU"
+    ],
+    "explanation": "Correct answer: Depending on what has failed on the airspeed tape:; A red X over a blanked out airspeed tape and window; ii. A red boxed IAS over the airspeed display. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 197,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-198",
+    "deckId": "systems-cai-questions",
+    "question": "How must the pilot react to this warning on the ESIS?",
+    "answer": "The pilot needs to recycle the power to the ESIS in the air, but only if in straight and level, un-accelerated; flight",
+    "type": "multiple_choice",
+    "choices": [
+      "The pilot needs to recycle the power to the ESIS in the air, but only if in straight and level, un-accelerated; flight",
+      "Pilot alternate static air",
+      "False; Only if a prop linkage fails",
+      "Pilot’s"
+    ],
+    "explanation": "Correct answer: The pilot needs to recycle the power to the ESIS in the air, but only if in straight and level, un-accelerated; flight. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 198,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-199",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The needle on the turn and slip indicator is called an inclinometer...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 199,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-200",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The standby compass is used for emergencies only...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 200,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-201",
+    "deckId": "systems-cai-questions",
+    "question": "What items need to be turned off to ensure accurate reading from the magnetic compass?",
+    "answer": "Windshield heat; Windshield wipers",
+    "type": "multiple_choice",
+    "choices": [
+      "Windshield heat; Windshield wipers",
+      "Windshield heat",
+      "3; 1",
+      "15;1"
+    ],
+    "explanation": "Correct answer: Windshield heat; Windshield wipers. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 201,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-202",
+    "deckId": "systems-cai-questions",
+    "question": "Select the correct statement(s).",
+    "answer": "The Autopilot System allows automatic control of the aircraft through two axes of the aircraft; The Autopilot also includes automatic electric trim",
+    "type": "multiple_choice",
+    "choices": [
+      "The Autopilot System allows automatic control of the aircraft through two axes of the aircraft; The Autopilot also includes automatic electric trim",
+      "The electric elevator trim has failed",
+      "Generator control",
+      "Starter control unit"
+    ],
+    "explanation": "Correct answer: The Autopilot System allows automatic control of the aircraft through two axes of the aircraft; The Autopilot also includes automatic electric trim. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 202,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-203",
+    "deckId": "systems-cai-questions",
+    "question": "How does the pilot know that an IDENT transmission is being sent from the aircraft’s transponder?",
+    "answer": "An ID is enunciated on the RTU",
+    "type": "multiple_choice",
+    "choices": [
+      "An ID is enunciated on the RTU",
+      "The NAV1 Main Display Page on the RTU",
+      "A configuration error page on the RTu will display or the RTU displays will be blank",
+      "Yaw Damper has been turned on."
+    ],
+    "explanation": "Correct answer: An ID is enunciated on the RTU. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 203,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-204",
+    "deckId": "systems-cai-questions",
+    "question": "When would a pilot utilize the DME Hold function on the RTU?",
+    "answer": "When an ILS/DME is from a co-located VOR",
+    "type": "multiple_choice",
+    "choices": [
+      "When an ILS/DME is from a co-located VOR",
+      "From the ALT knob on the Flight Guidance Panel",
+      "Prevent two generators from operating in parallel",
+      "Bleed air from the compressor section and ambient air"
+    ],
+    "explanation": "Correct answer: When an ILS/DME is from a co-located VOR. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 204,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-205",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) The NAV ½ Function Key on the RTU selects both COMM2 and NAV2 for tuning...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 205,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-206",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) in order to change a frequency in the RTU the frequency must be in a tune window...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 206,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-207",
+    "deckId": "systems-cai-questions",
+    "question": "From the Top Level Page of the RTU, how is each subcomponent Main Display Page displayed?",
+    "answer": "By selecting the adjacent Line Select Key twice",
+    "type": "multiple_choice",
+    "choices": [
+      "By selecting the adjacent Line Select Key twice",
+      "Left Line Select Key No.1",
+      "Select the left Line Select Key No. 2",
+      "Select the ENT key, then the 4 key, followed by the ENT key"
+    ],
+    "explanation": "Correct answer: By selecting the adjacent Line Select Key twice. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 207,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-208",
+    "deckId": "systems-cai-questions",
+    "question": "To select the active communication frequency in use on the RTU, what key must be selected?",
+    "answer": "Left Line Select Key No.1",
+    "type": "multiple_choice",
+    "choices": [
+      "Left Line Select Key No.1",
+      "Select the left Line Select Key No. 2",
+      "By selecting the adjacent Line Select Key twice",
+      "Select the MAN key"
+    ],
+    "explanation": "Correct answer: Left Line Select Key No.1. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 208,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-209",
+    "deckId": "systems-cai-questions",
+    "question": "How many preset communication frequencies can the COMM1 radio hold?",
+    "answer": "20",
+    "type": "multiple_choice",
+    "choices": [
+      "20",
+      "The oil system capacity is 20 qts",
+      "When pitch exceeds -20°; When pitch exceeds +30°; When roll exceeds 65°",
+      "7"
+    ],
+    "explanation": "Correct answer: 20. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 209,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-210",
+    "deckId": "systems-cai-questions",
+    "question": "How can the pilot use preset frequencies stored in the RTU’s COm memory?",
+    "answer": "The pilot tunes the preset number into the radio with preset tune mode enabled",
+    "type": "multiple_choice",
+    "choices": [
+      "The pilot tunes the preset number into the radio with preset tune mode enabled",
+      "Select the PRE key to put the V/UHF Transceiver into preset mode.",
+      "Pilot’s",
+      "Radio panel lights"
+    ],
+    "explanation": "Correct answer: The pilot tunes the preset number into the radio with preset tune mode enabled. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 210,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-211",
+    "deckId": "systems-cai-questions",
+    "question": "Where must a pilot go to change the sensitivity level of the marker beacons?",
+    "answer": "The NAV1 Main Display Page on the RTU",
+    "type": "multiple_choice",
+    "choices": [
+      "The NAV1 Main Display Page on the RTU",
+      "The Preset Page which is accessed from the NAV1 Main Display Page",
+      "A configuration error page on the RTu will display or the RTU displays will be blank",
+      "An ID is enunciated on the RTU"
+    ],
+    "explanation": "Correct answer: The NAV1 Main Display Page on the RTU. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 211,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-212",
+    "deckId": "systems-cai-questions",
+    "question": "From where can the pilot change the navigation frequencies for NAV1 that is stored in the RTU’s memory?",
+    "answer": "The Preset Page which is accessed from the NAV1 Main Display Page",
+    "type": "multiple_choice",
+    "choices": [
+      "The Preset Page which is accessed from the NAV1 Main Display Page",
+      "The NAV1 Main Display Page on the RTU",
+      "A configuration error page on the RTu will display or the RTU displays will be blank",
+      "NAV1"
+    ],
+    "explanation": "Correct answer: The Preset Page which is accessed from the NAV1 Main Display Page. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 212,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-213",
+    "deckId": "systems-cai-questions",
+    "question": "What is the first step if the pilot wanted to directly tune the active NAV1 frequency?",
+    "answer": "Select the left Line Select Key No. 2",
+    "type": "multiple_choice",
+    "choices": [
+      "Select the left Line Select Key No. 2",
+      "Left Line Select Key No.1",
+      "By selecting the adjacent Line Select Key twice",
+      "Select the MAN key"
+    ],
+    "explanation": "Correct answer: Select the left Line Select Key No. 2. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 213,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-214",
+    "deckId": "systems-cai-questions",
+    "question": "How is the RTU system tested?",
+    "answer": "System is automatic when power is applied to the RTU system; By selecting the TEST button on each individual component’s control layer that comprises the RTU; system",
+    "type": "multiple_choice",
+    "choices": [
+      "System is automatic when power is applied to the RTU system; By selecting the TEST button on each individual component’s control layer that comprises the RTU; system",
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN",
+      "By selecting TEST on the Radar menu",
+      "An ID is enunciated on the RTU"
+    ],
+    "explanation": "Correct answer: System is automatic when power is applied to the RTU system; By selecting the TEST button on each individual component’s control layer that comprises the RTU; system. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 214,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-215",
+    "deckId": "systems-cai-questions",
+    "question": "What indications are shown if the RTU system does not successfully complete the pre-flight test?",
+    "answer": "A configuration error page on the RTu will display or the RTU displays will be blank",
+    "type": "multiple_choice",
+    "choices": [
+      "A configuration error page on the RTu will display or the RTU displays will be blank",
+      "The NAV1 Main Display Page on the RTU",
+      "No buses will be deenergized",
+      "An ID is enunciated on the RTU"
+    ],
+    "explanation": "Correct answer: A configuration error page on the RTu will display or the RTU displays will be blank. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 215,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-216",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) A successful self test of the RTU is indicated to the pilot when the normal RTU display comes into view...",
+    "answer": "True",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: True. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 216,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-217",
+    "deckId": "systems-cai-questions",
+    "question": "When would the pilot “acknowledge” when using the Squelch/Acknowledge switch?",
+    "answer": "To acknowledge errors shown on the display",
+    "type": "multiple_choice",
+    "choices": [
+      "To acknowledge errors shown on the display",
+      "The NAV1 Main Display Page on the RTU",
+      "A configuration error page on the RTu will display or the RTU displays will be blank",
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN"
+    ],
+    "explanation": "Correct answer: To acknowledge errors shown on the display. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 217,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-218",
+    "deckId": "systems-cai-questions",
+    "question": "The V/UHF Transceiver is currently monitoring VHF Guard of 121.5. What are the three steps required to change this so the V/UHF Transceiver is monitoring UHF Guard 243.0 instead?",
+    "answer": "Select the ENT key, then the 4 key, followed by the ENT key",
+    "type": "multiple_choice",
+    "choices": [
+      "Select the ENT key, then the 4 key, followed by the ENT key",
+      "By selecting the adjacent Line Select Key twice",
+      "Select the MAN key",
+      "Left Line Select Key No.1"
+    ],
+    "explanation": "Correct answer: Select the ENT key, then the 4 key, followed by the ENT key. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 218,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-219",
+    "deckId": "systems-cai-questions",
+    "question": "The pilot wants to enter preset channel 4 into the V/UHF Transceiver. What is the first step?",
+    "answer": "Select the PRE key to put the V/UHF Transceiver into preset mode.",
+    "type": "multiple_choice",
+    "choices": [
+      "Select the PRE key to put the V/UHF Transceiver into preset mode.",
+      "Tests are automatic when the pilot turns the V/UHF Transceiver on",
+      "The pilot tunes the preset number into the radio with preset tune mode enabled",
+      "Select the MAN key"
+    ],
+    "explanation": "Correct answer: Select the PRE key to put the V/UHF Transceiver into preset mode.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 219,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-220",
+    "deckId": "systems-cai-questions",
+    "question": "What is the first step to manually enter a frequency into the V/UHF Transceiver?",
+    "answer": "Select the MAN key",
+    "type": "multiple_choice",
+    "choices": [
+      "Select the MAN key",
+      "Left Line Select Key No.1",
+      "Select the left Line Select Key No. 2",
+      "By selecting the adjacent Line Select Key twice"
+    ],
+    "explanation": "Correct answer: Select the MAN key. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 220,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-221",
+    "deckId": "systems-cai-questions",
+    "question": "How are preset frequencies loaded into the V/UHF Transceiver’s database?",
+    "answer": "By maintenance via the loader interface",
+    "type": "multiple_choice",
+    "choices": [
+      "By maintenance via the loader interface",
+      "By selecting TEST on the Radar menu",
+      "By selecting the adjacent Line Select Key twice",
+      "Select the ENT key, then the 4 key, followed by the ENT key"
+    ],
+    "explanation": "Correct answer: By maintenance via the loader interface. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 221,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-222",
+    "deckId": "systems-cai-questions",
+    "question": "How is the V/UHF Transceiver tested?",
+    "answer": "Tests are automatic when the pilot turns the V/UHF Transceiver on",
+    "type": "multiple_choice",
+    "choices": [
+      "Tests are automatic when the pilot turns the V/UHF Transceiver on",
+      "Select the PRE key to put the V/UHF Transceiver into preset mode.",
+      "The tests are automatic upon power up",
+      "The autopilot is connected to either FGC depending on what the pilot selects."
+    ],
+    "explanation": "Correct answer: Tests are automatic when the pilot turns the V/UHF Transceiver on. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 222,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-223",
+    "deckId": "systems-cai-questions",
+    "question": "How does the pilot know when the V/UHF Transceiver has failed a test or is no longer working properly?",
+    "answer": "A warning message is displayed; An error message is displayed and the GO LED light extinguishes",
+    "type": "multiple_choice",
+    "choices": [
+      "A warning message is displayed; An error message is displayed and the GO LED light extinguishes",
+      "Press the fault warning light",
+      "An error message or code appears on the identification screen after power up.",
+      "Only when a red annunciator light illuminates"
+    ],
+    "explanation": "Correct answer: A warning message is displayed; An error message is displayed and the GO LED light extinguishes. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 223,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-224",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) When using the Audio Control Panel from the Observer’s seat, the student must be careful not to inadvertently transmit over the radios when talking to crewmembers in the cockpit...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 224,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-225",
+    "deckId": "systems-cai-questions",
+    "question": "What does the green TX light on the Audio Control Panel indicate?",
+    "answer": "A transmission is being made",
+    "type": "multiple_choice",
+    "choices": [
+      "A transmission is being made",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: A transmission is being made. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 225,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-226",
+    "deckId": "systems-cai-questions",
+    "question": "(T/F) TACAN frequencies can be controlled through the RTU Control Panel...",
+    "answer": "False",
+    "type": "true_false",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "explanation": "Correct answer: False. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 226,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices",
+    "generatedDistractors": false
+  },
+  {
+    "id": "sys-cai-227",
+    "deckId": "systems-cai-questions",
+    "question": "How would the pilot bring up the TACAN as the navigation source on the PFD?",
+    "answer": "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN",
+    "type": "multiple_choice",
+    "choices": [
+      "By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN",
+      "By selecting TEST on the Radar menu",
+      "The NAV1 Main Display Page on the RTU",
+      "To acknowledge errors shown on the display"
+    ],
+    "explanation": "Correct answer: By selecting the NAV/BRG Menu button on the Display Control Panel and selecting TACAN. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 227,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-228",
+    "deckId": "systems-cai-questions",
+    "question": "Select the correct statements.",
+    "answer": "The autopilot system allows automatic control of the aircraft through two axes of the aircraft.; The autopilot system also includes automatic electric trim.",
+    "type": "multiple_choice",
+    "choices": [
+      "The autopilot system allows automatic control of the aircraft through two axes of the aircraft.; The autopilot system also includes automatic electric trim.",
+      "The electric elevator trim has failed",
+      "Generator control",
+      "Starter control unit"
+    ],
+    "explanation": "Correct answer: The autopilot system allows automatic control of the aircraft through two axes of the aircraft.; The autopilot system also includes automatic electric trim.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 228,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-229",
+    "deckId": "systems-cai-questions",
+    "question": "What does the annunciator YD mean?",
+    "answer": "Yaw Damper has been turned on.",
+    "type": "multiple_choice",
+    "choices": [
+      "Yaw Damper has been turned on.",
+      "250 amps",
+      "325 amps",
+      "100 amps"
+    ],
+    "explanation": "Correct answer: Yaw Damper has been turned on.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 229,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-230",
+    "deckId": "systems-cai-questions",
+    "question": "Can the Flight Director be used without the autopilot engaged?",
+    "answer": "Yes",
+    "type": "multiple_choice",
+    "choices": [
+      "Yes",
+      "3; 1",
+      "15;1",
+      "4; 6"
+    ],
+    "explanation": "Correct answer: Yes. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 230,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-231",
+    "deckId": "systems-cai-questions",
+    "question": "When using the autopilot, at what altitude does half-bank mode automatically engage?",
+    "answer": "18,500 MSL",
+    "type": "multiple_choice",
+    "choices": [
+      "18,500 MSL",
+      "37,500 RPM",
+      "7",
+      "1"
+    ],
+    "explanation": "Correct answer: 18,500 MSL. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 231,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-232",
+    "deckId": "systems-cai-questions",
+    "question": "When is the altitude alert heard?",
+    "answer": "Anytime within 1000 feet of the set altitude; Anytime there is a 300 feet or more deviation from a set altitude",
+    "type": "multiple_choice",
+    "choices": [
+      "Anytime within 1000 feet of the set altitude; Anytime there is a 300 feet or more deviation from a set altitude",
+      "When an ILS/DME is from a co-located VOR",
+      "Decision height; Minimum descent altitude",
+      "From the ALT knob on the Flight Guidance Panel"
+    ],
+    "explanation": "Correct answer: Anytime within 1000 feet of the set altitude; Anytime there is a 300 feet or more deviation from a set altitude. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 232,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-233",
+    "deckId": "systems-cai-questions",
+    "question": "What does the first detent on the YD/AP Disconnect button disconnect?",
+    "answer": "Autopilot and yaw damper",
+    "type": "multiple_choice",
+    "choices": [
+      "Autopilot and yaw damper",
+      "250 amps",
+      "325 amps",
+      "100 amps"
+    ],
+    "explanation": "Correct answer: Autopilot and yaw damper. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 233,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-234",
+    "deckId": "systems-cai-questions",
+    "question": "Pressing and holding down the FD Sync button when the autopilot is not engaged _____.",
+    "answer": "Sets the FD command bars to the current aircraft altitude",
+    "type": "multiple_choice",
+    "choices": [
+      "Sets the FD command bars to the current aircraft altitude",
+      "Current limiting",
+      "Both current limiters are intact",
+      "Decision height; Minimum descent altitude"
+    ],
+    "explanation": "Correct answer: Sets the FD command bars to the current aircraft altitude. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 234,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-235",
+    "deckId": "systems-cai-questions",
+    "question": "How many go Around buttons are there in the cockpit?",
+    "answer": "2",
+    "type": "multiple_choice",
+    "choices": [
+      "2",
+      "50’ 2.9”",
+      "Select the left Line Select Key No. 2",
+      "7"
+    ],
+    "explanation": "Correct answer: 2. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 235,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-236",
+    "deckId": "systems-cai-questions",
+    "question": "What happens when either GA button is pressed?",
+    "answer": "The autopilot disconnects; The FD goes to wings level and 7° nose up",
+    "type": "multiple_choice",
+    "choices": [
+      "The autopilot disconnects; The FD goes to wings level and 7° nose up",
+      "7",
+      "5 o 7",
+      "Autopilot and yaw damper"
+    ],
+    "explanation": "Correct answer: The autopilot disconnects; The FD goes to wings level and 7° nose up. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 236,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-237",
+    "deckId": "systems-cai-questions",
+    "question": "What does the red TRIM warning on the PFD indicate?",
+    "answer": "The electric elevator trim has failed",
+    "type": "multiple_choice",
+    "choices": [
+      "The electric elevator trim has failed",
+      "One of the boost pumps has failed",
+      "Abnormal generator paralleling exists; One of the current limiters has failed",
+      "Yaw Damper has been turned on."
+    ],
+    "explanation": "Correct answer: The electric elevator trim has failed. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 237,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  },
+  {
+    "id": "sys-cai-238",
+    "deckId": "systems-cai-questions",
+    "question": "What could the FD caution on the Copilot’s PFD signify?",
+    "answer": "The current display is sourced from the No. 1 (cross-side) FGC; The No. 2 FGC has failed; 240.",
+    "type": "multiple_choice",
+    "choices": [
+      "The current display is sourced from the No. 1 (cross-side) FGC; The No. 2 FGC has failed; 240.",
+      "Abnormal generator paralleling exists; One of the current limiters has failed",
+      "Left Line Select Key No.1",
+      "One of the boost pumps has failed"
+    ],
+    "explanation": "Correct answer: The current display is sourced from the No. 1 (cross-side) FGC; The No. 2 FGC has failed; 240.. Sources: Sys CAI Questions.pdf.",
+    "orderIndex": 238,
+    "sources": [
+      "Sys CAI Questions.pdf"
+    ],
+    "confidence": "supplemental",
+    "reviewNotes": "Supplemental CAI source; source supplied no choices; Distractors generated from answers in the same source deck",
+    "generatedDistractors": true
+  }
+]
