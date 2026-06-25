@@ -21,6 +21,8 @@ export type Card = {
   orderIndex: number;
 };
 
+export type EditableCardFields = Pick<Card, "question" | "answer" | "type" | "choices" | "explanation">;
+
 export type UserCardState = {
   cardId: string;
   mastery: number;

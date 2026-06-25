@@ -10,7 +10,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 2. What completes this T-44C Systems statement: The pilot's and copilot's shoulder harnesses [blank]?
+## 2. The pilot's and copilot's shoulder harnesses ____.
 
 - Answer: will lock with a 2-3G deceleration
 - Choices: will lock with a 2-3G deceleration; will lock if 2-3 G's are pulled; will lock with a 2-3G acceleration; Can be manually locked by using the manual lock handle
@@ -26,7 +26,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 4. What completes this T-44C Systems statement: To carry passengers, the minimum crew is a(n)[blank] and a(n)[blank]?
+## 4. To carry passengers, the minimum crew is a(n) ____ and a(n) ____.
 
 - Answer: Aircraft Commander, Student Naval Aviator
 - Choices: Aircraft Commander, Student Naval Aviator; control reverse propeller pitch and engine power when the aircraft is on deck; 31V; 18V
@@ -34,7 +34,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 5. What completes this T-44C Systems statement: In the T-44C, [blank]?
+## 5. In the T-44C, ____.
 
 - Answer: a relief tube and non-flushing lavatory (toilet) are located aft of the main entrance
 - Choices: a relief tube and non-flushing lavatory (toilet) are located aft of the main entrance; an audio control panel allows the observer to handle all communications; the alternate static air inlet is located within the pressurized cabin; non-flared landings are allowed but not to exceed 600fpm rate of descent
@@ -50,7 +50,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices
 
-## 7. What completes this T-44C Systems statement: The engine operating condition labeled MAX CONTINUOUS is used for [blank]?
+## 7. The engine operating condition labeled MAX CONTINUOUS is used for ____.
 
 - Answer: emergency use at the discretion of the pilot
 - Choices: emergency use at the discretion of the pilot; 1315 ft-lbs at 2200RPM; 1520 ft-lbs at 1900RPM; If the flaps are up or at the approach position
@@ -58,7 +58,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 8. In Albuquerque, NM (field elevation is 5355ft MSL) on an August afternoon (40C) your takeoff?
+## 8. At Albuquerque, NM (field elevation 5355 ft MSL) on an August afternoon (40C), your takeoff will ____.
 
 - Answer: be ITT limited at 790C for 5 minutes on takeoff and 765C in the climb
 - Choices: be ITT limited at 790C for 5 minutes on takeoff and 765C in the climb; be torque limited at 1315ft-lb on takeoff and ITT limited at 790F in the climb; allow you to keep ITT at 790C for the normal takeoff and climb to cruising altitude, due to; 790 C
@@ -66,7 +66,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; Distractors generated from answers in the same source deck
 
-## 9. What completes this T-44C Systems statement: The power levers adjust the N1 speed governor in the fuel control unit and [blank]?
+## 9. The power levers adjust the N1 speed governor in the fuel control unit and ____.
 
 - Answer: control reverse propeller pitch and engine power when the aircraft is on deck
 - Choices: control reverse propeller pitch and engine power when the aircraft is on deck; are used to start or stop the flow of fuel to the engine; adjust the flight idle speed of the engine between approximately 51-73% N1; are connected to the start control unit
@@ -74,7 +74,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 10. What completes this T-44C Systems statement: According to the NATOPS engine starting procedures, a start should be aborted if the ITT is likely to exceed [blank] or if there is no light off within [blank] seconds of placing the condition?
+## 10. According to the NATOPS engine starting procedures, a start should be aborted if the ITT is likely to exceed ____ or if there is no light off within ____ seconds of placing the condition.
 
 - Answer: 925C, 10 seconds
 - Choices: 925C, 10 seconds; 10 to 99 C; Left; 6 seconds; 10 Hours before overhaul
@@ -82,7 +82,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 11. What completes this T-44C Systems statement: The oil cooler uses a thermal bypass valve to keep the oil at a normal temperature of [blank]?
+## 11. The oil cooler uses a thermal bypass valve to keep the oil at a normal temperature of ____.
 
 - Answer: 10 to 99 C
 - Choices: 10 to 99 C; 790 C; 925 C; 1090 C
@@ -98,7 +98,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 13. What completes this T-44C Systems statement: Engine oil [blank] and the oil TANK contains [blank] of oil?
+## 13. Engine oil ____ and the oil TANK contains ____ of oil.
 
 - Answer: operates the prop pitch change mechanisms and torquemeter system, 9 quarts
 - Choices: operates the prop pitch change mechanisms and torquemeter system, 9 quarts; cools and lubricates the engine, 9 gallons; cools and lubricates the engine, 14 quarts; Operates the prop pitch change mechanism and torquemeter system, 14 quarts
@@ -106,7 +106,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 14. What completes this T-44C Systems statement: In the Seagull operating area, you are initiating the recovery from a power-off clean stall. While setting the maximum power you notice that the left engine is only producing 300 ft-lbs of torque, but shows normally increasing N1, ITT, and fuel flow. This is probably due to [blank]?
+## 14. In the Seagull operating area, you are initiating the recovery from a power-off clean stall. While setting the maximum power you notice that the left engine is only producing 300 ft-lbs of torque, but shows normally increasing N1, ITT, and fuel flow. This is probably due to ____.
 
 - Answer: a left compressor progressive bleed valve stuck open
 - Choices: a left compressor progressive bleed valve stuck open; a right compressor progressive bleed valve stuck closed; a left compressor progressive bleed valve stuck closed; a right compressor progressive bleed valve stuck open
@@ -114,7 +114,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 15. What completes this T-44C Systems statement: Extending the engine ice protection vanes in flight will [blank]?
+## 15. Extending the engine ice protection vanes in flight will ____.
 
 - Answer: Cause a slight decrease in torque and slight increase in ITT
 - Choices: Cause a slight decrease in torque and slight increase in ITT; not affect fuel range A.; be automatic if the engine lip boot heat is turned on; bypass the dual oil interface
@@ -138,7 +138,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices
 
-## 18. What completes this T-44C Systems statement: The propeller blades are driven to higher pitch angles by the action of [blank], such as when you [blank]?
+## 18. The propeller blades are driven to higher pitch angles by the action of ____, such as when you ____.
 
 - Answer: Feather springs and blade shank counter weights, set 1900RPM after takeoff
 - Choices: Feather springs and blade shank counter weights, set 1900RPM after takeoff; oil pressure, set 2200RPM just prior to landing; Feather; oil pressure, set 1900RPM after takeoff
@@ -154,7 +154,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 20. What completes this T-44C Systems statement: The Yellow PROP REV NOT READY light will illuminate if [blank]?
+## 20. The Yellow PROP REV NOT READY light will illuminate if ____.
 
 - Answer: the gear handle is down and the prop levers are not full forward
 - Choices: the gear handle is down and the prop levers are not full forward; the gear handle is down and condition levers are not high idle; the gear handle is down and the power levers are aft of the idle position; the gear handle is up and the prop levers are not full forward
@@ -178,7 +178,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 23. What completes this T-44C Systems statement: While cruising at 5000ft, the right engine flames out due to a failure of the engine driven high pressure fuel pump. The autofeather system is not armed. The right propeller [blank]?
+## 23. While cruising at 5000ft, the right engine flames out due to a failure of the engine driven high pressure fuel pump. The autofeather system is not armed. The right propeller ____.
 
 - Answer: will only feather if the prop lever is brought to the feather position
 - Choices: will only feather if the prop lever is brought to the feather position; will feather as soon as N1 drops below 25%; will; will eventually feather with no action taken by the aircrew
@@ -186,7 +186,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 24. What completes this T-44C Systems statement: If the right boost pump circuit breaker pops in flight, you will notice [blank]?
+## 24. If the right boost pump circuit breaker pops in flight, you will notice ____.
 
 - Answer: Perhaps an audible pop, but no annunciator light because it is dual powered
 - Choices: Perhaps an audible pop, but no annunciator light because it is dual powered; RH FUEL PRESSURE light illuminating momentarily; Perhaps; a FUEL CROSSFEED light
@@ -194,7 +194,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 25. What completes this T-44C Systems statement: In flight, the left transfer pump circuit breaker has popped and will not reset. This means [blank]?
+## 25. In flight, the left transfer pump circuit breaker has popped and will not reset. This means ____.
 
 - Answer: the left transfer pump is inoperative and up to 28 gallons of fuel on that side is unusable
 - Choices: the left transfer pump is inoperative and up to 28 gallons of fuel on that side is unusable; the crossfeed system will have to be used to make use of all the fuel; the left transfer; the left transfer pump will have to be used in override mode
@@ -218,7 +218,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 28. What completes this T-44C Systems statement: When operating in suction lift, a rapid climb out will result in [blank] on the affected engine beginning at approximately 13,000 ft?
+## 28. When operating in suction lift, a rapid climb out will result in ____ on the affected engine beginning at approximately 13,000 ft.
 
 - Answer: a gradual power loss, followed by a complete power loss if the climb is continued
 - Choices: a gradual power loss, followed by a complete power loss if the climb is continued; Immediate flame out; a gradual; up to 28 gallons of fuel being trapped in the wing
@@ -226,7 +226,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 29. What completes this T-44C Systems statement: Loss of the Number 2 fuel bus (such as a popped right fuel panel/bus circuit breaker) would cause [blank]?
+## 29. Loss of the Number 2 fuel bus (such as a popped right fuel panel/bus circuit breaker) would cause ____.
 
 - Answer: B and C are correct
 - Choices: B and C are correct; The RH NO FUEL TRANSFER light to illuminate; the right fuel gauge to read zero and result in the loss of the right transfer pump; up to 28 gallons of fuel being trapped in the wing
@@ -234,7 +234,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 30. What completes this T-44C Systems statement: In flight you shut down the left engine due to a chip light. You then decide to use single-engine crossfeed from the left engine to maximize your range. The [blank]?
+## 30. After shutting down the left engine and using single-engine crossfeed to maximize range, which configuration is correct?
 
 - Answer: Right engine's boost pump is off and the crossfeed is open
 - Choices: Right engine's boost pump is off and the crossfeed is open; Right engine's boost pump is on and the crossfeed is open A.; left engine's boost pump is on and the crossfeed is closed; left engine's bost pump is off and the crossfeed is open
@@ -258,15 +258,15 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; Primary source; source supplied no choices
 
-## 33. What completes this T-44C Systems statement: When actuating the landing gear, coasting and over-travel are prevented by [blank] and?
+## 33. When actuating the landing gear, what prevents coasting and over-travel?
 
-- Answer: Limit switches
-- Choices: Limit switches; Dynamic braking and limit switches; the ITT limit of 790 C before the torque limit; reach the ITT limit of 790 C before the torque limit
+- Answer: Limit switches and dynamic braking action
+- Choices: Limit switches and dynamic braking action; Dynamic braking and limit switches; the ITT limit of 790 C before the torque limit; reach the ITT limit of 790 C before the torque limit
 - Sources: T-44C systems.pdf p.6
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 34. What completes this T-44C Systems statement: The flight hour meter is automatically activated when airborne via the [blank]?
+## 34. The flight hour meter is automatically activated when airborne via the ____.
 
 - Answer: right squat switch
 - Choices: right squat switch; PROP SYNC switch; right main uplock switch; right wing; 90% N1 switch
@@ -282,7 +282,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; Distractors generated from answers in the same source deck
 
-## 36. What completes this T-44C Systems statement: With the CABIN TEMP MODE switch in MAN COOL position, rorating the CABIN TEMP control knob to the full decrease position will [blank]?
+## 36. With the CABIN TEMP MODE switch in MAN COOL position, rorating the CABIN TEMP control knob to the full decrease position will ____.
 
 - Answer: have no effect on the heat exchanger bypass valve position
 - Choices: have no effect on the heat exchanger bypass valve position; ensure maximum cooling of the cabin; reset the MANUAL TEMP control to full decrease; disable the electric windshield heat
@@ -298,7 +298,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 38. What completes this T-44C Systems statement: The pneumatic system provides suction (vacuum) which can be used to [blank]?
+## 38. The pneumatic system provides suction (vacuum) which can be used to ____.
 
 - Answer: operate the rate gyro for the turn needle
 - Choices: operate the rate gyro for the turn needle; provide air data computer information; deflate the cabin door seal; provide vacuum to close the safety valve
@@ -314,7 +314,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 40. What completes this T-44C Systems statement: The auxiliary battery is located in the avionics bay and provides [blank] power to the Avionics?
+## 40. The auxiliary battery is located in the avionics bay and provides ____ power to the Avionics.
 
 - Answer: 24 VDC
 - Choices: 24 VDC; 28VDC; 31V; 18V
@@ -322,7 +322,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 41. What completes this T-44C Systems statement: The engine fire extinguishers are activated by power from the [blank] Bus?
+## 41. The engine fire extinguishers are activated by power from the ____ Bus.
 
 - Answer: Hot Battery Bus
 - Choices: Hot Battery Bus; Right main Bus, generator control box; Call for an APU to charge the battery; No initial equipment loss, battery discharging
@@ -330,7 +330,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 42. What completes this T-44C Systems statement: After shutting down the left engine you observe the battery ammeter indicating a 50 amp discharge (no other failures observed). This would indicate [blank]?
+## 42. After shutting down the left engine you observe the battery ammeter indicating a 50 amp discharge (no other failures observed). This would indicate ____.
 
 - Answer: A Failure of the right current limiter
 - Choices: A Failure of the right current limiter; normal operation because the left generator control box failed when the engine shut; right wing; right main uplock
@@ -338,7 +338,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; Distractors generated from answers in the same source deck
 
-## 43. What completes this T-44C Systems statement: After levelling off at 20,000ft, you do the cruise checklist and notice the right fuel quantity gauge reading zero in the total and nacelle positions. There are no annunciator lights illuminated. A possible cause is [blank]?
+## 43. After levelling off at 20,000ft, you do the cruise checklist and notice the right fuel quantity gauge reading zero in the total and nacelle positions. There are no annunciator lights illuminated. A possible cause is ____.
 
 - Answer: the No.2 fuel (panel) bus circuit breaker has popped
 - Choices: the No.2 fuel (panel) bus circuit breaker has popped; a current limiter failure; a generator failure; a transfer pump failure
@@ -346,7 +346,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 44. What completes this T-44C Systems statement: During the preflight inspection, you notice the main battery voltage is reading 21 volts. You should [blank]?
+## 44. During the preflight inspection, you notice the main battery voltage is reading 21 volts. You should ____.
 
 - Answer: Call for an APU to start the left engine
 - Choices: Call for an APU to start the left engine; Call for an APU to start the right engine; perform a battery start of the right and left engines; performa a battery start of the left engine then an APU start of the right engine
@@ -354,7 +354,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source
 
-## 45. What completes this T-44C Systems statement: The right generator is failing internally and the output voltage is dropping. The unit that senses this under-voltage and disconnects the generator from the [blank] bus is called the [blank]?
+## 45. The right generator is failing internally and the output voltage is dropping. The unit that senses this under-voltage and disconnects the generator from the ____ bus is called the ____.
 
 - Answer: Right main Bus, generator control box
 - Choices: Right main Bus, generator control box; Right Main, generator control box; battery, generator control box; Right main, DC-to-DC converter
@@ -498,7 +498,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 63. What completes this T-44C Systems statement: Oil to fuel heater valves begin to close at [blank] and fully close at [blank]?
+## 63. Oil to fuel heater valves begin to close at ____ and fully close at ____.
 
 - Answer: 70, 90 F
 - Choices: 70, 90 F; 95 deg F; 90% N1 switch; Armed, both power levers above 90%
@@ -690,7 +690,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 87. What completes this T-44C Systems statement: On takeoff out of Navy corpus you are normally [blank] limited. As you climb you become [blank]?
+## 87. On takeoff out of Navy corpus you are normally ____ limited. As you climb you become ____.
 
 - Answer: torque, ITT
 - Choices: torque, ITT; the ITT limit of 790 C before the torque limit; decrease in torque, increase in ITT. Range 10-12%; reach the ITT limit of 790 C before the torque limit
@@ -877,7 +877,7 @@ Total app-ready cards: 181
 ## 110. What prevents overtravel of the flaps?
 
 - Answer: Dynamic braking and limit switches
-- Choices: Dynamic braking and limit switches; Limit switches; the ITT limit of 790 C before the torque limit; reach the ITT limit of 790 C before the torque limit
+- Choices: Dynamic braking and limit switches; Limit switches and dynamic braking action; the ITT limit of 790 C before the torque limit; reach the ITT limit of 790 C before the torque limit
 - Sources: T-44C systems.pdf p.11
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
@@ -978,7 +978,7 @@ Total app-ready cards: 181
 - Confidence: high
 - Notes: Primary source; source supplied no choices; Distractors generated from answers in the same source deck
 
-## 123. What completes this T-44C Systems statement: To avoid excessive pressure burp after takeoff, the [blank] landing gear squat switch opens to remove electrical power from the preset and safety valve solenoid and actuates a time delay?
+## 123. To avoid excessive pressure burp after takeoff, the ____ landing gear squat switch opens to remove electrical power from the preset and safety valve solenoid and actuates a time delay.
 
 - Answer: Left; 6 seconds
 - Choices: Left; 6 seconds; left seat; 925C, 10 seconds; 387.6 US Gallons

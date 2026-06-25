@@ -10,7 +10,7 @@ import type { DeckCardFilter } from "../types";
 
 export const DeckPage = () => {
   const { deckId } = useParams();
-  const { decks, getDeckCards, states, updateCardState } = useStudyData();
+  const { decks, getDeckCards, states, updateCard, updateCardState } = useStudyData();
   const [activeFilter, setActiveFilter] = useState<DeckCardFilter>("all");
   const deck = decks.find((item) => item.slug === deckId || item.id === deckId);
   const cards = useMemo(() => (deck ? getDeckCards(deck.id) : []), [deck, getDeckCards]);
@@ -104,6 +104,7 @@ export const DeckPage = () => {
             key={card.id}
             card={card}
             states={states}
+            onUpdateCard={(nextCard) => void updateCard(nextCard)}
             onUpdateState={(state) => void updateCardState(state)}
           />
         ))}

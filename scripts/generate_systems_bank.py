@@ -773,12 +773,18 @@ def polish_primary_question(question: str, answer: str) -> str:
     question = clean_text(question)
     question = re.sub(r"^E\.\s*B,\s*C,\s*and\s*D\s+", "", question)
     question = re.sub(r"\s*\(True/False\)\s*", "", question, flags=re.IGNORECASE)
-    question = re.sub(r"_{2,}", "[blank]", question)
-    question = re.sub(r"(?<=[A-Za-z])\[blank\]", " [blank]", question)
+    question = re.sub(r"_{2,}", "____", question)
+    question = re.sub(r"(?<=[A-Za-z\)])____", " ____", question)
     question = re.sub(r"\s+([?.])", r"\1", question)
     question = question.strip(". ")
 
     lower = question.lower()
+    if lower.startswith("in albuquerque") and "your takeoff" in lower:
+        return "At Albuquerque, NM (field elevation 5355 ft MSL) on an August afternoon (40C), your takeoff will ____."
+    if lower.startswith("in flight you shut down the left engine") and "single-engine crossfeed" in lower:
+        return "After shutting down the left engine and using single-engine crossfeed to maximize range, which configuration is correct?"
+    if lower.startswith("when actuating the landing gear, coasting and over-travel"):
+        return "When actuating the landing gear, what prevents coasting and over-travel?"
     if lower == "t-44c length, height, wingspan":
         return "What are the T-44C length, height, and wingspan?"
     if lower == "max crosswind component":
@@ -887,7 +893,7 @@ def polish_primary_question(question: str, answer: str) -> str:
         return "What is the compressor speed at 100%?"
     if lower.startswith("the landing gear are prevented from trying to extend"):
         return "What prevents the landing gear from trying to extend when pulling 3 Gs in flight?"
-    if lower.startswith("the [blank] has priority over the cockpit electric heater"):
+    if lower.startswith("the ____ has priority over the cockpit electric heater"):
         return "What has priority over the cockpit electric heater to prevent high generator loading?"
     if lower.startswith("with the landing gear handle down the switch"):
         return "Which switch can help troubleshoot an unsafe right main landing gear with the handle down?"
@@ -903,8 +909,8 @@ def polish_primary_question(question: str, answer: str) -> str:
 
     if lower.startswith(("select ", "choose ")):
         return question if question.endswith("?") else question + "."
-    if "[blank]" in question:
-        return f"What completes this T-44C Systems statement: {question}?"
+    if "____" in question:
+        return question if question.endswith((".", "?")) else question + "."
     if lower.endswith(" deg") or lower.endswith(" deg."):
         return f"What is the {question.rstrip('.')}?"
     if question.endswith("?"):
@@ -1106,12 +1112,16 @@ def build_deck_cards(candidates: list[Candidate], deck_id: str, id_prefix: str, 
     for index, item in enumerate(candidates):
         item.answer = clean_answer_label(item.answer)
         item.choices = dedupe_preserve([clean_choice_text(choice) for choice in item.choices])
+        if primary and "coasting over travel" in normalize_for_key(item.question) and normalize_for_key(item.answer) == "limit switches":
+            item.answer = "Limit switches and dynamic braking action"
         item.answer = align_answer_to_choice(item.answer, item.choices)
         if primary and is_low_value_primary(item):
             skipped.append({"question": item.question, "answer": item.answer, "deckId": deck_id, "reason": "Dropped low-value primary item"})
             continue
         item.question = polish_primary_question(item.question, item.answer) if primary else make_question(item.question)
         key = normalize_for_key(item.question)
+        if "____" in item.question and len(key) < 8:
+            key = normalize_for_key(f"{item.question} {item.answer}")
         if len(key) < 8:
             skipped.append({"question": item.question, "answer": item.answer, "deckId": deck_id, "reason": "Question too short after cleanup"})
             continue

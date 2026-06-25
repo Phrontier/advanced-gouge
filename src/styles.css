@@ -568,6 +568,39 @@ button.stat-chip:hover {
   line-height: 1.45;
 }
 
+.card-edit-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.card-edit-form label {
+  display: grid;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 760;
+}
+
+.card-edit-form input,
+.card-edit-form select,
+.card-edit-form textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  padding: 9px 10px;
+}
+
+.card-edit-form textarea {
+  min-height: 78px;
+  resize: vertical;
+}
+
 .card-row-actions,
 .study-card-toolbar > div {
   display: flex;

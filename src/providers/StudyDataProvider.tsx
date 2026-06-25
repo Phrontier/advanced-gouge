@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { seedCards, seedDecks } from "../data/seedData";
-import { loadLocalStates, saveLocalStates } from "../lib/storage";
+import { loadLocalCardEdits, loadLocalStates, saveLocalCardEdits, saveLocalStates } from "../lib/storage";
 import { mapCard, mapDeck, mapState, stateToRow, supabase } from "../lib/supabase";
-import type { Card, Deck, SessionAnswer, StudyMode, UserCardState } from "../types";
+import type { Card, Deck, EditableCardFields, SessionAnswer, StudyMode, UserCardState } from "../types";
 import { useAuth } from "./AuthProvider";
 
 type StudyDataContextValue = {
@@ -13,6 +13,7 @@ type StudyDataContextValue = {
   loading: boolean;
   usingSeedData: boolean;
   getDeckCards: (deckId: string) => Card[];
+  updateCard: (card: Card) => Promise<void>;
   updateCardState: (state: UserCardState) => Promise<void>;
   updateManyCardStates: (nextStates: UserCardState[]) => Promise<void>;
   recordStudySession: (deckId: string, mode: StudyMode, answers: SessionAnswer[]) => Promise<void>;
@@ -26,11 +27,23 @@ const stateRecord = (states: UserCardState[]) =>
     return record;
   }, {});
 
+const applyCardEdits = (cards: Card[], edits: Record<string, EditableCardFields>) =>
+  cards.map((card) => (edits[card.id] ? { ...card, ...edits[card.id] } : card));
+
+const editableFields = (card: Card): EditableCardFields => ({
+  question: card.question,
+  answer: card.answer,
+  type: card.type,
+  choices: card.choices,
+  explanation: card.explanation
+});
+
 export const StudyDataProvider = ({ children }: { children: ReactNode }) => {
   const { user, configured } = useAuth();
   const [decks, setDecks] = useState<Deck[]>(seedDecks);
   const [cards, setCards] = useState<Card[]>(seedCards);
   const [states, setStates] = useState<Record<string, UserCardState>>({});
+  const [cardEdits, setCardEdits] = useState<Record<string, EditableCardFields>>(() => loadLocalCardEdits());
   const [loading, setLoading] = useState(true);
   const [usingSeedData, setUsingSeedData] = useState(true);
 
@@ -44,7 +57,7 @@ export const StudyDataProvider = ({ children }: { children: ReactNode }) => {
       if (!supabase || !configured) {
         if (!mounted) return;
         setDecks(seedDecks);
-        setCards(seedCards);
+        setCards(applyCardEdits(seedCards, cardEdits));
         setStates(localStates);
         setUsingSeedData(true);
         setLoading(false);
@@ -71,14 +84,14 @@ export const StudyDataProvider = ({ children }: { children: ReactNode }) => {
 
         if (!mounted) return;
         setDecks(remoteDecks.length ? remoteDecks : seedDecks);
-        setCards(remoteCards.length ? remoteCards : seedCards);
+        setCards(applyCardEdits(remoteCards.length ? remoteCards : seedCards, cardEdits));
         setStates(user ? remoteStates : localStates);
         setUsingSeedData(remoteDecks.length === 0 || remoteCards.length === 0);
       } catch (error) {
         console.warn("Falling back to seed data", error);
         if (!mounted) return;
         setDecks(seedDecks);
-        setCards(seedCards);
+        setCards(applyCardEdits(seedCards, cardEdits));
         setStates(localStates);
         setUsingSeedData(true);
       } finally {
@@ -90,11 +103,15 @@ export const StudyDataProvider = ({ children }: { children: ReactNode }) => {
     return () => {
       mounted = false;
     };
-  }, [configured, user]);
+  }, [cardEdits, configured, user]);
 
   useEffect(() => {
     saveLocalStates(states);
   }, [states]);
+
+  useEffect(() => {
+    saveLocalCardEdits(cardEdits);
+  }, [cardEdits]);
 
   const persistState = useCallback(
     async (state: UserCardState) => {
@@ -114,6 +131,27 @@ export const StudyDataProvider = ({ children }: { children: ReactNode }) => {
     },
     [persistState]
   );
+
+  const updateCard = useCallback(async (card: Card) => {
+    const normalizedChoices = Array.from(new Set([card.answer, ...card.choices].map((choice) => choice.trim()).filter(Boolean)));
+    const nextCard = { ...card, choices: normalizedChoices };
+
+    setCards((current) => current.map((item) => (item.id === nextCard.id ? nextCard : item)));
+    setCardEdits((current) => ({ ...current, [nextCard.id]: editableFields(nextCard) }));
+
+    if (!supabase) return;
+    const { error } = await supabase
+      .from("cards")
+      .update({
+        question: nextCard.question,
+        answer: nextCard.answer,
+        type: nextCard.type,
+        choices: nextCard.choices,
+        explanation: nextCard.explanation ?? null
+      })
+      .eq("id", nextCard.id);
+    if (error) console.error("Failed to persist card edit", error);
+  }, []);
 
   const updateManyCardStates = useCallback(
     async (nextStates: UserCardState[]) => {
@@ -186,11 +224,12 @@ export const StudyDataProvider = ({ children }: { children: ReactNode }) => {
       loading,
       usingSeedData,
       getDeckCards,
+      updateCard,
       updateCardState,
       updateManyCardStates,
       recordStudySession
     }),
-    [cards, decks, getDeckCards, loading, recordStudySession, states, updateCardState, updateManyCardStates, usingSeedData]
+    [cards, decks, getDeckCards, loading, recordStudySession, states, updateCard, updateCardState, updateManyCardStates, usingSeedData]
   );
 
   return <StudyDataContext.Provider value={value}>{children}</StudyDataContext.Provider>;
